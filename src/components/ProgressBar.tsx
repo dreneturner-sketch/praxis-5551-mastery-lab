@@ -10,15 +10,21 @@ interface Props {
 }
 
 export function ProgressBar({ current, total, correct }: Props) {
-  const progressPercent = total > 0 ? Math.round((current / total) * 100) : 0;
-  const accuracy = current > 0 ? Math.round((correct / current) * 100) : 0;
+  const answered = Math.min(current + 1, total);
+
+  const progressPercent =
+    total > 0 ? Math.round((answered / total) * 100) : 0;
+
+  const accuracy =
+    answered > 0 ? Math.round((correct / answered) * 100) : 0;
 
   return (
     <div className="w-full max-w-3xl mx-auto mb-6">
       <div className="flex justify-between items-center mb-2 text-xs font-semibold text-slate-500">
         <span>Progress</span>
         <span>
-          {correct}/{current} correct{current > 0 ? ` · ${accuracy}% accuracy` : ""}
+          {correct}/{answered} correct
+          {answered > 0 ? ` · ${accuracy}% accuracy` : ""}
         </span>
       </div>
       <div className="h-2 w-full rounded-full bg-slate-200 overflow-hidden">
