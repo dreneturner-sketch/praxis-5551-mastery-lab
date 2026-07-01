@@ -1,65 +1,113 @@
-import Image from "next/image";
+// src/app/page.tsx
+// Main entry point — orchestrates all quiz phases
+
+"use client";
+
+import { useQuizSession } from "@/hooks/useQuizSession";
+import { QuestionCard } from "@/components/QuestionCard";
+import { ProgressBar } from "@/components/ProgressBar";
+import { ScoreCard } from "@/components/ScoreCard";
+import { DashboardPanel } from "@/components/DashboardPanel";
 
 export default function Home() {
+  const {
+    phase,
+    masteryProfile,
+    currentQuestion,
+    currentIndex,
+    sessionQuestions,
+    selectedAnswer,
+    attempts,
+    sessionScore,
+    isLastQuestion,
+    startSession,
+    submitAnswer,
+    advanceQuestion,
+    resetSession,
+    clearAllProgress,
+  } = useQuizSession();
+
+  const correctSoFar = attempts.filter((a) => a.isCorrect).length;
+  const lastSession =
+    masteryProfile.sessions[masteryProfile.sessions.length - 1] ?? null;
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+    <main className="min-h-screen bg-gradient-to-br from-slate-50 to-indigo-50 px-4 py-10">
+      {/* Site header */}
+      <header className="max-w-3xl mx-auto mb-10 flex items-center justify-between">
+        <div>
+          <span className="text-xs font-bold uppercase tracking-widest text-indigo-500">
+            Praxis 5551
+          </span>
+          <h1 className="text-xl font-extrabold text-slate-900 leading-none">
+            Mastery Lab
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+        {(phase === "active" || phase === "reviewing") && (
+          <button
+            onClick={resetSession}
+            className="text-xs text-slate-400 hover:text-slate-700 underline transition-colors"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            Exit Session
+          </button>
+        )}
+      </header>
+
+      {/* ─── IDLE: Dashboard ─────────────────────────────────────── */}
+      {phase === "idle" && (
+        <DashboardPanel
+          masteryProfile={masteryProfile}
+          onStart={startSession}
+          onClearProgress={clearAllProgress}
+        />
+      )}
+
+      {/* ─── ACTIVE + REVIEWING: Question view ────────────────────── */}
+      {(phase === "active" || phase === "reviewing") && currentQuestion && (
+        <div className="w-full max-w-3xl mx-auto">
+          <ProgressBar
+            current={currentIndex}
+            total={sessionQuestions.length}
+            correct={correctSoFar}
+          />
+
+          <QuestionCard
+            question={currentQuestion}
+            questionNumber={currentIndex + 1}
+            totalQuestions={sessionQuestions.length}
+            selectedAnswer={selectedAnswer}
+            onSelectAnswer={submitAnswer}
+            isReviewing={phase === "reviewing"}
+          />
+
+          {/* Continue / Finish button — shown after answer submitted */}
+          {phase === "reviewing" && (
+            <div className="mt-6 flex justify-end">
+              <button
+                onClick={advanceQuestion}
+                className="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded-xl py-3 px-8 transition-colors shadow-sm"
+              >
+                {isLastQuestion ? "See Results →" : "Next Question →"}
+              </button>
+            </div>
+          )}
         </div>
-      </main>
-    </div>
+      )}
+
+      {/* ─── COMPLETE: Score card ──────────────────────────────────── */}
+      {phase === "complete" && (
+        <ScoreCard
+          session={lastSession}
+          masteryProfile={masteryProfile}
+          onStudyAgain={() => startSession(10)}
+          onReviewMistakes={() => startSession(5)}
+        />
+      )}
+
+      {/* Footer */}
+      <footer className="max-w-3xl mx-auto mt-16 text-center text-xs text-slate-400">
+        Original ETS-style content · Praxis 5551 Mastery Lab · Phase One
+      </footer>
+    </main>
   );
 }
