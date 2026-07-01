@@ -404,6 +404,140 @@ export const questions: Question[] = [
     },
     tags: ["CHES", "NCHEC", "scope of competence", "ethics", "referral"],
   },
+    {
+    id: "HBT-004",
+    domain: "Health Behavior Theory",
+    difficulty: "intermediate",
+    stem: "A health educator is helping adults increase physical activity. Participants are asked to set weekly goals, monitor their progress, and reward themselves for meeting targets. These strategies are MOST closely associated with which construct of Social Cognitive Theory?",
+    choices: [
+      { id: "A", text: "Reciprocal determinism" },
+      { id: "B", text: "Behavioral capability" },
+      { id: "C", text: "Self-regulation" },
+      { id: "D", text: "Observational learning" },
+    ],
+    correctAnswer: "C",
+    explanation:
+      "Self-regulation involves goal setting, self-monitoring, feedback, and reinforcement. These strategies help individuals manage and maintain behavior change.",
+    rationale: {
+      correct:
+        "Goal setting, monitoring progress, and rewarding oneself are classic self-regulation strategies.",
+      distractors: {
+        A: "Reciprocal determinism refers to interaction among personal factors, behavior, and environment.",
+        B: "Behavioral capability means having the knowledge and skills needed to perform a behavior.",
+        C: "",
+        D: "Observational learning involves learning by watching others model a behavior.",
+      },
+    },
+    tags: ["Social Cognitive Theory", "self-regulation", "physical activity"],
+  },
+
+  {
+    id: "HBT-005",
+    domain: "Health Behavior Theory",
+    difficulty: "foundational",
+    stem: "A student believes she can successfully refuse alcohol at a party because she has practiced refusal skills in class. Which construct is MOST directly reflected?",
+    choices: [
+      { id: "A", text: "Self-efficacy" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Social norms" },
+      { id: "D", text: "Reinforcement" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Self-efficacy is a person's confidence in their ability to perform a specific behavior. The student's belief that she can refuse alcohol reflects confidence in performing the refusal behavior.",
+    rationale: {
+      correct:
+        "The key clue is the student's confidence that she can successfully perform the behavior.",
+      distractors: {
+        A: "",
+        B: "Perceived severity concerns how serious a health consequence is believed to be.",
+        C: "Social norms concern perceived expectations or behaviors of others.",
+        D: "Reinforcement refers to consequences that increase or maintain behavior.",
+      },
+    },
+    tags: ["self-efficacy", "refusal skills", "Social Cognitive Theory"],
+  },
+
+  {
+    id: "HEP-003",
+    domain: "Health Education Planning",
+    difficulty: "intermediate",
+    stem: "A health educator writes the objective, 'By the end of the workshop, 90% of participants will demonstrate correct use of an epinephrine auto-injector using a training device.' This objective is BEST classified as which type?",
+    choices: [
+      { id: "A", text: "Process objective" },
+      { id: "B", text: "Learning objective" },
+      { id: "C", text: "Outcome objective" },
+      { id: "D", text: "Impact objective" },
+    ],
+    correctAnswer: "B",
+    explanation:
+      "This is a learning objective because it describes a measurable skill participants will demonstrate as a result of instruction.",
+    rationale: {
+      correct:
+        "The objective measures a learned skill immediately after instruction.",
+      distractors: {
+        A: "A process objective describes program implementation activities, such as number of sessions delivered.",
+        B: "",
+        C: "An outcome objective usually describes later changes in health status or behavior.",
+        D: "An impact objective often refers to broader population-level change.",
+      },
+    },
+    tags: ["objectives", "learning objective", "skill demonstration"],
+  },
+
+  {
+    id: "AE-003",
+    domain: "Assessment & Evaluation",
+    difficulty: "intermediate",
+    stem: "A health educator tracks attendance, participant satisfaction, and whether all planned lessons were delivered as scheduled. This is an example of which type of evaluation?",
+    choices: [
+      { id: "A", text: "Impact evaluation" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Process evaluation" },
+      { id: "D", text: "Economic evaluation" },
+    ],
+    correctAnswer: "C",
+    explanation:
+      "Process evaluation examines how a program is implemented, including attendance, fidelity, reach, satisfaction, and whether planned activities occurred.",
+    rationale: {
+      correct:
+        "The educator is monitoring program delivery rather than final outcomes.",
+      distractors: {
+        A: "Impact evaluation examines immediate effects on knowledge, attitudes, skills, or behavior.",
+        B: "Outcome evaluation examines longer-term program results.",
+        C: "",
+        D: "Economic evaluation compares costs with outcomes or benefits.",
+      },
+    },
+    tags: ["process evaluation", "program fidelity", "attendance"],
+  },
+
+  {
+    id: "ACP-002",
+    domain: "Advocacy & Communication",
+    difficulty: "foundational",
+    stem: "A health educator preparing materials for adults with limited health literacy should FIRST ensure that the materials use which approach?",
+    choices: [
+      { id: "A", text: "Medical terminology with definitions in footnotes" },
+      { id: "B", text: "Plain language and clear action steps" },
+      { id: "C", text: "Dense text to include complete information" },
+      { id: "D", text: "Technical accuracy even if readability is high" },
+    ],
+    correctAnswer: "B",
+    explanation:
+      "Health-literate communication uses plain language, clear organization, visual support, and specific action steps.",
+    rationale: {
+      correct:
+        "Plain language and action-oriented messaging improve comprehension and usability.",
+      distractors: {
+        A: "Footnotes do not solve the problem of difficult medical terminology.",
+        B: "",
+        C: "Dense text can overwhelm readers and reduce comprehension.",
+        D: "Accuracy matters, but materials must also be understandable and usable.",
+      },
+    },
+    tags: ["health literacy", "plain language", "communication"],
+  },
 ];
 
 export const getQuestionsByDomain = (domain: string): Question[] =>
