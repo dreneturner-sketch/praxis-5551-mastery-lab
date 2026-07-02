@@ -1,542 +1,8108 @@
 // src/data/questions.ts
-// Original ETS-style Praxis 5551 questions — Health Education
-// These questions are original works modeled after ETS format and content standards.
+// Praxis 5551 Mastery Lab — refined 300-question foundation bank
+// A VirtualVillageMom Learning Systems product
 
 import { Question } from "@/types/quiz";
 
 export const questions: Question[] = [
-  // ─── DOMAIN 1: Health Behavior Theory ───────────────────────────────────────
   {
     id: "HBT-001",
     domain: "Health Behavior Theory",
-    difficulty: "intermediate",
-    stem: "A health educator is designing a smoking cessation program for adults. According to the Transtheoretical Model, a participant who says, 'I know I should quit, but I'm not planning to do anything about it for a while,' is most likely in which stage of change?",
+    difficulty: "advanced",
+    stem: "community coalition educators working on diabetes prevention find that older adults understand the health risk but doubt they can perform the recommended behavior when peers or family members pressure them. Which strategy would BEST address the primary theoretical barrier?",
     choices: [
-      { id: "A", text: "Precontemplation" },
-      { id: "B", text: "Contemplation" },
-      { id: "C", text: "Preparation" },
-      { id: "D", text: "Action" },
+      { id: "A", text: "Skill practice with feedback to build self-efficacy" },
+      { id: "B", text: "Additional statistics about disease severity" },
+      { id: "C", text: "A description of national surveillance systems" },
+      { id: "D", text: "A summary of program budget categories" },
     ],
-    correctAnswer: "B",
+    correctAnswer: "A",
     explanation:
-      "Contemplation is the stage in which individuals are aware of a problem and are seriously thinking about changing, but have not yet made a commitment to take action within the next 30 days. The statement reflects awareness and acknowledgment of a need to quit but no immediate intent to act.",
+      "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
     rationale: {
       correct:
-        "The individual recognizes the problem and is thinking about change but places it in the future — the hallmark of Contemplation.",
+        "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
       distractors: {
-        A: "Precontemplation describes someone who has no intention of changing behavior in the foreseeable future and may not recognize the problem.",
-        B: "",
-        C: "Preparation describes someone actively planning to take action within the next 30 days.",
-        D: "Action describes someone who has already made observable behavior changes within the past six months.",
+        A: "",
+        B: "Risk statistics may address severity or knowledge, but the stem says the audience already understands the risk.",
+        C: "Surveillance systems do not build confidence or skill.",
+        D: "Budget categories are unrelated to the behavior-change barrier.",
       },
     },
-    tags: ["Transtheoretical Model", "stages of change", "smoking cessation"],
+    tags: ["self-efficacy", "Social Cognitive Theory"],
   },
+
   {
     id: "HBT-002",
     domain: "Health Behavior Theory",
-    difficulty: "intermediate",
-    stem: "A health educator wants to increase the likelihood that middle school students will practice proper handwashing. Which component of the Health Belief Model would be MOST directly addressed by showing students graphic images of bacteria found on unwashed hands?",
+    difficulty: "advanced",
+    stem: "In a university wellness center campaign on nutrition education, participants say the recommended action is important but too expensive, embarrassing, or difficult to access. Which Health Belief Model construct should the educator address first?",
     choices: [
-      { id: "A", text: "Perceived susceptibility" },
+      { id: "A", text: "Perceived barriers" },
       { id: "B", text: "Perceived severity" },
-      { id: "C", text: "Perceived barriers" },
-      { id: "D", text: "Cues to action" },
+      { id: "C", text: "Perceived susceptibility" },
+      { id: "D", text: "Perceived benefits" },
     ],
-    correctAnswer: "B",
+    correctAnswer: "A",
     explanation:
-      "Perceived severity refers to a person's belief about the seriousness of the consequences of contracting an illness or leaving it untreated. Graphic images of bacteria are intended to heighten the perceived seriousness (severity) of illness-causing pathogens found on hands.",
+      "The audience is blocked by obstacles to action, which are perceived barriers.",
     rationale: {
       correct:
-        "Showing the dangerous bacteria visually emphasizes how serious the consequences of not handwashing can be — that is perceived severity.",
+        "The audience is blocked by obstacles to action, which are perceived barriers.",
       distractors: {
-        A: "Perceived susceptibility addresses how likely a person believes they are to contract a condition, not the seriousness of it.",
-        B: "",
-        C: "Perceived barriers addresses the obstacles or costs of taking the recommended action.",
-        D: "Cues to action are triggers (internal or external) that prompt a person to take action, such as a reminder card or a friend's illness.",
+        A: "",
+        B: "Severity concerns seriousness, not obstacles.",
+        C: "Susceptibility concerns personal likelihood, not access or embarrassment.",
+        D: "Benefits are not the main issue because the action is already valued.",
       },
     },
-    tags: ["Health Belief Model", "perceived severity", "handwashing"],
+    tags: ["Health Belief Model", "perceived barriers"],
   },
+
   {
     id: "HBT-003",
     domain: "Health Behavior Theory",
-    difficulty: "advanced",
-    stem: "A community health educator notices that teens in a neighborhood are beginning to vape because their close friends vape and because they observe popular social media influencers vaping. This behavior pattern is BEST explained by which theoretical construct?",
-    choices: [
-      { id: "A", text: "Self-efficacy from Social Cognitive Theory" },
-      { id: "B", text: "Observational learning from Social Cognitive Theory" },
-      { id: "C", text: "Perceived norms from the Theory of Planned Behavior" },
-      { id: "D", text: "Reciprocal determinism from Social Cognitive Theory" },
-    ],
-    correctAnswer: "B",
-    explanation:
-      "Observational learning (modeling) describes the process by which individuals learn behaviors by watching others. The teens are imitating behaviors they observe from peers and social media influencers — a direct application of Bandura's modeling concept within Social Cognitive Theory.",
-    rationale: {
-      correct:
-        "Observational learning occurs when a person adopts a behavior after watching others perform it, which is exactly what is described here.",
-      distractors: {
-        A: "Self-efficacy refers to one's confidence in their ability to perform a behavior — not the act of imitating others.",
-        B: "",
-        C: "Perceived norms (subjective norms) in TPB relates to a person's perception of social pressure to perform a behavior, but the mechanism described is learning through observation, not normative pressure.",
-        D: "Reciprocal determinism describes the dynamic interaction between personal factors, behavior, and environment — not simply the act of imitation.",
-      },
-    },
-    tags: ["Social Cognitive Theory", "observational learning", "modeling", "vaping"],
-  },
-
-  // ─── DOMAIN 2: Health Education Planning ────────────────────────────────────
-  {
-    id: "HEP-001",
-    domain: "Health Education Planning",
-    difficulty: "foundational",
-    stem: "A health educator is planning a nutrition program for a low-income urban community. Before writing any program objectives, what should the educator do FIRST?",
-    choices: [
-      { id: "A", text: "Develop educational materials" },
-      { id: "B", text: "Conduct a needs assessment" },
-      { id: "C", text: "Identify potential funding sources" },
-      { id: "D", text: "Select an appropriate health behavior theory" },
-    ],
-    correctAnswer: "B",
-    explanation:
-      "A needs assessment is the foundational first step in program planning. It identifies the gap between the current health status and the desired health status, and reveals the specific needs, assets, and priorities of the target population — without which objectives, materials, and strategies cannot be meaningfully developed.",
-    rationale: {
-      correct:
-        "Conducting a needs assessment ensures the program is grounded in the actual needs and assets of the community before any planning proceeds.",
-      distractors: {
-        A: "Developing materials comes much later in the planning process, after needs, goals, objectives, and strategies are established.",
-        B: "",
-        C: "Identifying funding is important but is not the first step — you must know what the program will address before seeking funding.",
-        D: "Selecting a theory follows the needs assessment, once the population and behavior target are clearly identified.",
-      },
-    },
-    tags: ["program planning", "needs assessment", "PRECEDE-PROCEED", "MAPP"],
-  },
-  {
-    id: "HEP-002",
-    domain: "Health Education Planning",
     difficulty: "intermediate",
-    stem: "Which of the following program objectives is written at the LEARNING outcome level and meets criteria for a well-written behavioral objective?",
+    stem: "A participant in a mental health referral program says, 'I know I should change, and I am thinking seriously about it, but I am not ready to start this month.' Which Transtheoretical Model stage is represented?",
     choices: [
-      {
-        id: "A",
-        text: "Participants will understand the importance of physical activity.",
-      },
-      {
-        id: "B",
-        text: "The program will improve community health by the end of the year.",
-      },
-      {
-        id: "C",
-        text: "By the end of the session, 80% of participants will correctly identify three benefits of regular aerobic exercise.",
-      },
-      {
-        id: "D",
-        text: "Participants will appreciate the value of a healthy lifestyle.",
-      },
+      { id: "A", text: "Contemplation" },
+      { id: "B", text: "Precontemplation" },
+      { id: "C", text: "Action" },
+      { id: "D", text: "Maintenance" },
     ],
-    correctAnswer: "C",
+    correctAnswer: "A",
     explanation:
-      "A well-written learning objective contains four components (often referenced as ABCD): Audience (who), Behavior (observable and measurable action), Condition (when/under what circumstances), and Degree (how well/how many). Option C includes all four components and states a measurable, observable behavior.",
+      "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
     rationale: {
       correct:
-        "'By the end of the session' (Condition), '80% of participants' (Audience + Degree), 'correctly identify three benefits of regular aerobic exercise' (Behavior) — all four ABCD components are present.",
+        "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
       distractors: {
-        A: "'Understand' is not directly observable or measurable.",
-        B: "This is vague, not audience-specific, and not tied to a measurable behavior.",
-        C: "",
-        D: "'Appreciate' is an affective term that cannot be directly measured or observed.",
+        A: "",
+        B: "Precontemplation involves little or no intention to change.",
+        C: "Action requires actual behavior change.",
+        D: "Maintenance requires sustained behavior change.",
       },
     },
-    tags: ["program objectives", "ABCD objectives", "learning outcomes", "behavioral objectives"],
+    tags: ["Transtheoretical Model", "contemplation"],
   },
 
-  // ─── DOMAIN 3: Assessment & Evaluation ──────────────────────────────────────
   {
-    id: "AE-001",
-    domain: "Assessment & Evaluation",
-    difficulty: "intermediate",
-    stem: "A health educator is evaluating whether a diabetes self-management program actually reduced participants' A1C levels six months after completion. This is an example of which type of evaluation?",
-    choices: [
-      { id: "A", text: "Process evaluation" },
-      { id: "B", text: "Formative evaluation" },
-      { id: "C", text: "Summative evaluation" },
-      { id: "D", text: "Needs assessment" },
-    ],
-    correctAnswer: "C",
-    explanation:
-      "Summative evaluation measures the outcomes and overall effectiveness of a program after it has been implemented. Examining A1C level changes six months post-program directly assesses the program's impact on a health outcome.",
-    rationale: {
-      correct:
-        "Summative evaluation is conducted after the program to determine whether the intended outcomes were achieved.",
-      distractors: {
-        A: "Process evaluation monitors program delivery and fidelity during implementation — not the final health outcomes.",
-        B: "Formative evaluation is conducted before or during early program development to refine and improve the program.",
-        C: "",
-        D: "Needs assessment is conducted before the program begins to identify the gap between current and desired health status.",
-      },
-    },
-    tags: ["evaluation", "summative evaluation", "program evaluation", "diabetes"],
-  },
-  {
-    id: "AE-002",
-    domain: "Assessment & Evaluation",
-    difficulty: "advanced",
-    stem: "A health educator distributes the same knowledge test to participants before and after a four-week cardiovascular health program. The test is used to measure the same concept each time. This is BEST described as which type of reliability?",
-    choices: [
-      { id: "A", text: "Inter-rater reliability" },
-      { id: "B", text: "Test-retest reliability" },
-      { id: "C", text: "Internal consistency" },
-      { id: "D", text: "Content validity" },
-    ],
-    correctAnswer: "B",
-    explanation:
-      "Test-retest reliability measures the stability of a test over time by administering the same instrument to the same group at two different points in time and comparing the scores. This scenario describes a pre-test/post-test design using the same instrument, which assesses test-retest reliability.",
-    rationale: {
-      correct:
-        "Administering the same test at two points in time to measure consistency describes test-retest reliability.",
-      distractors: {
-        A: "Inter-rater reliability measures the degree of agreement between two or more raters or observers — not repeated test administration.",
-        B: "",
-        C: "Internal consistency measures whether items within a single test consistently measure the same construct (e.g., Cronbach's alpha) — not the same test at different times.",
-        D: "Content validity assesses whether a test adequately represents the domain it intends to measure — this is a validity concept, not reliability.",
-      },
-    },
-    tags: ["reliability", "test-retest", "evaluation tools", "measurement"],
-  },
-
-  // ─── DOMAIN 4: Advocacy & Communication ─────────────────────────────────────
-  {
-    id: "AC-001",
-    domain: "Advocacy & Communication",
-    difficulty: "foundational",
-    stem: "A health educator is communicating with a community group about the risks of lead exposure in older homes. Which of the following BEST represents health literacy-appropriate communication?",
-    choices: [
-      {
-        id: "A",
-        text: "Distributing a 12-page technical report from the EPA with supporting data tables",
-      },
-      {
-        id: "B",
-        text: "Using plain language, visual aids, and limiting content to three key action messages",
-      },
-      {
-        id: "C",
-        text: "Providing a 90-minute lecture covering all aspects of lead toxicology",
-      },
-      {
-        id: "D",
-        text: "Asking participants to read a brochure written at a tenth-grade reading level",
-      },
-    ],
-    correctAnswer: "B",
-    explanation:
-      "Health literacy-appropriate communication uses plain language (6th grade reading level or below for general audiences), visual aids, and focuses on actionable, targeted messages. Limiting content to three key messages prevents cognitive overload and improves message retention.",
-    rationale: {
-      correct:
-        "Plain language, visual aids, and a limited number of action messages are all evidence-based health literacy strategies.",
-      distractors: {
-        A: "Technical reports with data tables are not appropriate for general community audiences with varying literacy levels.",
-        B: "",
-        C: "Ninety-minute lectures covering comprehensive toxicology content are inappropriate for community health audiences and are likely to overwhelm participants.",
-        D: "A tenth-grade reading level exceeds health literacy best practice recommendations for general audiences.",
-      },
-    },
-    tags: ["health literacy", "plain language", "communication", "community health"],
-  },
-
-  // ─── DOMAIN 5: Administration & Management ───────────────────────────────────
-  {
-    id: "AM-001",
-    domain: "Administration & Management",
-    difficulty: "intermediate",
-    stem: "A school health educator wants to implement a new comprehensive sexual health curriculum. She presents data from the needs assessment, references research supporting the curriculum's effectiveness, and meets individually with the principal and parent advisory board before the school board vote. This approach BEST reflects which advocacy strategy?",
-    choices: [
-      { id: "A", text: "Coalition building" },
-      { id: "B", text: "Media advocacy" },
-      { id: "C", text: "Grassroots organizing" },
-      { id: "D", text: "Policy advocacy through stakeholder engagement" },
-    ],
-    correctAnswer: "D",
-    explanation:
-      "Policy advocacy through stakeholder engagement involves using data and evidence to influence decision-makers and building relationships with key stakeholders before a formal decision is made. Presenting data, citing research, and meeting individually with the principal and parent board are classic stakeholder engagement strategies aimed at influencing policy.",
-    rationale: {
-      correct:
-        "Using data and individual meetings with decision-makers (principal, parent board) to influence a policy vote is policy advocacy through stakeholder engagement.",
-      distractors: {
-        A: "Coalition building involves forming partnerships with multiple organizations or groups — not described here.",
-        B: "Media advocacy uses media channels to shape public opinion and influence policy — not described here.",
-        C: "Grassroots organizing mobilizes community members at the local level for collective action — not described here.",
-        D: "",
-      },
-    },
-    tags: ["advocacy", "policy", "stakeholder engagement", "school health", "sexual health education"],
-  },
-
-  // ─── DOMAIN 6: Community & Public Health ─────────────────────────────────────
-  {
-    id: "CPH-001",
-    domain: "Community & Public Health",
-    difficulty: "foundational",
-    stem: "The rate of new cases of type 2 diabetes diagnosed in a specific population over a defined period of time is BEST described by which epidemiological measure?",
-    choices: [
-      { id: "A", text: "Prevalence" },
-      { id: "B", text: "Incidence" },
-      { id: "C", text: "Attributable risk" },
-      { id: "D", text: "Relative risk" },
-    ],
-    correctAnswer: "B",
-    explanation:
-      "Incidence measures the rate of new cases of a disease occurring in a population over a specific period of time. It reflects the risk of developing the disease during that period.",
-    rationale: {
-      correct:
-        "Incidence = new cases / population at risk over a time period — this is the definition of an incidence rate.",
-      distractors: {
-        A: "Prevalence measures all existing cases (both new and old) at a given point in time or over a period — not just new cases.",
-        B: "",
-        C: "Attributable risk estimates the proportion of disease in the exposed group that can be attributed to the exposure.",
-        D: "Relative risk (risk ratio) compares the risk of disease in an exposed group to the risk in an unexposed group.",
-      },
-    },
-    tags: ["epidemiology", "incidence", "prevalence", "diabetes", "community health"],
-  },
-  {
-    id: "CPH-002",
-    domain: "Community & Public Health",
-    difficulty: "advanced",
-    stem: "A county health department wants to understand the social and environmental factors contributing to high rates of childhood asthma in one neighborhood. Which framework would BEST guide this analysis?",
-    choices: [
-      { id: "A", text: "The Health Belief Model" },
-      { id: "B", text: "The Social-Ecological Model" },
-      { id: "C", text: "The Transtheoretical Model" },
-      { id: "D", text: "Social Learning Theory" },
-    ],
-    correctAnswer: "B",
-    explanation:
-      "The Social-Ecological Model (SEM) examines health behavior and outcomes across multiple levels: individual, interpersonal, community, organizational, and policy/societal. Analyzing both social and environmental contributors to asthma requires a multilevel framework like the SEM.",
-    rationale: {
-      correct:
-        "The SEM is designed to examine health at multiple ecological levels, making it ideal for understanding both social and environmental determinants of health.",
-      distractors: {
-        A: "The Health Belief Model focuses on individual perceptions and beliefs — not environmental or systems-level factors.",
-        B: "",
-        C: "The Transtheoretical Model addresses individual readiness to change — not ecological determinants.",
-        D: "Social Learning Theory (Social Cognitive Theory) addresses individual behavior through observational learning and self-efficacy — not multilevel environmental analysis.",
-      },
-    },
-    tags: ["Social-Ecological Model", "asthma", "SDOH", "multilevel", "community health"],
-  },
-
-  // ─── DOMAIN 7: Professionalism & Ethics ──────────────────────────────────────
-  {
-    id: "PE-001",
-    domain: "Professionalism & Ethics",
-    difficulty: "intermediate",
-    stem: "A health educator receives a request from a school administrator to share the individual counseling records of students who participated in a school-based mental health program for use in a staff meeting. The health educator should FIRST:",
-    choices: [
-      {
-        id: "A",
-        text: "Share the records because the administrator has authority over school programs.",
-      },
-      {
-        id: "B",
-        text: "Consult the NCHEC Code of Ethics and relevant privacy laws before taking any action.",
-      },
-      {
-        id: "C",
-        text: "Share only summary data without individual identifying information.",
-      },
-      {
-        id: "D",
-        text: "Decline to share any records without first consulting legal counsel.",
-      },
-    ],
-    correctAnswer: "B",
-    explanation:
-      "The NCHEC Code of Ethics requires health educators to protect participant confidentiality and act in accordance with applicable laws, including FERPA and HIPAA where applicable. Before taking any action, the educator should consult the professional code of ethics and relevant privacy regulations — not automatically comply with the request.",
-    rationale: {
-      correct:
-        "Consulting the NCHEC Code of Ethics and privacy laws is the first and most professionally appropriate response to an ethically ambiguous request.",
-      distractors: {
-        A: "Administrative authority does not override participant confidentiality rights or legal privacy protections.",
-        B: "",
-        C: "Sharing summary data may be appropriate but should only occur after ethical and legal review — not as an immediate compromise.",
-        D: "Consulting legal counsel may be appropriate but is a secondary step; the code of ethics should be the first reference for an NCHEC-certified professional.",
-      },
-    },
-    tags: ["NCHEC", "ethics", "confidentiality", "FERPA", "HIPAA", "professionalism"],
-  },
-  {
-    id: "PE-002",
-    domain: "Professionalism & Ethics",
-    difficulty: "foundational",
-    stem: "A CHES (Certified Health Education Specialist) has been asked to design a program outside their area of competence. According to the NCHEC Code of Ethics, what should the health educator do?",
-    choices: [
-      {
-        id: "A",
-        text: "Accept the assignment and learn as they go to expand their professional skills.",
-      },
-      {
-        id: "B",
-        text: "Decline the assignment and recommend a more qualified colleague.",
-      },
-      {
-        id: "C",
-        text: "Accept the assignment but disclose their limitations to participants.",
-      },
-      {
-        id: "D",
-        text: "Complete the assignment using generic health education principles.",
-      },
-    ],
-    correctAnswer: "B",
-    explanation:
-      "The NCHEC Code of Ethics mandates that health educators practice only within the boundaries of their competence. When asked to work outside their area of expertise, they are ethically required to decline and refer to someone with the appropriate competence to ensure program quality and participant safety.",
-    rationale: {
-      correct:
-        "Practicing within the scope of competence is a core ethical obligation. Declining and referring to a qualified colleague upholds this principle.",
-      distractors: {
-        A: "Accepting an assignment outside competence violates the scope-of-practice principle, even with the intent to learn.",
-        B: "",
-        C: "Disclosing limitations to participants does not excuse practicing outside the scope of competence.",
-        D: "Using generic principles does not substitute for domain-specific competence and could result in an ineffective or harmful program.",
-      },
-    },
-    tags: ["CHES", "NCHEC", "scope of competence", "ethics", "referral"],
-  },
-    {
     id: "HBT-004",
     domain: "Health Behavior Theory",
-    difficulty: "intermediate",
-    stem: "A health educator is helping adults increase physical activity. Participants are asked to set weekly goals, monitor their progress, and reward themselves for meeting targets. These strategies are MOST closely associated with which construct of Social Cognitive Theory?",
+    difficulty: "advanced",
+    stem: "A FQHC lets staff try a new vaping prevention referral or reminder system for one month before deciding whether to adopt it permanently. Which Diffusion of Innovations attribute is being emphasized?",
     choices: [
-      { id: "A", text: "Reciprocal determinism" },
-      { id: "B", text: "Behavioral capability" },
-      { id: "C", text: "Self-regulation" },
-      { id: "D", text: "Observational learning" },
+      { id: "A", text: "Trialability" },
+      { id: "B", text: "Complexity" },
+      { id: "C", text: "Compatibility" },
+      { id: "D", text: "Observability" },
     ],
-    correctAnswer: "C",
+    correctAnswer: "A",
     explanation:
-      "Self-regulation involves goal setting, self-monitoring, feedback, and reinforcement. These strategies help individuals manage and maintain behavior change.",
+      "Trying an innovation on a limited basis before full adoption reflects trialability.",
     rationale: {
       correct:
-        "Goal setting, monitoring progress, and rewarding oneself are classic self-regulation strategies.",
+        "Trying an innovation on a limited basis before full adoption reflects trialability.",
       distractors: {
-        A: "Reciprocal determinism refers to interaction among personal factors, behavior, and environment.",
-        B: "Behavioral capability means having the knowledge and skills needed to perform a behavior.",
-        C: "",
-        D: "Observational learning involves learning by watching others model a behavior.",
+        A: "",
+        B: "Complexity concerns perceived difficulty.",
+        C: "Compatibility concerns fit with values and routines.",
+        D: "Observability concerns visible results.",
       },
     },
-    tags: ["Social Cognitive Theory", "self-regulation", "physical activity"],
+    tags: ["Diffusion of Innovations", "trialability"],
   },
 
   {
     id: "HBT-005",
     domain: "Health Behavior Theory",
-    difficulty: "foundational",
-    stem: "A student believes she can successfully refuse alcohol at a party because she has practiced refusal skills in class. Which construct is MOST directly reflected?",
+    difficulty: "advanced",
+    stem: "high school students say they would participate in a opioid overdose prevention program if respected peers publicly modeled the behavior and described positive results. Which Social Cognitive Theory construct is MOST directly used by peer modeling?",
     choices: [
-      { id: "A", text: "Self-efficacy" },
+      { id: "A", text: "Observational learning" },
       { id: "B", text: "Perceived severity" },
-      { id: "C", text: "Social norms" },
-      { id: "D", text: "Reinforcement" },
+      { id: "C", text: "Response bias" },
+      { id: "D", text: "Budget monitoring" },
     ],
     correctAnswer: "A",
     explanation:
-      "Self-efficacy is a person's confidence in their ability to perform a specific behavior. The student's belief that she can refuse alcohol reflects confidence in performing the refusal behavior.",
+      "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
     rationale: {
       correct:
-        "The key clue is the student's confidence that she can successfully perform the behavior.",
+        "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
       distractors: {
         A: "",
-        B: "Perceived severity concerns how serious a health consequence is believed to be.",
-        C: "Social norms concern perceived expectations or behaviors of others.",
-        D: "Reinforcement refers to consequences that increase or maintain behavior.",
+        B: "Severity is a Health Belief Model construct.",
+        C: "Response bias is an evaluation concern.",
+        D: "Budget monitoring is administrative.",
       },
     },
-    tags: ["self-efficacy", "refusal skills", "Social Cognitive Theory"],
+    tags: ["observational learning", "Social Cognitive Theory"],
+  },
+
+  {
+    id: "HBT-006",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on physical activity, state health agency educators working on physical activity find that older adults understand the health risk but doubt they can perform the recommended behavior when peers or family members pressure them. Which strategy would BEST address the primary theoretical barrier?",
+    choices: [
+      { id: "A", text: "Skill practice with feedback to build self-efficacy" },
+      { id: "B", text: "Additional statistics about disease severity" },
+      { id: "C", text: "A description of national surveillance systems" },
+      { id: "D", text: "A summary of program budget categories" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+    rationale: {
+      correct:
+        "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+      distractors: {
+        A: "",
+        B: "Risk statistics may address severity or knowledge, but the stem says the audience already understands the risk.",
+        C: "Surveillance systems do not build confidence or skill.",
+        D: "Budget categories are unrelated to the behavior-change barrier.",
+      },
+    },
+    tags: ["self-efficacy", "Social Cognitive Theory", "physical activity", "state health agency", "older adults"],
+  },
+
+  {
+    id: "HBT-007",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on HPV vaccination, in a nonprofit agency campaign on HPV vaccination, participants say the recommended action is important but too expensive, embarrassing, or difficult to access. Which Health Belief Model construct should the educator address first?",
+    choices: [
+      { id: "A", text: "Perceived barriers" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Perceived susceptibility" },
+      { id: "D", text: "Perceived benefits" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The audience is blocked by obstacles to action, which are perceived barriers.",
+    rationale: {
+      correct:
+        "The audience is blocked by obstacles to action, which are perceived barriers.",
+      distractors: {
+        A: "",
+        B: "Severity concerns seriousness, not obstacles.",
+        C: "Susceptibility concerns personal likelihood, not access or embarrassment.",
+        D: "Benefits are not the main issue because the action is already valued.",
+      },
+    },
+    tags: ["Health Belief Model", "perceived barriers", "HPV vaccination", "nonprofit agency", "rural residents"],
+  },
+
+  {
+    id: "HBT-008",
+    domain: "Health Behavior Theory",
+    difficulty: "intermediate",
+    stem: "In a rural health partnership focused on asthma management, a participant in a asthma management program says, 'I know I should change, and I am thinking seriously about it, but I am not ready to start this month.' Which Transtheoretical Model stage is represented?",
+    choices: [
+      { id: "A", text: "Contemplation" },
+      { id: "B", text: "Precontemplation" },
+      { id: "C", text: "Action" },
+      { id: "D", text: "Maintenance" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+    rationale: {
+      correct:
+        "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+      distractors: {
+        A: "",
+        B: "Precontemplation involves little or no intention to change.",
+        C: "Action requires actual behavior change.",
+        D: "Maintenance requires sustained behavior change.",
+      },
+    },
+    tags: ["Transtheoretical Model", "contemplation", "asthma management", "rural health partnership", "employees"],
+  },
+
+  {
+    id: "HBT-009",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a school district focused on STI screening, a school district lets staff try a new STI screening referral or reminder system for one month before deciding whether to adopt it permanently. Which Diffusion of Innovations attribute is being emphasized?",
+    choices: [
+      { id: "A", text: "Trialability" },
+      { id: "B", text: "Complexity" },
+      { id: "C", text: "Compatibility" },
+      { id: "D", text: "Observability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trying an innovation on a limited basis before full adoption reflects trialability.",
+    rationale: {
+      correct:
+        "Trying an innovation on a limited basis before full adoption reflects trialability.",
+      distractors: {
+        A: "",
+        B: "Complexity concerns perceived difficulty.",
+        C: "Compatibility concerns fit with values and routines.",
+        D: "Observability concerns visible results.",
+      },
+    },
+    tags: ["Diffusion of Innovations", "trialability", "STI screening", "school district", "clinic patients"],
+  },
+
+  {
+    id: "HBT-010",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a county health department focused on concussion reporting, high school students say they would participate in a concussion reporting program if respected peers publicly modeled the behavior and described positive results. Which Social Cognitive Theory construct is MOST directly used by peer modeling?",
+    choices: [
+      { id: "A", text: "Observational learning" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Response bias" },
+      { id: "D", text: "Budget monitoring" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+    rationale: {
+      correct:
+        "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+      distractors: {
+        A: "",
+        B: "Severity is a Health Belief Model construct.",
+        C: "Response bias is an evaluation concern.",
+        D: "Budget monitoring is administrative.",
+      },
+    },
+    tags: ["observational learning", "Social Cognitive Theory", "concussion reporting", "county health department", "high school students"],
+  },
+
+  {
+    id: "HBT-011",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on diabetes prevention, community coalition educators working on diabetes prevention find that older adults understand the health risk but doubt they can perform the recommended behavior when peers or family members pressure them. Which strategy would BEST address the primary theoretical barrier?",
+    choices: [
+      { id: "A", text: "Skill practice with feedback to build self-efficacy" },
+      { id: "B", text: "Additional statistics about disease severity" },
+      { id: "C", text: "A description of national surveillance systems" },
+      { id: "D", text: "A summary of program budget categories" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+    rationale: {
+      correct:
+        "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+      distractors: {
+        A: "",
+        B: "Risk statistics may address severity or knowledge, but the stem says the audience already understands the risk.",
+        C: "Surveillance systems do not build confidence or skill.",
+        D: "Budget categories are unrelated to the behavior-change barrier.",
+      },
+    },
+    tags: ["self-efficacy", "Social Cognitive Theory", "diabetes prevention", "community coalition", "older adults"],
+  },
+
+  {
+    id: "HBT-012",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on nutrition education, in a university wellness center campaign on nutrition education, participants say the recommended action is important but too expensive, embarrassing, or difficult to access. Which Health Belief Model construct should the educator address first?",
+    choices: [
+      { id: "A", text: "Perceived barriers" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Perceived susceptibility" },
+      { id: "D", text: "Perceived benefits" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The audience is blocked by obstacles to action, which are perceived barriers.",
+    rationale: {
+      correct:
+        "The audience is blocked by obstacles to action, which are perceived barriers.",
+      distractors: {
+        A: "",
+        B: "Severity concerns seriousness, not obstacles.",
+        C: "Susceptibility concerns personal likelihood, not access or embarrassment.",
+        D: "Benefits are not the main issue because the action is already valued.",
+      },
+    },
+    tags: ["Health Belief Model", "perceived barriers", "nutrition education", "university wellness center", "rural residents"],
+  },
+
+  {
+    id: "HBT-013",
+    domain: "Health Behavior Theory",
+    difficulty: "intermediate",
+    stem: "In a worksite wellness program focused on mental health referral, a participant in a mental health referral program says, 'I know I should change, and I am thinking seriously about it, but I am not ready to start this month.' Which Transtheoretical Model stage is represented?",
+    choices: [
+      { id: "A", text: "Contemplation" },
+      { id: "B", text: "Precontemplation" },
+      { id: "C", text: "Action" },
+      { id: "D", text: "Maintenance" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+    rationale: {
+      correct:
+        "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+      distractors: {
+        A: "",
+        B: "Precontemplation involves little or no intention to change.",
+        C: "Action requires actual behavior change.",
+        D: "Maintenance requires sustained behavior change.",
+      },
+    },
+    tags: ["Transtheoretical Model", "contemplation", "mental health referral", "worksite wellness program", "employees"],
+  },
+
+  {
+    id: "HBT-014",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on vaping prevention, a FQHC lets staff try a new vaping prevention referral or reminder system for one month before deciding whether to adopt it permanently. Which Diffusion of Innovations attribute is being emphasized?",
+    choices: [
+      { id: "A", text: "Trialability" },
+      { id: "B", text: "Complexity" },
+      { id: "C", text: "Compatibility" },
+      { id: "D", text: "Observability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trying an innovation on a limited basis before full adoption reflects trialability.",
+    rationale: {
+      correct:
+        "Trying an innovation on a limited basis before full adoption reflects trialability.",
+      distractors: {
+        A: "",
+        B: "Complexity concerns perceived difficulty.",
+        C: "Compatibility concerns fit with values and routines.",
+        D: "Observability concerns visible results.",
+      },
+    },
+    tags: ["Diffusion of Innovations", "trialability", "vaping prevention", "FQHC", "clinic patients"],
+  },
+
+  {
+    id: "HBT-015",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a senior center focused on opioid overdose prevention, high school students say they would participate in a opioid overdose prevention program if respected peers publicly modeled the behavior and described positive results. Which Social Cognitive Theory construct is MOST directly used by peer modeling?",
+    choices: [
+      { id: "A", text: "Observational learning" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Response bias" },
+      { id: "D", text: "Budget monitoring" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+    rationale: {
+      correct:
+        "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+      distractors: {
+        A: "",
+        B: "Severity is a Health Belief Model construct.",
+        C: "Response bias is an evaluation concern.",
+        D: "Budget monitoring is administrative.",
+      },
+    },
+    tags: ["observational learning", "Social Cognitive Theory", "opioid overdose prevention", "senior center", "high school students"],
+  },
+
+  {
+    id: "HBT-016",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on physical activity, state health agency educators working on physical activity find that older adults understand the health risk but doubt they can perform the recommended behavior when peers or family members pressure them. Which strategy would BEST address the primary theoretical barrier?",
+    choices: [
+      { id: "A", text: "Skill practice with feedback to build self-efficacy" },
+      { id: "B", text: "Additional statistics about disease severity" },
+      { id: "C", text: "A description of national surveillance systems" },
+      { id: "D", text: "A summary of program budget categories" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+    rationale: {
+      correct:
+        "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+      distractors: {
+        A: "",
+        B: "Risk statistics may address severity or knowledge, but the stem says the audience already understands the risk.",
+        C: "Surveillance systems do not build confidence or skill.",
+        D: "Budget categories are unrelated to the behavior-change barrier.",
+      },
+    },
+    tags: ["self-efficacy", "Social Cognitive Theory", "physical activity", "state health agency", "older adults"],
+  },
+
+  {
+    id: "HBT-017",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on HPV vaccination, in a nonprofit agency campaign on HPV vaccination, participants say the recommended action is important but too expensive, embarrassing, or difficult to access. Which Health Belief Model construct should the educator address first?",
+    choices: [
+      { id: "A", text: "Perceived barriers" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Perceived susceptibility" },
+      { id: "D", text: "Perceived benefits" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The audience is blocked by obstacles to action, which are perceived barriers.",
+    rationale: {
+      correct:
+        "The audience is blocked by obstacles to action, which are perceived barriers.",
+      distractors: {
+        A: "",
+        B: "Severity concerns seriousness, not obstacles.",
+        C: "Susceptibility concerns personal likelihood, not access or embarrassment.",
+        D: "Benefits are not the main issue because the action is already valued.",
+      },
+    },
+    tags: ["Health Belief Model", "perceived barriers", "HPV vaccination", "nonprofit agency", "rural residents"],
+  },
+
+  {
+    id: "HBT-018",
+    domain: "Health Behavior Theory",
+    difficulty: "intermediate",
+    stem: "In a rural health partnership focused on asthma management, a participant in a asthma management program says, 'I know I should change, and I am thinking seriously about it, but I am not ready to start this month.' Which Transtheoretical Model stage is represented?",
+    choices: [
+      { id: "A", text: "Contemplation" },
+      { id: "B", text: "Precontemplation" },
+      { id: "C", text: "Action" },
+      { id: "D", text: "Maintenance" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+    rationale: {
+      correct:
+        "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+      distractors: {
+        A: "",
+        B: "Precontemplation involves little or no intention to change.",
+        C: "Action requires actual behavior change.",
+        D: "Maintenance requires sustained behavior change.",
+      },
+    },
+    tags: ["Transtheoretical Model", "contemplation", "asthma management", "rural health partnership", "employees"],
+  },
+
+  {
+    id: "HBT-019",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a school district focused on STI screening, a school district lets staff try a new STI screening referral or reminder system for one month before deciding whether to adopt it permanently. Which Diffusion of Innovations attribute is being emphasized?",
+    choices: [
+      { id: "A", text: "Trialability" },
+      { id: "B", text: "Complexity" },
+      { id: "C", text: "Compatibility" },
+      { id: "D", text: "Observability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trying an innovation on a limited basis before full adoption reflects trialability.",
+    rationale: {
+      correct:
+        "Trying an innovation on a limited basis before full adoption reflects trialability.",
+      distractors: {
+        A: "",
+        B: "Complexity concerns perceived difficulty.",
+        C: "Compatibility concerns fit with values and routines.",
+        D: "Observability concerns visible results.",
+      },
+    },
+    tags: ["Diffusion of Innovations", "trialability", "STI screening", "school district", "clinic patients"],
+  },
+
+  {
+    id: "HBT-020",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a county health department focused on concussion reporting, high school students say they would participate in a concussion reporting program if respected peers publicly modeled the behavior and described positive results. Which Social Cognitive Theory construct is MOST directly used by peer modeling?",
+    choices: [
+      { id: "A", text: "Observational learning" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Response bias" },
+      { id: "D", text: "Budget monitoring" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+    rationale: {
+      correct:
+        "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+      distractors: {
+        A: "",
+        B: "Severity is a Health Belief Model construct.",
+        C: "Response bias is an evaluation concern.",
+        D: "Budget monitoring is administrative.",
+      },
+    },
+    tags: ["observational learning", "Social Cognitive Theory", "concussion reporting", "county health department", "high school students"],
+  },
+
+  {
+    id: "HBT-021",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on diabetes prevention, community coalition educators working on diabetes prevention find that older adults understand the health risk but doubt they can perform the recommended behavior when peers or family members pressure them. Which strategy would BEST address the primary theoretical barrier?",
+    choices: [
+      { id: "A", text: "Skill practice with feedback to build self-efficacy" },
+      { id: "B", text: "Additional statistics about disease severity" },
+      { id: "C", text: "A description of national surveillance systems" },
+      { id: "D", text: "A summary of program budget categories" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+    rationale: {
+      correct:
+        "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+      distractors: {
+        A: "",
+        B: "Risk statistics may address severity or knowledge, but the stem says the audience already understands the risk.",
+        C: "Surveillance systems do not build confidence or skill.",
+        D: "Budget categories are unrelated to the behavior-change barrier.",
+      },
+    },
+    tags: ["self-efficacy", "Social Cognitive Theory", "diabetes prevention", "community coalition", "older adults"],
+  },
+
+  {
+    id: "HBT-022",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on nutrition education, in a university wellness center campaign on nutrition education, participants say the recommended action is important but too expensive, embarrassing, or difficult to access. Which Health Belief Model construct should the educator address first?",
+    choices: [
+      { id: "A", text: "Perceived barriers" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Perceived susceptibility" },
+      { id: "D", text: "Perceived benefits" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The audience is blocked by obstacles to action, which are perceived barriers.",
+    rationale: {
+      correct:
+        "The audience is blocked by obstacles to action, which are perceived barriers.",
+      distractors: {
+        A: "",
+        B: "Severity concerns seriousness, not obstacles.",
+        C: "Susceptibility concerns personal likelihood, not access or embarrassment.",
+        D: "Benefits are not the main issue because the action is already valued.",
+      },
+    },
+    tags: ["Health Belief Model", "perceived barriers", "nutrition education", "university wellness center", "rural residents"],
+  },
+
+  {
+    id: "HBT-023",
+    domain: "Health Behavior Theory",
+    difficulty: "intermediate",
+    stem: "In a worksite wellness program focused on mental health referral, a participant in a mental health referral program says, 'I know I should change, and I am thinking seriously about it, but I am not ready to start this month.' Which Transtheoretical Model stage is represented?",
+    choices: [
+      { id: "A", text: "Contemplation" },
+      { id: "B", text: "Precontemplation" },
+      { id: "C", text: "Action" },
+      { id: "D", text: "Maintenance" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+    rationale: {
+      correct:
+        "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+      distractors: {
+        A: "",
+        B: "Precontemplation involves little or no intention to change.",
+        C: "Action requires actual behavior change.",
+        D: "Maintenance requires sustained behavior change.",
+      },
+    },
+    tags: ["Transtheoretical Model", "contemplation", "mental health referral", "worksite wellness program", "employees"],
+  },
+
+  {
+    id: "HBT-024",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on vaping prevention, a FQHC lets staff try a new vaping prevention referral or reminder system for one month before deciding whether to adopt it permanently. Which Diffusion of Innovations attribute is being emphasized?",
+    choices: [
+      { id: "A", text: "Trialability" },
+      { id: "B", text: "Complexity" },
+      { id: "C", text: "Compatibility" },
+      { id: "D", text: "Observability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trying an innovation on a limited basis before full adoption reflects trialability.",
+    rationale: {
+      correct:
+        "Trying an innovation on a limited basis before full adoption reflects trialability.",
+      distractors: {
+        A: "",
+        B: "Complexity concerns perceived difficulty.",
+        C: "Compatibility concerns fit with values and routines.",
+        D: "Observability concerns visible results.",
+      },
+    },
+    tags: ["Diffusion of Innovations", "trialability", "vaping prevention", "FQHC", "clinic patients"],
+  },
+
+  {
+    id: "HBT-025",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a senior center focused on opioid overdose prevention, high school students say they would participate in a opioid overdose prevention program if respected peers publicly modeled the behavior and described positive results. Which Social Cognitive Theory construct is MOST directly used by peer modeling?",
+    choices: [
+      { id: "A", text: "Observational learning" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Response bias" },
+      { id: "D", text: "Budget monitoring" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+    rationale: {
+      correct:
+        "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+      distractors: {
+        A: "",
+        B: "Severity is a Health Belief Model construct.",
+        C: "Response bias is an evaluation concern.",
+        D: "Budget monitoring is administrative.",
+      },
+    },
+    tags: ["observational learning", "Social Cognitive Theory", "opioid overdose prevention", "senior center", "high school students"],
+  },
+
+  {
+    id: "HBT-026",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on physical activity, state health agency educators working on physical activity find that older adults understand the health risk but doubt they can perform the recommended behavior when peers or family members pressure them. Which strategy would BEST address the primary theoretical barrier?",
+    choices: [
+      { id: "A", text: "Skill practice with feedback to build self-efficacy" },
+      { id: "B", text: "Additional statistics about disease severity" },
+      { id: "C", text: "A description of national surveillance systems" },
+      { id: "D", text: "A summary of program budget categories" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+    rationale: {
+      correct:
+        "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+      distractors: {
+        A: "",
+        B: "Risk statistics may address severity or knowledge, but the stem says the audience already understands the risk.",
+        C: "Surveillance systems do not build confidence or skill.",
+        D: "Budget categories are unrelated to the behavior-change barrier.",
+      },
+    },
+    tags: ["self-efficacy", "Social Cognitive Theory", "physical activity", "state health agency", "older adults"],
+  },
+
+  {
+    id: "HBT-027",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on HPV vaccination, in a nonprofit agency campaign on HPV vaccination, participants say the recommended action is important but too expensive, embarrassing, or difficult to access. Which Health Belief Model construct should the educator address first?",
+    choices: [
+      { id: "A", text: "Perceived barriers" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Perceived susceptibility" },
+      { id: "D", text: "Perceived benefits" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The audience is blocked by obstacles to action, which are perceived barriers.",
+    rationale: {
+      correct:
+        "The audience is blocked by obstacles to action, which are perceived barriers.",
+      distractors: {
+        A: "",
+        B: "Severity concerns seriousness, not obstacles.",
+        C: "Susceptibility concerns personal likelihood, not access or embarrassment.",
+        D: "Benefits are not the main issue because the action is already valued.",
+      },
+    },
+    tags: ["Health Belief Model", "perceived barriers", "HPV vaccination", "nonprofit agency", "rural residents"],
+  },
+
+  {
+    id: "HBT-028",
+    domain: "Health Behavior Theory",
+    difficulty: "intermediate",
+    stem: "In a rural health partnership focused on asthma management, a participant in a asthma management program says, 'I know I should change, and I am thinking seriously about it, but I am not ready to start this month.' Which Transtheoretical Model stage is represented?",
+    choices: [
+      { id: "A", text: "Contemplation" },
+      { id: "B", text: "Precontemplation" },
+      { id: "C", text: "Action" },
+      { id: "D", text: "Maintenance" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+    rationale: {
+      correct:
+        "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+      distractors: {
+        A: "",
+        B: "Precontemplation involves little or no intention to change.",
+        C: "Action requires actual behavior change.",
+        D: "Maintenance requires sustained behavior change.",
+      },
+    },
+    tags: ["Transtheoretical Model", "contemplation", "asthma management", "rural health partnership", "employees"],
+  },
+
+  {
+    id: "HBT-029",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a school district focused on STI screening, a school district lets staff try a new STI screening referral or reminder system for one month before deciding whether to adopt it permanently. Which Diffusion of Innovations attribute is being emphasized?",
+    choices: [
+      { id: "A", text: "Trialability" },
+      { id: "B", text: "Complexity" },
+      { id: "C", text: "Compatibility" },
+      { id: "D", text: "Observability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trying an innovation on a limited basis before full adoption reflects trialability.",
+    rationale: {
+      correct:
+        "Trying an innovation on a limited basis before full adoption reflects trialability.",
+      distractors: {
+        A: "",
+        B: "Complexity concerns perceived difficulty.",
+        C: "Compatibility concerns fit with values and routines.",
+        D: "Observability concerns visible results.",
+      },
+    },
+    tags: ["Diffusion of Innovations", "trialability", "STI screening", "school district", "clinic patients"],
+  },
+
+  {
+    id: "HBT-030",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a county health department focused on concussion reporting, high school students say they would participate in a concussion reporting program if respected peers publicly modeled the behavior and described positive results. Which Social Cognitive Theory construct is MOST directly used by peer modeling?",
+    choices: [
+      { id: "A", text: "Observational learning" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Response bias" },
+      { id: "D", text: "Budget monitoring" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+    rationale: {
+      correct:
+        "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+      distractors: {
+        A: "",
+        B: "Severity is a Health Belief Model construct.",
+        C: "Response bias is an evaluation concern.",
+        D: "Budget monitoring is administrative.",
+      },
+    },
+    tags: ["observational learning", "Social Cognitive Theory", "concussion reporting", "county health department", "high school students"],
+  },
+
+  {
+    id: "HBT-031",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on diabetes prevention, community coalition educators working on diabetes prevention find that older adults understand the health risk but doubt they can perform the recommended behavior when peers or family members pressure them. Which strategy would BEST address the primary theoretical barrier?",
+    choices: [
+      { id: "A", text: "Skill practice with feedback to build self-efficacy" },
+      { id: "B", text: "Additional statistics about disease severity" },
+      { id: "C", text: "A description of national surveillance systems" },
+      { id: "D", text: "A summary of program budget categories" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+    rationale: {
+      correct:
+        "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+      distractors: {
+        A: "",
+        B: "Risk statistics may address severity or knowledge, but the stem says the audience already understands the risk.",
+        C: "Surveillance systems do not build confidence or skill.",
+        D: "Budget categories are unrelated to the behavior-change barrier.",
+      },
+    },
+    tags: ["self-efficacy", "Social Cognitive Theory", "diabetes prevention", "community coalition", "older adults"],
+  },
+
+  {
+    id: "HBT-032",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on nutrition education, in a university wellness center campaign on nutrition education, participants say the recommended action is important but too expensive, embarrassing, or difficult to access. Which Health Belief Model construct should the educator address first?",
+    choices: [
+      { id: "A", text: "Perceived barriers" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Perceived susceptibility" },
+      { id: "D", text: "Perceived benefits" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The audience is blocked by obstacles to action, which are perceived barriers.",
+    rationale: {
+      correct:
+        "The audience is blocked by obstacles to action, which are perceived barriers.",
+      distractors: {
+        A: "",
+        B: "Severity concerns seriousness, not obstacles.",
+        C: "Susceptibility concerns personal likelihood, not access or embarrassment.",
+        D: "Benefits are not the main issue because the action is already valued.",
+      },
+    },
+    tags: ["Health Belief Model", "perceived barriers", "nutrition education", "university wellness center", "rural residents"],
+  },
+
+  {
+    id: "HBT-033",
+    domain: "Health Behavior Theory",
+    difficulty: "intermediate",
+    stem: "In a worksite wellness program focused on mental health referral, a participant in a mental health referral program says, 'I know I should change, and I am thinking seriously about it, but I am not ready to start this month.' Which Transtheoretical Model stage is represented?",
+    choices: [
+      { id: "A", text: "Contemplation" },
+      { id: "B", text: "Precontemplation" },
+      { id: "C", text: "Action" },
+      { id: "D", text: "Maintenance" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+    rationale: {
+      correct:
+        "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+      distractors: {
+        A: "",
+        B: "Precontemplation involves little or no intention to change.",
+        C: "Action requires actual behavior change.",
+        D: "Maintenance requires sustained behavior change.",
+      },
+    },
+    tags: ["Transtheoretical Model", "contemplation", "mental health referral", "worksite wellness program", "employees"],
+  },
+
+  {
+    id: "HBT-034",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on vaping prevention, a FQHC lets staff try a new vaping prevention referral or reminder system for one month before deciding whether to adopt it permanently. Which Diffusion of Innovations attribute is being emphasized?",
+    choices: [
+      { id: "A", text: "Trialability" },
+      { id: "B", text: "Complexity" },
+      { id: "C", text: "Compatibility" },
+      { id: "D", text: "Observability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trying an innovation on a limited basis before full adoption reflects trialability.",
+    rationale: {
+      correct:
+        "Trying an innovation on a limited basis before full adoption reflects trialability.",
+      distractors: {
+        A: "",
+        B: "Complexity concerns perceived difficulty.",
+        C: "Compatibility concerns fit with values and routines.",
+        D: "Observability concerns visible results.",
+      },
+    },
+    tags: ["Diffusion of Innovations", "trialability", "vaping prevention", "FQHC", "clinic patients"],
+  },
+
+  {
+    id: "HBT-035",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a senior center focused on opioid overdose prevention, high school students say they would participate in a opioid overdose prevention program if respected peers publicly modeled the behavior and described positive results. Which Social Cognitive Theory construct is MOST directly used by peer modeling?",
+    choices: [
+      { id: "A", text: "Observational learning" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Response bias" },
+      { id: "D", text: "Budget monitoring" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+    rationale: {
+      correct:
+        "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+      distractors: {
+        A: "",
+        B: "Severity is a Health Belief Model construct.",
+        C: "Response bias is an evaluation concern.",
+        D: "Budget monitoring is administrative.",
+      },
+    },
+    tags: ["observational learning", "Social Cognitive Theory", "opioid overdose prevention", "senior center", "high school students"],
+  },
+
+  {
+    id: "HBT-036",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on physical activity, state health agency educators working on physical activity find that older adults understand the health risk but doubt they can perform the recommended behavior when peers or family members pressure them. Which strategy would BEST address the primary theoretical barrier?",
+    choices: [
+      { id: "A", text: "Skill practice with feedback to build self-efficacy" },
+      { id: "B", text: "Additional statistics about disease severity" },
+      { id: "C", text: "A description of national surveillance systems" },
+      { id: "D", text: "A summary of program budget categories" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+    rationale: {
+      correct:
+        "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+      distractors: {
+        A: "",
+        B: "Risk statistics may address severity or knowledge, but the stem says the audience already understands the risk.",
+        C: "Surveillance systems do not build confidence or skill.",
+        D: "Budget categories are unrelated to the behavior-change barrier.",
+      },
+    },
+    tags: ["self-efficacy", "Social Cognitive Theory", "physical activity", "state health agency", "older adults"],
+  },
+
+  {
+    id: "HBT-037",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on HPV vaccination, in a nonprofit agency campaign on HPV vaccination, participants say the recommended action is important but too expensive, embarrassing, or difficult to access. Which Health Belief Model construct should the educator address first?",
+    choices: [
+      { id: "A", text: "Perceived barriers" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Perceived susceptibility" },
+      { id: "D", text: "Perceived benefits" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The audience is blocked by obstacles to action, which are perceived barriers.",
+    rationale: {
+      correct:
+        "The audience is blocked by obstacles to action, which are perceived barriers.",
+      distractors: {
+        A: "",
+        B: "Severity concerns seriousness, not obstacles.",
+        C: "Susceptibility concerns personal likelihood, not access or embarrassment.",
+        D: "Benefits are not the main issue because the action is already valued.",
+      },
+    },
+    tags: ["Health Belief Model", "perceived barriers", "HPV vaccination", "nonprofit agency", "rural residents"],
+  },
+
+  {
+    id: "HBT-038",
+    domain: "Health Behavior Theory",
+    difficulty: "intermediate",
+    stem: "In a rural health partnership focused on asthma management, a participant in a asthma management program says, 'I know I should change, and I am thinking seriously about it, but I am not ready to start this month.' Which Transtheoretical Model stage is represented?",
+    choices: [
+      { id: "A", text: "Contemplation" },
+      { id: "B", text: "Precontemplation" },
+      { id: "C", text: "Action" },
+      { id: "D", text: "Maintenance" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+    rationale: {
+      correct:
+        "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+      distractors: {
+        A: "",
+        B: "Precontemplation involves little or no intention to change.",
+        C: "Action requires actual behavior change.",
+        D: "Maintenance requires sustained behavior change.",
+      },
+    },
+    tags: ["Transtheoretical Model", "contemplation", "asthma management", "rural health partnership", "employees"],
+  },
+
+  {
+    id: "HBT-039",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a school district focused on STI screening, a school district lets staff try a new STI screening referral or reminder system for one month before deciding whether to adopt it permanently. Which Diffusion of Innovations attribute is being emphasized?",
+    choices: [
+      { id: "A", text: "Trialability" },
+      { id: "B", text: "Complexity" },
+      { id: "C", text: "Compatibility" },
+      { id: "D", text: "Observability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trying an innovation on a limited basis before full adoption reflects trialability.",
+    rationale: {
+      correct:
+        "Trying an innovation on a limited basis before full adoption reflects trialability.",
+      distractors: {
+        A: "",
+        B: "Complexity concerns perceived difficulty.",
+        C: "Compatibility concerns fit with values and routines.",
+        D: "Observability concerns visible results.",
+      },
+    },
+    tags: ["Diffusion of Innovations", "trialability", "STI screening", "school district", "clinic patients"],
+  },
+
+  {
+    id: "HBT-040",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a county health department focused on concussion reporting, high school students say they would participate in a concussion reporting program if respected peers publicly modeled the behavior and described positive results. Which Social Cognitive Theory construct is MOST directly used by peer modeling?",
+    choices: [
+      { id: "A", text: "Observational learning" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Response bias" },
+      { id: "D", text: "Budget monitoring" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+    rationale: {
+      correct:
+        "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+      distractors: {
+        A: "",
+        B: "Severity is a Health Belief Model construct.",
+        C: "Response bias is an evaluation concern.",
+        D: "Budget monitoring is administrative.",
+      },
+    },
+    tags: ["observational learning", "Social Cognitive Theory", "concussion reporting", "county health department", "high school students"],
+  },
+
+  {
+    id: "HBT-041",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on diabetes prevention, community coalition educators working on diabetes prevention find that older adults understand the health risk but doubt they can perform the recommended behavior when peers or family members pressure them. Which strategy would BEST address the primary theoretical barrier?",
+    choices: [
+      { id: "A", text: "Skill practice with feedback to build self-efficacy" },
+      { id: "B", text: "Additional statistics about disease severity" },
+      { id: "C", text: "A description of national surveillance systems" },
+      { id: "D", text: "A summary of program budget categories" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+    rationale: {
+      correct:
+        "The barrier is confidence in performing the behavior under pressure; practice with feedback builds self-efficacy.",
+      distractors: {
+        A: "",
+        B: "Risk statistics may address severity or knowledge, but the stem says the audience already understands the risk.",
+        C: "Surveillance systems do not build confidence or skill.",
+        D: "Budget categories are unrelated to the behavior-change barrier.",
+      },
+    },
+    tags: ["self-efficacy", "Social Cognitive Theory", "diabetes prevention", "community coalition", "older adults"],
+  },
+
+  {
+    id: "HBT-042",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on nutrition education, in a university wellness center campaign on nutrition education, participants say the recommended action is important but too expensive, embarrassing, or difficult to access. Which Health Belief Model construct should the educator address first?",
+    choices: [
+      { id: "A", text: "Perceived barriers" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Perceived susceptibility" },
+      { id: "D", text: "Perceived benefits" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The audience is blocked by obstacles to action, which are perceived barriers.",
+    rationale: {
+      correct:
+        "The audience is blocked by obstacles to action, which are perceived barriers.",
+      distractors: {
+        A: "",
+        B: "Severity concerns seriousness, not obstacles.",
+        C: "Susceptibility concerns personal likelihood, not access or embarrassment.",
+        D: "Benefits are not the main issue because the action is already valued.",
+      },
+    },
+    tags: ["Health Belief Model", "perceived barriers", "nutrition education", "university wellness center", "rural residents"],
+  },
+
+  {
+    id: "HBT-043",
+    domain: "Health Behavior Theory",
+    difficulty: "intermediate",
+    stem: "In a worksite wellness program focused on mental health referral, a participant in a mental health referral program says, 'I know I should change, and I am thinking seriously about it, but I am not ready to start this month.' Which Transtheoretical Model stage is represented?",
+    choices: [
+      { id: "A", text: "Contemplation" },
+      { id: "B", text: "Precontemplation" },
+      { id: "C", text: "Action" },
+      { id: "D", text: "Maintenance" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+    rationale: {
+      correct:
+        "The participant is aware of the need for change and is considering it, but has not committed to immediate action.",
+      distractors: {
+        A: "",
+        B: "Precontemplation involves little or no intention to change.",
+        C: "Action requires actual behavior change.",
+        D: "Maintenance requires sustained behavior change.",
+      },
+    },
+    tags: ["Transtheoretical Model", "contemplation", "mental health referral", "worksite wellness program", "employees"],
+  },
+
+  {
+    id: "HBT-044",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on vaping prevention, a FQHC lets staff try a new vaping prevention referral or reminder system for one month before deciding whether to adopt it permanently. Which Diffusion of Innovations attribute is being emphasized?",
+    choices: [
+      { id: "A", text: "Trialability" },
+      { id: "B", text: "Complexity" },
+      { id: "C", text: "Compatibility" },
+      { id: "D", text: "Observability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trying an innovation on a limited basis before full adoption reflects trialability.",
+    rationale: {
+      correct:
+        "Trying an innovation on a limited basis before full adoption reflects trialability.",
+      distractors: {
+        A: "",
+        B: "Complexity concerns perceived difficulty.",
+        C: "Compatibility concerns fit with values and routines.",
+        D: "Observability concerns visible results.",
+      },
+    },
+    tags: ["Diffusion of Innovations", "trialability", "vaping prevention", "FQHC", "clinic patients"],
+  },
+
+  {
+    id: "HBT-045",
+    domain: "Health Behavior Theory",
+    difficulty: "advanced",
+    stem: "In a senior center focused on opioid overdose prevention, high school students say they would participate in a opioid overdose prevention program if respected peers publicly modeled the behavior and described positive results. Which Social Cognitive Theory construct is MOST directly used by peer modeling?",
+    choices: [
+      { id: "A", text: "Observational learning" },
+      { id: "B", text: "Perceived severity" },
+      { id: "C", text: "Response bias" },
+      { id: "D", text: "Budget monitoring" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+    rationale: {
+      correct:
+        "Peer modeling uses observational learning: people learn by watching credible others perform a behavior.",
+      distractors: {
+        A: "",
+        B: "Severity is a Health Belief Model construct.",
+        C: "Response bias is an evaluation concern.",
+        D: "Budget monitoring is administrative.",
+      },
+    },
+    tags: ["observational learning", "Social Cognitive Theory", "opioid overdose prevention", "senior center", "high school students"],
+  },
+
+  {
+    id: "HEP-001",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "Before choosing activities for a nutrition education program in a FQHC, the health educator reviews local data, interviews stakeholders, and identifies available community resources. What planning step is being conducted?",
+    choices: [
+      { id: "A", text: "Needs assessment" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Budget reconciliation" },
+      { id: "D", text: "Random assignment" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+    rationale: {
+      correct:
+        "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation occurs after implementation.",
+        C: "Budget reconciliation compares planned and actual spending.",
+        D: "Random assignment is a research design procedure.",
+      },
+    },
+    tags: ["needs assessment", "program planning"],
+  },
+
+  {
+    id: "HEP-002",
+    domain: "Health Education Planning",
+    difficulty: "intermediate",
+    stem: "Which objective for a mental health referral lesson is written in the most measurable form?",
+    choices: [
+      { id: "A", text: "By the end of the session, 80% of participants will identify two recommended prevention actions." },
+      { id: "B", text: "Participants will understand the topic." },
+      { id: "C", text: "The educator will teach important information." },
+      { id: "D", text: "The community will become healthier." },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The objective includes a time frame, criterion, audience, and observable behavior.",
+    rationale: {
+      correct:
+        "The objective includes a time frame, criterion, audience, and observable behavior.",
+      distractors: {
+        A: "",
+        B: "Understand is vague and difficult to observe.",
+        C: "This describes the educator's activity, not participant performance.",
+        D: "This is too broad to evaluate.",
+      },
+    },
+    tags: ["SMART objectives", "planning"],
   },
 
   {
     id: "HEP-003",
     domain: "Health Education Planning",
-    difficulty: "intermediate",
-    stem: "A health educator writes the objective, 'By the end of the workshop, 90% of participants will demonstrate correct use of an epinephrine auto-injector using a training device.' This objective is BEST classified as which type?",
+    difficulty: "advanced",
+    stem: "A state health agency program has strong enrollment, but caregivers often leave early because transportation, childcare, or scheduling barriers are unresolved. Which planning revision is MOST appropriate?",
     choices: [
-      { id: "A", text: "Process objective" },
-      { id: "B", text: "Learning objective" },
-      { id: "C", text: "Outcome objective" },
-      { id: "D", text: "Impact objective" },
+      { id: "A", text: "Modify logistics to address the access barrier before expanding recruitment" },
+      { id: "B", text: "Add more facts about disease severity" },
+      { id: "C", text: "Remove participant feedback from planning" },
+      { id: "D", text: "Wait until final outcome data before changing anything" },
     ],
-    correctAnswer: "B",
+    correctAnswer: "A",
     explanation:
-      "This is a learning objective because it describes a measurable skill participants will demonstrate as a result of instruction.",
+      "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
     rationale: {
       correct:
-        "The objective measures a learned skill immediately after instruction.",
+        "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
       distractors: {
-        A: "A process objective describes program implementation activities, such as number of sessions delivered.",
-        B: "",
-        C: "An outcome objective usually describes later changes in health status or behavior.",
-        D: "An impact objective often refers to broader population-level change.",
+        A: "",
+        B: "Severity information does not solve access barriers.",
+        C: "Feedback is useful planning data.",
+        D: "Waiting allows a known implementation barrier to continue.",
       },
     },
-    tags: ["objectives", "learning objective", "skill demonstration"],
+    tags: ["enabling factors", "access", "planning"],
+  },
+
+  {
+    id: "HEP-004",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "A planning team maps resources, activities, outputs, short-term outcomes, and long-term outcomes for a opioid overdose prevention initiative. Which tool is being used?",
+    choices: [
+      { id: "A", text: "Logic model" },
+      { id: "B", text: "Case definition" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Frequency table" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A logic model links program resources and activities to intended outputs and outcomes.",
+    rationale: {
+      correct:
+        "A logic model links program resources and activities to intended outputs and outcomes.",
+      distractors: {
+        A: "",
+        B: "A case definition is used in surveillance.",
+        C: "A consent form supports ethical participation.",
+        D: "A frequency table summarizes data.",
+      },
+    },
+    tags: ["logic model", "program planning"],
+  },
+
+  {
+    id: "HEP-005",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "A coalition rates several possible health issues by size, seriousness, feasibility, and community concern before selecting the focus of a physical activity initiative. What is the coalition doing?",
+    choices: [
+      { id: "A", text: "Prioritizing needs" },
+      { id: "B", text: "Calculating reliability" },
+      { id: "C", text: "Conducting outcome evaluation" },
+      { id: "D", text: "Writing a media release" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition is using criteria to decide which identified need should be addressed first.",
+    rationale: {
+      correct:
+        "The coalition is using criteria to decide which identified need should be addressed first.",
+      distractors: {
+        A: "",
+        B: "Reliability concerns consistency of measurement.",
+        C: "Outcome evaluation happens after implementation.",
+        D: "A media release communicates information; it does not prioritize needs.",
+      },
+    },
+    tags: ["prioritization", "needs assessment"],
+  },
+
+  {
+    id: "HEP-006",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a school district focused on HPV vaccination, before choosing activities for a HPV vaccination program in a school district, the health educator reviews local data, interviews stakeholders, and identifies available community resources. What planning step is being conducted?",
+    choices: [
+      { id: "A", text: "Needs assessment" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Budget reconciliation" },
+      { id: "D", text: "Random assignment" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+    rationale: {
+      correct:
+        "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation occurs after implementation.",
+        C: "Budget reconciliation compares planned and actual spending.",
+        D: "Random assignment is a research design procedure.",
+      },
+    },
+    tags: ["needs assessment", "program planning", "HPV vaccination", "school district", "new mothers"],
+  },
+
+  {
+    id: "HEP-007",
+    domain: "Health Education Planning",
+    difficulty: "intermediate",
+    stem: "In a county health department focused on asthma management, which objective for a asthma management lesson is written in the most measurable form?",
+    choices: [
+      { id: "A", text: "By the end of the session, 80% of participants will identify two recommended prevention actions." },
+      { id: "B", text: "Participants will understand the topic." },
+      { id: "C", text: "The educator will teach important information." },
+      { id: "D", text: "The community will become healthier." },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The objective includes a time frame, criterion, audience, and observable behavior.",
+    rationale: {
+      correct:
+        "The objective includes a time frame, criterion, audience, and observable behavior.",
+      distractors: {
+        A: "",
+        B: "Understand is vague and difficult to observe.",
+        C: "This describes the educator's activity, not participant performance.",
+        D: "This is too broad to evaluate.",
+      },
+    },
+    tags: ["SMART objectives", "planning", "asthma management", "county health department", "middle school students"],
+  },
+
+  {
+    id: "HEP-008",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on STI screening, a community coalition program has strong enrollment, but caregivers often leave early because transportation, childcare, or scheduling barriers are unresolved. Which planning revision is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Modify logistics to address the access barrier before expanding recruitment" },
+      { id: "B", text: "Add more facts about disease severity" },
+      { id: "C", text: "Remove participant feedback from planning" },
+      { id: "D", text: "Wait until final outcome data before changing anything" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+    rationale: {
+      correct:
+        "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+      distractors: {
+        A: "",
+        B: "Severity information does not solve access barriers.",
+        C: "Feedback is useful planning data.",
+        D: "Waiting allows a known implementation barrier to continue.",
+      },
+    },
+    tags: ["enabling factors", "access", "planning", "STI screening", "community coalition", "caregivers"],
+  },
+
+  {
+    id: "HEP-009",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on concussion reporting, a planning team maps resources, activities, outputs, short-term outcomes, and long-term outcomes for a concussion reporting initiative. Which tool is being used?",
+    choices: [
+      { id: "A", text: "Logic model" },
+      { id: "B", text: "Case definition" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Frequency table" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A logic model links program resources and activities to intended outputs and outcomes.",
+    rationale: {
+      correct:
+        "A logic model links program resources and activities to intended outputs and outcomes.",
+      distractors: {
+        A: "",
+        B: "A case definition is used in surveillance.",
+        C: "A consent form supports ethical participation.",
+        D: "A frequency table summarizes data.",
+      },
+    },
+    tags: ["logic model", "program planning", "concussion reporting", "university wellness center", "parents"],
+  },
+
+  {
+    id: "HEP-010",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on diabetes prevention, a coalition rates several possible health issues by size, seriousness, feasibility, and community concern before selecting the focus of a diabetes prevention initiative. What is the coalition doing?",
+    choices: [
+      { id: "A", text: "Prioritizing needs" },
+      { id: "B", text: "Calculating reliability" },
+      { id: "C", text: "Conducting outcome evaluation" },
+      { id: "D", text: "Writing a media release" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition is using criteria to decide which identified need should be addressed first.",
+    rationale: {
+      correct:
+        "The coalition is using criteria to decide which identified need should be addressed first.",
+      distractors: {
+        A: "",
+        B: "Reliability concerns consistency of measurement.",
+        C: "Outcome evaluation happens after implementation.",
+        D: "A media release communicates information; it does not prioritize needs.",
+      },
+    },
+    tags: ["prioritization", "needs assessment", "diabetes prevention", "worksite wellness program", "college students"],
+  },
+
+  {
+    id: "HEP-011",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on nutrition education, before choosing activities for a nutrition education program in a FQHC, the health educator reviews local data, interviews stakeholders, and identifies available community resources. What planning step is being conducted?",
+    choices: [
+      { id: "A", text: "Needs assessment" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Budget reconciliation" },
+      { id: "D", text: "Random assignment" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+    rationale: {
+      correct:
+        "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation occurs after implementation.",
+        C: "Budget reconciliation compares planned and actual spending.",
+        D: "Random assignment is a research design procedure.",
+      },
+    },
+    tags: ["needs assessment", "program planning", "nutrition education", "FQHC", "new mothers"],
+  },
+
+  {
+    id: "HEP-012",
+    domain: "Health Education Planning",
+    difficulty: "intermediate",
+    stem: "In a senior center focused on mental health referral, which objective for a mental health referral lesson is written in the most measurable form?",
+    choices: [
+      { id: "A", text: "By the end of the session, 80% of participants will identify two recommended prevention actions." },
+      { id: "B", text: "Participants will understand the topic." },
+      { id: "C", text: "The educator will teach important information." },
+      { id: "D", text: "The community will become healthier." },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The objective includes a time frame, criterion, audience, and observable behavior.",
+    rationale: {
+      correct:
+        "The objective includes a time frame, criterion, audience, and observable behavior.",
+      distractors: {
+        A: "",
+        B: "Understand is vague and difficult to observe.",
+        C: "This describes the educator's activity, not participant performance.",
+        D: "This is too broad to evaluate.",
+      },
+    },
+    tags: ["SMART objectives", "planning", "mental health referral", "senior center", "middle school students"],
+  },
+
+  {
+    id: "HEP-013",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on vaping prevention, a state health agency program has strong enrollment, but caregivers often leave early because transportation, childcare, or scheduling barriers are unresolved. Which planning revision is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Modify logistics to address the access barrier before expanding recruitment" },
+      { id: "B", text: "Add more facts about disease severity" },
+      { id: "C", text: "Remove participant feedback from planning" },
+      { id: "D", text: "Wait until final outcome data before changing anything" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+    rationale: {
+      correct:
+        "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+      distractors: {
+        A: "",
+        B: "Severity information does not solve access barriers.",
+        C: "Feedback is useful planning data.",
+        D: "Waiting allows a known implementation barrier to continue.",
+      },
+    },
+    tags: ["enabling factors", "access", "planning", "vaping prevention", "state health agency", "caregivers"],
+  },
+
+  {
+    id: "HEP-014",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on opioid overdose prevention, a planning team maps resources, activities, outputs, short-term outcomes, and long-term outcomes for a opioid overdose prevention initiative. Which tool is being used?",
+    choices: [
+      { id: "A", text: "Logic model" },
+      { id: "B", text: "Case definition" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Frequency table" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A logic model links program resources and activities to intended outputs and outcomes.",
+    rationale: {
+      correct:
+        "A logic model links program resources and activities to intended outputs and outcomes.",
+      distractors: {
+        A: "",
+        B: "A case definition is used in surveillance.",
+        C: "A consent form supports ethical participation.",
+        D: "A frequency table summarizes data.",
+      },
+    },
+    tags: ["logic model", "program planning", "opioid overdose prevention", "nonprofit agency", "parents"],
+  },
+
+  {
+    id: "HEP-015",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a rural health partnership focused on physical activity, a coalition rates several possible health issues by size, seriousness, feasibility, and community concern before selecting the focus of a physical activity initiative. What is the coalition doing?",
+    choices: [
+      { id: "A", text: "Prioritizing needs" },
+      { id: "B", text: "Calculating reliability" },
+      { id: "C", text: "Conducting outcome evaluation" },
+      { id: "D", text: "Writing a media release" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition is using criteria to decide which identified need should be addressed first.",
+    rationale: {
+      correct:
+        "The coalition is using criteria to decide which identified need should be addressed first.",
+      distractors: {
+        A: "",
+        B: "Reliability concerns consistency of measurement.",
+        C: "Outcome evaluation happens after implementation.",
+        D: "A media release communicates information; it does not prioritize needs.",
+      },
+    },
+    tags: ["prioritization", "needs assessment", "physical activity", "rural health partnership", "college students"],
+  },
+
+  {
+    id: "HEP-016",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a school district focused on HPV vaccination, before choosing activities for a HPV vaccination program in a school district, the health educator reviews local data, interviews stakeholders, and identifies available community resources. What planning step is being conducted?",
+    choices: [
+      { id: "A", text: "Needs assessment" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Budget reconciliation" },
+      { id: "D", text: "Random assignment" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+    rationale: {
+      correct:
+        "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation occurs after implementation.",
+        C: "Budget reconciliation compares planned and actual spending.",
+        D: "Random assignment is a research design procedure.",
+      },
+    },
+    tags: ["needs assessment", "program planning", "HPV vaccination", "school district", "new mothers"],
+  },
+
+  {
+    id: "HEP-017",
+    domain: "Health Education Planning",
+    difficulty: "intermediate",
+    stem: "In a county health department focused on asthma management, which objective for a asthma management lesson is written in the most measurable form?",
+    choices: [
+      { id: "A", text: "By the end of the session, 80% of participants will identify two recommended prevention actions." },
+      { id: "B", text: "Participants will understand the topic." },
+      { id: "C", text: "The educator will teach important information." },
+      { id: "D", text: "The community will become healthier." },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The objective includes a time frame, criterion, audience, and observable behavior.",
+    rationale: {
+      correct:
+        "The objective includes a time frame, criterion, audience, and observable behavior.",
+      distractors: {
+        A: "",
+        B: "Understand is vague and difficult to observe.",
+        C: "This describes the educator's activity, not participant performance.",
+        D: "This is too broad to evaluate.",
+      },
+    },
+    tags: ["SMART objectives", "planning", "asthma management", "county health department", "middle school students"],
+  },
+
+  {
+    id: "HEP-018",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on STI screening, a community coalition program has strong enrollment, but caregivers often leave early because transportation, childcare, or scheduling barriers are unresolved. Which planning revision is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Modify logistics to address the access barrier before expanding recruitment" },
+      { id: "B", text: "Add more facts about disease severity" },
+      { id: "C", text: "Remove participant feedback from planning" },
+      { id: "D", text: "Wait until final outcome data before changing anything" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+    rationale: {
+      correct:
+        "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+      distractors: {
+        A: "",
+        B: "Severity information does not solve access barriers.",
+        C: "Feedback is useful planning data.",
+        D: "Waiting allows a known implementation barrier to continue.",
+      },
+    },
+    tags: ["enabling factors", "access", "planning", "STI screening", "community coalition", "caregivers"],
+  },
+
+  {
+    id: "HEP-019",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on concussion reporting, a planning team maps resources, activities, outputs, short-term outcomes, and long-term outcomes for a concussion reporting initiative. Which tool is being used?",
+    choices: [
+      { id: "A", text: "Logic model" },
+      { id: "B", text: "Case definition" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Frequency table" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A logic model links program resources and activities to intended outputs and outcomes.",
+    rationale: {
+      correct:
+        "A logic model links program resources and activities to intended outputs and outcomes.",
+      distractors: {
+        A: "",
+        B: "A case definition is used in surveillance.",
+        C: "A consent form supports ethical participation.",
+        D: "A frequency table summarizes data.",
+      },
+    },
+    tags: ["logic model", "program planning", "concussion reporting", "university wellness center", "parents"],
+  },
+
+  {
+    id: "HEP-020",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on diabetes prevention, a coalition rates several possible health issues by size, seriousness, feasibility, and community concern before selecting the focus of a diabetes prevention initiative. What is the coalition doing?",
+    choices: [
+      { id: "A", text: "Prioritizing needs" },
+      { id: "B", text: "Calculating reliability" },
+      { id: "C", text: "Conducting outcome evaluation" },
+      { id: "D", text: "Writing a media release" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition is using criteria to decide which identified need should be addressed first.",
+    rationale: {
+      correct:
+        "The coalition is using criteria to decide which identified need should be addressed first.",
+      distractors: {
+        A: "",
+        B: "Reliability concerns consistency of measurement.",
+        C: "Outcome evaluation happens after implementation.",
+        D: "A media release communicates information; it does not prioritize needs.",
+      },
+    },
+    tags: ["prioritization", "needs assessment", "diabetes prevention", "worksite wellness program", "college students"],
+  },
+
+  {
+    id: "HEP-021",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on nutrition education, before choosing activities for a nutrition education program in a FQHC, the health educator reviews local data, interviews stakeholders, and identifies available community resources. What planning step is being conducted?",
+    choices: [
+      { id: "A", text: "Needs assessment" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Budget reconciliation" },
+      { id: "D", text: "Random assignment" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+    rationale: {
+      correct:
+        "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation occurs after implementation.",
+        C: "Budget reconciliation compares planned and actual spending.",
+        D: "Random assignment is a research design procedure.",
+      },
+    },
+    tags: ["needs assessment", "program planning", "nutrition education", "FQHC", "new mothers"],
+  },
+
+  {
+    id: "HEP-022",
+    domain: "Health Education Planning",
+    difficulty: "intermediate",
+    stem: "In a senior center focused on mental health referral, which objective for a mental health referral lesson is written in the most measurable form?",
+    choices: [
+      { id: "A", text: "By the end of the session, 80% of participants will identify two recommended prevention actions." },
+      { id: "B", text: "Participants will understand the topic." },
+      { id: "C", text: "The educator will teach important information." },
+      { id: "D", text: "The community will become healthier." },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The objective includes a time frame, criterion, audience, and observable behavior.",
+    rationale: {
+      correct:
+        "The objective includes a time frame, criterion, audience, and observable behavior.",
+      distractors: {
+        A: "",
+        B: "Understand is vague and difficult to observe.",
+        C: "This describes the educator's activity, not participant performance.",
+        D: "This is too broad to evaluate.",
+      },
+    },
+    tags: ["SMART objectives", "planning", "mental health referral", "senior center", "middle school students"],
+  },
+
+  {
+    id: "HEP-023",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on vaping prevention, a state health agency program has strong enrollment, but caregivers often leave early because transportation, childcare, or scheduling barriers are unresolved. Which planning revision is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Modify logistics to address the access barrier before expanding recruitment" },
+      { id: "B", text: "Add more facts about disease severity" },
+      { id: "C", text: "Remove participant feedback from planning" },
+      { id: "D", text: "Wait until final outcome data before changing anything" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+    rationale: {
+      correct:
+        "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+      distractors: {
+        A: "",
+        B: "Severity information does not solve access barriers.",
+        C: "Feedback is useful planning data.",
+        D: "Waiting allows a known implementation barrier to continue.",
+      },
+    },
+    tags: ["enabling factors", "access", "planning", "vaping prevention", "state health agency", "caregivers"],
+  },
+
+  {
+    id: "HEP-024",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on opioid overdose prevention, a planning team maps resources, activities, outputs, short-term outcomes, and long-term outcomes for a opioid overdose prevention initiative. Which tool is being used?",
+    choices: [
+      { id: "A", text: "Logic model" },
+      { id: "B", text: "Case definition" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Frequency table" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A logic model links program resources and activities to intended outputs and outcomes.",
+    rationale: {
+      correct:
+        "A logic model links program resources and activities to intended outputs and outcomes.",
+      distractors: {
+        A: "",
+        B: "A case definition is used in surveillance.",
+        C: "A consent form supports ethical participation.",
+        D: "A frequency table summarizes data.",
+      },
+    },
+    tags: ["logic model", "program planning", "opioid overdose prevention", "nonprofit agency", "parents"],
+  },
+
+  {
+    id: "HEP-025",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a rural health partnership focused on physical activity, a coalition rates several possible health issues by size, seriousness, feasibility, and community concern before selecting the focus of a physical activity initiative. What is the coalition doing?",
+    choices: [
+      { id: "A", text: "Prioritizing needs" },
+      { id: "B", text: "Calculating reliability" },
+      { id: "C", text: "Conducting outcome evaluation" },
+      { id: "D", text: "Writing a media release" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition is using criteria to decide which identified need should be addressed first.",
+    rationale: {
+      correct:
+        "The coalition is using criteria to decide which identified need should be addressed first.",
+      distractors: {
+        A: "",
+        B: "Reliability concerns consistency of measurement.",
+        C: "Outcome evaluation happens after implementation.",
+        D: "A media release communicates information; it does not prioritize needs.",
+      },
+    },
+    tags: ["prioritization", "needs assessment", "physical activity", "rural health partnership", "college students"],
+  },
+
+  {
+    id: "HEP-026",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a school district focused on HPV vaccination, before choosing activities for a HPV vaccination program in a school district, the health educator reviews local data, interviews stakeholders, and identifies available community resources. What planning step is being conducted?",
+    choices: [
+      { id: "A", text: "Needs assessment" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Budget reconciliation" },
+      { id: "D", text: "Random assignment" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+    rationale: {
+      correct:
+        "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation occurs after implementation.",
+        C: "Budget reconciliation compares planned and actual spending.",
+        D: "Random assignment is a research design procedure.",
+      },
+    },
+    tags: ["needs assessment", "program planning", "HPV vaccination", "school district", "new mothers"],
+  },
+
+  {
+    id: "HEP-027",
+    domain: "Health Education Planning",
+    difficulty: "intermediate",
+    stem: "In a county health department focused on asthma management, which objective for a asthma management lesson is written in the most measurable form?",
+    choices: [
+      { id: "A", text: "By the end of the session, 80% of participants will identify two recommended prevention actions." },
+      { id: "B", text: "Participants will understand the topic." },
+      { id: "C", text: "The educator will teach important information." },
+      { id: "D", text: "The community will become healthier." },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The objective includes a time frame, criterion, audience, and observable behavior.",
+    rationale: {
+      correct:
+        "The objective includes a time frame, criterion, audience, and observable behavior.",
+      distractors: {
+        A: "",
+        B: "Understand is vague and difficult to observe.",
+        C: "This describes the educator's activity, not participant performance.",
+        D: "This is too broad to evaluate.",
+      },
+    },
+    tags: ["SMART objectives", "planning", "asthma management", "county health department", "middle school students"],
+  },
+
+  {
+    id: "HEP-028",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on STI screening, a community coalition program has strong enrollment, but caregivers often leave early because transportation, childcare, or scheduling barriers are unresolved. Which planning revision is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Modify logistics to address the access barrier before expanding recruitment" },
+      { id: "B", text: "Add more facts about disease severity" },
+      { id: "C", text: "Remove participant feedback from planning" },
+      { id: "D", text: "Wait until final outcome data before changing anything" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+    rationale: {
+      correct:
+        "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+      distractors: {
+        A: "",
+        B: "Severity information does not solve access barriers.",
+        C: "Feedback is useful planning data.",
+        D: "Waiting allows a known implementation barrier to continue.",
+      },
+    },
+    tags: ["enabling factors", "access", "planning", "STI screening", "community coalition", "caregivers"],
+  },
+
+  {
+    id: "HEP-029",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on concussion reporting, a planning team maps resources, activities, outputs, short-term outcomes, and long-term outcomes for a concussion reporting initiative. Which tool is being used?",
+    choices: [
+      { id: "A", text: "Logic model" },
+      { id: "B", text: "Case definition" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Frequency table" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A logic model links program resources and activities to intended outputs and outcomes.",
+    rationale: {
+      correct:
+        "A logic model links program resources and activities to intended outputs and outcomes.",
+      distractors: {
+        A: "",
+        B: "A case definition is used in surveillance.",
+        C: "A consent form supports ethical participation.",
+        D: "A frequency table summarizes data.",
+      },
+    },
+    tags: ["logic model", "program planning", "concussion reporting", "university wellness center", "parents"],
+  },
+
+  {
+    id: "HEP-030",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on diabetes prevention, a coalition rates several possible health issues by size, seriousness, feasibility, and community concern before selecting the focus of a diabetes prevention initiative. What is the coalition doing?",
+    choices: [
+      { id: "A", text: "Prioritizing needs" },
+      { id: "B", text: "Calculating reliability" },
+      { id: "C", text: "Conducting outcome evaluation" },
+      { id: "D", text: "Writing a media release" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition is using criteria to decide which identified need should be addressed first.",
+    rationale: {
+      correct:
+        "The coalition is using criteria to decide which identified need should be addressed first.",
+      distractors: {
+        A: "",
+        B: "Reliability concerns consistency of measurement.",
+        C: "Outcome evaluation happens after implementation.",
+        D: "A media release communicates information; it does not prioritize needs.",
+      },
+    },
+    tags: ["prioritization", "needs assessment", "diabetes prevention", "worksite wellness program", "college students"],
+  },
+
+  {
+    id: "HEP-031",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on nutrition education, before choosing activities for a nutrition education program in a FQHC, the health educator reviews local data, interviews stakeholders, and identifies available community resources. What planning step is being conducted?",
+    choices: [
+      { id: "A", text: "Needs assessment" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Budget reconciliation" },
+      { id: "D", text: "Random assignment" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+    rationale: {
+      correct:
+        "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation occurs after implementation.",
+        C: "Budget reconciliation compares planned and actual spending.",
+        D: "Random assignment is a research design procedure.",
+      },
+    },
+    tags: ["needs assessment", "program planning", "nutrition education", "FQHC", "new mothers"],
+  },
+
+  {
+    id: "HEP-032",
+    domain: "Health Education Planning",
+    difficulty: "intermediate",
+    stem: "In a senior center focused on mental health referral, which objective for a mental health referral lesson is written in the most measurable form?",
+    choices: [
+      { id: "A", text: "By the end of the session, 80% of participants will identify two recommended prevention actions." },
+      { id: "B", text: "Participants will understand the topic." },
+      { id: "C", text: "The educator will teach important information." },
+      { id: "D", text: "The community will become healthier." },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The objective includes a time frame, criterion, audience, and observable behavior.",
+    rationale: {
+      correct:
+        "The objective includes a time frame, criterion, audience, and observable behavior.",
+      distractors: {
+        A: "",
+        B: "Understand is vague and difficult to observe.",
+        C: "This describes the educator's activity, not participant performance.",
+        D: "This is too broad to evaluate.",
+      },
+    },
+    tags: ["SMART objectives", "planning", "mental health referral", "senior center", "middle school students"],
+  },
+
+  {
+    id: "HEP-033",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on vaping prevention, a state health agency program has strong enrollment, but caregivers often leave early because transportation, childcare, or scheduling barriers are unresolved. Which planning revision is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Modify logistics to address the access barrier before expanding recruitment" },
+      { id: "B", text: "Add more facts about disease severity" },
+      { id: "C", text: "Remove participant feedback from planning" },
+      { id: "D", text: "Wait until final outcome data before changing anything" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+    rationale: {
+      correct:
+        "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+      distractors: {
+        A: "",
+        B: "Severity information does not solve access barriers.",
+        C: "Feedback is useful planning data.",
+        D: "Waiting allows a known implementation barrier to continue.",
+      },
+    },
+    tags: ["enabling factors", "access", "planning", "vaping prevention", "state health agency", "caregivers"],
+  },
+
+  {
+    id: "HEP-034",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on opioid overdose prevention, a planning team maps resources, activities, outputs, short-term outcomes, and long-term outcomes for a opioid overdose prevention initiative. Which tool is being used?",
+    choices: [
+      { id: "A", text: "Logic model" },
+      { id: "B", text: "Case definition" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Frequency table" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A logic model links program resources and activities to intended outputs and outcomes.",
+    rationale: {
+      correct:
+        "A logic model links program resources and activities to intended outputs and outcomes.",
+      distractors: {
+        A: "",
+        B: "A case definition is used in surveillance.",
+        C: "A consent form supports ethical participation.",
+        D: "A frequency table summarizes data.",
+      },
+    },
+    tags: ["logic model", "program planning", "opioid overdose prevention", "nonprofit agency", "parents"],
+  },
+
+  {
+    id: "HEP-035",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a rural health partnership focused on physical activity, a coalition rates several possible health issues by size, seriousness, feasibility, and community concern before selecting the focus of a physical activity initiative. What is the coalition doing?",
+    choices: [
+      { id: "A", text: "Prioritizing needs" },
+      { id: "B", text: "Calculating reliability" },
+      { id: "C", text: "Conducting outcome evaluation" },
+      { id: "D", text: "Writing a media release" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition is using criteria to decide which identified need should be addressed first.",
+    rationale: {
+      correct:
+        "The coalition is using criteria to decide which identified need should be addressed first.",
+      distractors: {
+        A: "",
+        B: "Reliability concerns consistency of measurement.",
+        C: "Outcome evaluation happens after implementation.",
+        D: "A media release communicates information; it does not prioritize needs.",
+      },
+    },
+    tags: ["prioritization", "needs assessment", "physical activity", "rural health partnership", "college students"],
+  },
+
+  {
+    id: "HEP-036",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a school district focused on HPV vaccination, before choosing activities for a HPV vaccination program in a school district, the health educator reviews local data, interviews stakeholders, and identifies available community resources. What planning step is being conducted?",
+    choices: [
+      { id: "A", text: "Needs assessment" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Budget reconciliation" },
+      { id: "D", text: "Random assignment" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+    rationale: {
+      correct:
+        "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation occurs after implementation.",
+        C: "Budget reconciliation compares planned and actual spending.",
+        D: "Random assignment is a research design procedure.",
+      },
+    },
+    tags: ["needs assessment", "program planning", "HPV vaccination", "school district", "new mothers"],
+  },
+
+  {
+    id: "HEP-037",
+    domain: "Health Education Planning",
+    difficulty: "intermediate",
+    stem: "In a county health department focused on asthma management, which objective for a asthma management lesson is written in the most measurable form?",
+    choices: [
+      { id: "A", text: "By the end of the session, 80% of participants will identify two recommended prevention actions." },
+      { id: "B", text: "Participants will understand the topic." },
+      { id: "C", text: "The educator will teach important information." },
+      { id: "D", text: "The community will become healthier." },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The objective includes a time frame, criterion, audience, and observable behavior.",
+    rationale: {
+      correct:
+        "The objective includes a time frame, criterion, audience, and observable behavior.",
+      distractors: {
+        A: "",
+        B: "Understand is vague and difficult to observe.",
+        C: "This describes the educator's activity, not participant performance.",
+        D: "This is too broad to evaluate.",
+      },
+    },
+    tags: ["SMART objectives", "planning", "asthma management", "county health department", "middle school students"],
+  },
+
+  {
+    id: "HEP-038",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on STI screening, a community coalition program has strong enrollment, but caregivers often leave early because transportation, childcare, or scheduling barriers are unresolved. Which planning revision is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Modify logistics to address the access barrier before expanding recruitment" },
+      { id: "B", text: "Add more facts about disease severity" },
+      { id: "C", text: "Remove participant feedback from planning" },
+      { id: "D", text: "Wait until final outcome data before changing anything" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+    rationale: {
+      correct:
+        "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+      distractors: {
+        A: "",
+        B: "Severity information does not solve access barriers.",
+        C: "Feedback is useful planning data.",
+        D: "Waiting allows a known implementation barrier to continue.",
+      },
+    },
+    tags: ["enabling factors", "access", "planning", "STI screening", "community coalition", "caregivers"],
+  },
+
+  {
+    id: "HEP-039",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on concussion reporting, a planning team maps resources, activities, outputs, short-term outcomes, and long-term outcomes for a concussion reporting initiative. Which tool is being used?",
+    choices: [
+      { id: "A", text: "Logic model" },
+      { id: "B", text: "Case definition" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Frequency table" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A logic model links program resources and activities to intended outputs and outcomes.",
+    rationale: {
+      correct:
+        "A logic model links program resources and activities to intended outputs and outcomes.",
+      distractors: {
+        A: "",
+        B: "A case definition is used in surveillance.",
+        C: "A consent form supports ethical participation.",
+        D: "A frequency table summarizes data.",
+      },
+    },
+    tags: ["logic model", "program planning", "concussion reporting", "university wellness center", "parents"],
+  },
+
+  {
+    id: "HEP-040",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on diabetes prevention, a coalition rates several possible health issues by size, seriousness, feasibility, and community concern before selecting the focus of a diabetes prevention initiative. What is the coalition doing?",
+    choices: [
+      { id: "A", text: "Prioritizing needs" },
+      { id: "B", text: "Calculating reliability" },
+      { id: "C", text: "Conducting outcome evaluation" },
+      { id: "D", text: "Writing a media release" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition is using criteria to decide which identified need should be addressed first.",
+    rationale: {
+      correct:
+        "The coalition is using criteria to decide which identified need should be addressed first.",
+      distractors: {
+        A: "",
+        B: "Reliability concerns consistency of measurement.",
+        C: "Outcome evaluation happens after implementation.",
+        D: "A media release communicates information; it does not prioritize needs.",
+      },
+    },
+    tags: ["prioritization", "needs assessment", "diabetes prevention", "worksite wellness program", "college students"],
+  },
+
+  {
+    id: "HEP-041",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on nutrition education, before choosing activities for a nutrition education program in a FQHC, the health educator reviews local data, interviews stakeholders, and identifies available community resources. What planning step is being conducted?",
+    choices: [
+      { id: "A", text: "Needs assessment" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Budget reconciliation" },
+      { id: "D", text: "Random assignment" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+    rationale: {
+      correct:
+        "The educator is gathering information about needs, contributing factors, assets, and priorities before selecting strategies.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation occurs after implementation.",
+        C: "Budget reconciliation compares planned and actual spending.",
+        D: "Random assignment is a research design procedure.",
+      },
+    },
+    tags: ["needs assessment", "program planning", "nutrition education", "FQHC", "new mothers"],
+  },
+
+  {
+    id: "HEP-042",
+    domain: "Health Education Planning",
+    difficulty: "intermediate",
+    stem: "In a senior center focused on mental health referral, which objective for a mental health referral lesson is written in the most measurable form?",
+    choices: [
+      { id: "A", text: "By the end of the session, 80% of participants will identify two recommended prevention actions." },
+      { id: "B", text: "Participants will understand the topic." },
+      { id: "C", text: "The educator will teach important information." },
+      { id: "D", text: "The community will become healthier." },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The objective includes a time frame, criterion, audience, and observable behavior.",
+    rationale: {
+      correct:
+        "The objective includes a time frame, criterion, audience, and observable behavior.",
+      distractors: {
+        A: "",
+        B: "Understand is vague and difficult to observe.",
+        C: "This describes the educator's activity, not participant performance.",
+        D: "This is too broad to evaluate.",
+      },
+    },
+    tags: ["SMART objectives", "planning", "mental health referral", "senior center", "middle school students"],
+  },
+
+  {
+    id: "HEP-043",
+    domain: "Health Education Planning",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on vaping prevention, a state health agency program has strong enrollment, but caregivers often leave early because transportation, childcare, or scheduling barriers are unresolved. Which planning revision is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Modify logistics to address the access barrier before expanding recruitment" },
+      { id: "B", text: "Add more facts about disease severity" },
+      { id: "C", text: "Remove participant feedback from planning" },
+      { id: "D", text: "Wait until final outcome data before changing anything" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+    rationale: {
+      correct:
+        "The problem is an enabling/access barrier that limits dose received; logistics should be adjusted.",
+      distractors: {
+        A: "",
+        B: "Severity information does not solve access barriers.",
+        C: "Feedback is useful planning data.",
+        D: "Waiting allows a known implementation barrier to continue.",
+      },
+    },
+    tags: ["enabling factors", "access", "planning", "vaping prevention", "state health agency", "caregivers"],
+  },
+
+  {
+    id: "AE-001",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "A university wellness center program reports that nearly all asthma management lessons were delivered as planned, but participant behavior did not change. Which conclusion is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Implementation fidelity was high, but the desired outcome was not achieved" },
+      { id: "B", text: "The program cannot be evaluated" },
+      { id: "C", text: "The process result proves long-term effectiveness" },
+      { id: "D", text: "The program automatically had low reach" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+    rationale: {
+      correct:
+        "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+      distractors: {
+        A: "",
+        B: "Programs can be evaluated even when implemented well.",
+        C: "Process success does not prove outcomes.",
+        D: "Reach concerns who participated, which is not stated.",
+      },
+    },
+    tags: ["process evaluation", "outcome evaluation", "fidelity"],
+  },
+
+  {
+    id: "AE-002",
+    domain: "Assessment & Evaluation",
+    difficulty: "intermediate",
+    stem: "A survey item for a STI screening program asks, 'How helpful was our excellent and highly successful program?' What is the main problem?",
+    choices: [
+      { id: "A", text: "It is leading" },
+      { id: "B", text: "It is anonymous" },
+      { id: "C", text: "It is too short" },
+      { id: "D", text: "It uses response options" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The wording signals that a positive answer is expected, which can bias responses.",
+    rationale: {
+      correct:
+        "The wording signals that a positive answer is expected, which can bias responses.",
+      distractors: {
+        A: "",
+        B: "Anonymity is not the flaw.",
+        C: "Length is not the problem.",
+        D: "Response options can be appropriate when wording is neutral.",
+      },
+    },
+    tags: ["survey design", "bias"],
   },
 
   {
     id: "AE-003",
     domain: "Assessment & Evaluation",
-    difficulty: "intermediate",
-    stem: "A health educator tracks attendance, participant satisfaction, and whether all planned lessons were delivered as scheduled. This is an example of which type of evaluation?",
+    difficulty: "advanced",
+    stem: "A health educator changes several items on a validated scale before using it with middle school students. What should happen before the results guide major decisions?",
     choices: [
-      { id: "A", text: "Impact evaluation" },
-      { id: "B", text: "Outcome evaluation" },
-      { id: "C", text: "Process evaluation" },
-      { id: "D", text: "Economic evaluation" },
+      { id: "A", text: "Reassess reliability and validity with the intended audience" },
+      { id: "B", text: "Assume the original validation fully applies" },
+      { id: "C", text: "Use only favorable items" },
+      { id: "D", text: "Remove all demographic questions" },
     ],
-    correctAnswer: "C",
+    correctAnswer: "A",
     explanation:
-      "Process evaluation examines how a program is implemented, including attendance, fidelity, reach, satisfaction, and whether planned activities occurred.",
+      "Substantial item changes can affect whether the instrument measures accurately and consistently.",
     rationale: {
       correct:
-        "The educator is monitoring program delivery rather than final outcomes.",
+        "Substantial item changes can affect whether the instrument measures accurately and consistently.",
       distractors: {
-        A: "Impact evaluation examines immediate effects on knowledge, attitudes, skills, or behavior.",
-        B: "Outcome evaluation examines longer-term program results.",
-        C: "",
-        D: "Economic evaluation compares costs with outcomes or benefits.",
+        A: "",
+        B: "Original validation may not apply after major changes.",
+        C: "Selecting favorable items creates bias.",
+        D: "Removing demographics does not address measurement quality.",
       },
     },
-    tags: ["process evaluation", "program fidelity", "attendance"],
+    tags: ["validity", "reliability", "instrument adaptation"],
   },
 
   {
-    id: "ACP-002",
-    domain: "Advocacy & Communication",
-    difficulty: "foundational",
-    stem: "A health educator preparing materials for adults with limited health literacy should FIRST ensure that the materials use which approach?",
+    id: "AE-004",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "A senior center compares diabetes prevention outcomes for participants with similar nonparticipants. Which feature strengthens interpretation of program effects?",
     choices: [
-      { id: "A", text: "Medical terminology with definitions in footnotes" },
-      { id: "B", text: "Plain language and clear action steps" },
-      { id: "C", text: "Dense text to include complete information" },
-      { id: "D", text: "Technical accuracy even if readability is high" },
+      { id: "A", text: "Use of a comparison group" },
+      { id: "B", text: "Use of a slogan" },
+      { id: "C", text: "Use of a flyer count" },
+      { id: "D", text: "Use of a single testimonial" },
     ],
-    correctAnswer: "B",
+    correctAnswer: "A",
     explanation:
-      "Health-literate communication uses plain language, clear organization, visual support, and specific action steps.",
+      "A comparison group helps estimate whether observed changes may be associated with the program.",
     rationale: {
       correct:
-        "Plain language and action-oriented messaging improve comprehension and usability.",
+        "A comparison group helps estimate whether observed changes may be associated with the program.",
       distractors: {
-        A: "Footnotes do not solve the problem of difficult medical terminology.",
-        B: "",
-        C: "Dense text can overwhelm readers and reduce comprehension.",
-        D: "Accuracy matters, but materials must also be understandable and usable.",
+        A: "",
+        B: "A slogan is a communication tool.",
+        C: "Flyer counts are outputs.",
+        D: "A testimonial alone does not strengthen causal interpretation.",
       },
     },
-    tags: ["health literacy", "plain language", "communication"],
+    tags: ["evaluation design", "comparison group"],
+  },
+
+  {
+    id: "AE-005",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "A nutrition education evaluation shows improved knowledge immediately after instruction, but no behavior change at three months. What is the BEST interpretation?",
+    choices: [
+      { id: "A", text: "The program may have achieved immediate impact without sustained behavior outcome" },
+      { id: "B", text: "The program definitely had no value" },
+      { id: "C", text: "The survey must be invalid" },
+      { id: "D", text: "The budget caused the result" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+    rationale: {
+      correct:
+        "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+      distractors: {
+        A: "",
+        B: "A lack of behavior change does not mean there was no learning.",
+        C: "The stem does not prove invalid measurement.",
+        D: "Budget is not presented as the cause.",
+      },
+    },
+    tags: ["impact evaluation", "outcome evaluation"],
+  },
+
+  {
+    id: "AE-006",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on mental health referral, a nonprofit agency program reports that nearly all mental health referral lessons were delivered as planned, but participant behavior did not change. Which conclusion is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Implementation fidelity was high, but the desired outcome was not achieved" },
+      { id: "B", text: "The program cannot be evaluated" },
+      { id: "C", text: "The process result proves long-term effectiveness" },
+      { id: "D", text: "The program automatically had low reach" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+    rationale: {
+      correct:
+        "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+      distractors: {
+        A: "",
+        B: "Programs can be evaluated even when implemented well.",
+        C: "Process success does not prove outcomes.",
+        D: "Reach concerns who participated, which is not stated.",
+      },
+    },
+    tags: ["process evaluation", "outcome evaluation", "fidelity", "mental health referral", "nonprofit agency", "college students"],
+  },
+
+  {
+    id: "AE-007",
+    domain: "Assessment & Evaluation",
+    difficulty: "intermediate",
+    stem: "In a rural health partnership focused on vaping prevention, a survey item for a vaping prevention program asks, 'How helpful was our excellent and highly successful program?' What is the main problem?",
+    choices: [
+      { id: "A", text: "It is leading" },
+      { id: "B", text: "It is anonymous" },
+      { id: "C", text: "It is too short" },
+      { id: "D", text: "It uses response options" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The wording signals that a positive answer is expected, which can bias responses.",
+    rationale: {
+      correct:
+        "The wording signals that a positive answer is expected, which can bias responses.",
+      distractors: {
+        A: "",
+        B: "Anonymity is not the flaw.",
+        C: "Length is not the problem.",
+        D: "Response options can be appropriate when wording is neutral.",
+      },
+    },
+    tags: ["survey design", "bias", "vaping prevention", "rural health partnership", "new mothers"],
+  },
+
+  {
+    id: "AE-008",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a school district focused on opioid overdose prevention, a health educator changes several items on a validated scale before using it with middle school students. What should happen before the results guide major decisions?",
+    choices: [
+      { id: "A", text: "Reassess reliability and validity with the intended audience" },
+      { id: "B", text: "Assume the original validation fully applies" },
+      { id: "C", text: "Use only favorable items" },
+      { id: "D", text: "Remove all demographic questions" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+    rationale: {
+      correct:
+        "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+      distractors: {
+        A: "",
+        B: "Original validation may not apply after major changes.",
+        C: "Selecting favorable items creates bias.",
+        D: "Removing demographics does not address measurement quality.",
+      },
+    },
+    tags: ["validity", "reliability", "instrument adaptation", "opioid overdose prevention", "school district", "middle school students"],
+  },
+
+  {
+    id: "AE-009",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a county health department focused on physical activity, a county health department compares physical activity outcomes for participants with similar nonparticipants. Which feature strengthens interpretation of program effects?",
+    choices: [
+      { id: "A", text: "Use of a comparison group" },
+      { id: "B", text: "Use of a slogan" },
+      { id: "C", text: "Use of a flyer count" },
+      { id: "D", text: "Use of a single testimonial" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A comparison group helps estimate whether observed changes may be associated with the program.",
+    rationale: {
+      correct:
+        "A comparison group helps estimate whether observed changes may be associated with the program.",
+      distractors: {
+        A: "",
+        B: "A slogan is a communication tool.",
+        C: "Flyer counts are outputs.",
+        D: "A testimonial alone does not strengthen causal interpretation.",
+      },
+    },
+    tags: ["evaluation design", "comparison group", "physical activity", "county health department", "caregivers"],
+  },
+
+  {
+    id: "AE-010",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on HPV vaccination, a HPV vaccination evaluation shows improved knowledge immediately after instruction, but no behavior change at three months. What is the BEST interpretation?",
+    choices: [
+      { id: "A", text: "The program may have achieved immediate impact without sustained behavior outcome" },
+      { id: "B", text: "The program definitely had no value" },
+      { id: "C", text: "The survey must be invalid" },
+      { id: "D", text: "The budget caused the result" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+    rationale: {
+      correct:
+        "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+      distractors: {
+        A: "",
+        B: "A lack of behavior change does not mean there was no learning.",
+        C: "The stem does not prove invalid measurement.",
+        D: "Budget is not presented as the cause.",
+      },
+    },
+    tags: ["impact evaluation", "outcome evaluation", "HPV vaccination", "community coalition", "parents"],
+  },
+
+  {
+    id: "AE-011",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on asthma management, a university wellness center program reports that nearly all asthma management lessons were delivered as planned, but participant behavior did not change. Which conclusion is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Implementation fidelity was high, but the desired outcome was not achieved" },
+      { id: "B", text: "The program cannot be evaluated" },
+      { id: "C", text: "The process result proves long-term effectiveness" },
+      { id: "D", text: "The program automatically had low reach" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+    rationale: {
+      correct:
+        "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+      distractors: {
+        A: "",
+        B: "Programs can be evaluated even when implemented well.",
+        C: "Process success does not prove outcomes.",
+        D: "Reach concerns who participated, which is not stated.",
+      },
+    },
+    tags: ["process evaluation", "outcome evaluation", "fidelity", "asthma management", "university wellness center", "college students"],
+  },
+
+  {
+    id: "AE-012",
+    domain: "Assessment & Evaluation",
+    difficulty: "intermediate",
+    stem: "In a worksite wellness program focused on STI screening, a survey item for a STI screening program asks, 'How helpful was our excellent and highly successful program?' What is the main problem?",
+    choices: [
+      { id: "A", text: "It is leading" },
+      { id: "B", text: "It is anonymous" },
+      { id: "C", text: "It is too short" },
+      { id: "D", text: "It uses response options" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The wording signals that a positive answer is expected, which can bias responses.",
+    rationale: {
+      correct:
+        "The wording signals that a positive answer is expected, which can bias responses.",
+      distractors: {
+        A: "",
+        B: "Anonymity is not the flaw.",
+        C: "Length is not the problem.",
+        D: "Response options can be appropriate when wording is neutral.",
+      },
+    },
+    tags: ["survey design", "bias", "STI screening", "worksite wellness program", "new mothers"],
+  },
+
+  {
+    id: "AE-013",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on concussion reporting, a health educator changes several items on a validated scale before using it with middle school students. What should happen before the results guide major decisions?",
+    choices: [
+      { id: "A", text: "Reassess reliability and validity with the intended audience" },
+      { id: "B", text: "Assume the original validation fully applies" },
+      { id: "C", text: "Use only favorable items" },
+      { id: "D", text: "Remove all demographic questions" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+    rationale: {
+      correct:
+        "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+      distractors: {
+        A: "",
+        B: "Original validation may not apply after major changes.",
+        C: "Selecting favorable items creates bias.",
+        D: "Removing demographics does not address measurement quality.",
+      },
+    },
+    tags: ["validity", "reliability", "instrument adaptation", "concussion reporting", "FQHC", "middle school students"],
+  },
+
+  {
+    id: "AE-014",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a senior center focused on diabetes prevention, a senior center compares diabetes prevention outcomes for participants with similar nonparticipants. Which feature strengthens interpretation of program effects?",
+    choices: [
+      { id: "A", text: "Use of a comparison group" },
+      { id: "B", text: "Use of a slogan" },
+      { id: "C", text: "Use of a flyer count" },
+      { id: "D", text: "Use of a single testimonial" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A comparison group helps estimate whether observed changes may be associated with the program.",
+    rationale: {
+      correct:
+        "A comparison group helps estimate whether observed changes may be associated with the program.",
+      distractors: {
+        A: "",
+        B: "A slogan is a communication tool.",
+        C: "Flyer counts are outputs.",
+        D: "A testimonial alone does not strengthen causal interpretation.",
+      },
+    },
+    tags: ["evaluation design", "comparison group", "diabetes prevention", "senior center", "caregivers"],
+  },
+
+  {
+    id: "AE-015",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on nutrition education, a nutrition education evaluation shows improved knowledge immediately after instruction, but no behavior change at three months. What is the BEST interpretation?",
+    choices: [
+      { id: "A", text: "The program may have achieved immediate impact without sustained behavior outcome" },
+      { id: "B", text: "The program definitely had no value" },
+      { id: "C", text: "The survey must be invalid" },
+      { id: "D", text: "The budget caused the result" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+    rationale: {
+      correct:
+        "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+      distractors: {
+        A: "",
+        B: "A lack of behavior change does not mean there was no learning.",
+        C: "The stem does not prove invalid measurement.",
+        D: "Budget is not presented as the cause.",
+      },
+    },
+    tags: ["impact evaluation", "outcome evaluation", "nutrition education", "state health agency", "parents"],
+  },
+
+  {
+    id: "AE-016",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on mental health referral, a nonprofit agency program reports that nearly all mental health referral lessons were delivered as planned, but participant behavior did not change. Which conclusion is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Implementation fidelity was high, but the desired outcome was not achieved" },
+      { id: "B", text: "The program cannot be evaluated" },
+      { id: "C", text: "The process result proves long-term effectiveness" },
+      { id: "D", text: "The program automatically had low reach" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+    rationale: {
+      correct:
+        "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+      distractors: {
+        A: "",
+        B: "Programs can be evaluated even when implemented well.",
+        C: "Process success does not prove outcomes.",
+        D: "Reach concerns who participated, which is not stated.",
+      },
+    },
+    tags: ["process evaluation", "outcome evaluation", "fidelity", "mental health referral", "nonprofit agency", "college students"],
+  },
+
+  {
+    id: "AE-017",
+    domain: "Assessment & Evaluation",
+    difficulty: "intermediate",
+    stem: "In a rural health partnership focused on vaping prevention, a survey item for a vaping prevention program asks, 'How helpful was our excellent and highly successful program?' What is the main problem?",
+    choices: [
+      { id: "A", text: "It is leading" },
+      { id: "B", text: "It is anonymous" },
+      { id: "C", text: "It is too short" },
+      { id: "D", text: "It uses response options" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The wording signals that a positive answer is expected, which can bias responses.",
+    rationale: {
+      correct:
+        "The wording signals that a positive answer is expected, which can bias responses.",
+      distractors: {
+        A: "",
+        B: "Anonymity is not the flaw.",
+        C: "Length is not the problem.",
+        D: "Response options can be appropriate when wording is neutral.",
+      },
+    },
+    tags: ["survey design", "bias", "vaping prevention", "rural health partnership", "new mothers"],
+  },
+
+  {
+    id: "AE-018",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a school district focused on opioid overdose prevention, a health educator changes several items on a validated scale before using it with middle school students. What should happen before the results guide major decisions?",
+    choices: [
+      { id: "A", text: "Reassess reliability and validity with the intended audience" },
+      { id: "B", text: "Assume the original validation fully applies" },
+      { id: "C", text: "Use only favorable items" },
+      { id: "D", text: "Remove all demographic questions" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+    rationale: {
+      correct:
+        "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+      distractors: {
+        A: "",
+        B: "Original validation may not apply after major changes.",
+        C: "Selecting favorable items creates bias.",
+        D: "Removing demographics does not address measurement quality.",
+      },
+    },
+    tags: ["validity", "reliability", "instrument adaptation", "opioid overdose prevention", "school district", "middle school students"],
+  },
+
+  {
+    id: "AE-019",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a county health department focused on physical activity, a county health department compares physical activity outcomes for participants with similar nonparticipants. Which feature strengthens interpretation of program effects?",
+    choices: [
+      { id: "A", text: "Use of a comparison group" },
+      { id: "B", text: "Use of a slogan" },
+      { id: "C", text: "Use of a flyer count" },
+      { id: "D", text: "Use of a single testimonial" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A comparison group helps estimate whether observed changes may be associated with the program.",
+    rationale: {
+      correct:
+        "A comparison group helps estimate whether observed changes may be associated with the program.",
+      distractors: {
+        A: "",
+        B: "A slogan is a communication tool.",
+        C: "Flyer counts are outputs.",
+        D: "A testimonial alone does not strengthen causal interpretation.",
+      },
+    },
+    tags: ["evaluation design", "comparison group", "physical activity", "county health department", "caregivers"],
+  },
+
+  {
+    id: "AE-020",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on HPV vaccination, a HPV vaccination evaluation shows improved knowledge immediately after instruction, but no behavior change at three months. What is the BEST interpretation?",
+    choices: [
+      { id: "A", text: "The program may have achieved immediate impact without sustained behavior outcome" },
+      { id: "B", text: "The program definitely had no value" },
+      { id: "C", text: "The survey must be invalid" },
+      { id: "D", text: "The budget caused the result" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+    rationale: {
+      correct:
+        "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+      distractors: {
+        A: "",
+        B: "A lack of behavior change does not mean there was no learning.",
+        C: "The stem does not prove invalid measurement.",
+        D: "Budget is not presented as the cause.",
+      },
+    },
+    tags: ["impact evaluation", "outcome evaluation", "HPV vaccination", "community coalition", "parents"],
+  },
+
+  {
+    id: "AE-021",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on asthma management, a university wellness center program reports that nearly all asthma management lessons were delivered as planned, but participant behavior did not change. Which conclusion is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Implementation fidelity was high, but the desired outcome was not achieved" },
+      { id: "B", text: "The program cannot be evaluated" },
+      { id: "C", text: "The process result proves long-term effectiveness" },
+      { id: "D", text: "The program automatically had low reach" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+    rationale: {
+      correct:
+        "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+      distractors: {
+        A: "",
+        B: "Programs can be evaluated even when implemented well.",
+        C: "Process success does not prove outcomes.",
+        D: "Reach concerns who participated, which is not stated.",
+      },
+    },
+    tags: ["process evaluation", "outcome evaluation", "fidelity", "asthma management", "university wellness center", "college students"],
+  },
+
+  {
+    id: "AE-022",
+    domain: "Assessment & Evaluation",
+    difficulty: "intermediate",
+    stem: "In a worksite wellness program focused on STI screening, a survey item for a STI screening program asks, 'How helpful was our excellent and highly successful program?' What is the main problem?",
+    choices: [
+      { id: "A", text: "It is leading" },
+      { id: "B", text: "It is anonymous" },
+      { id: "C", text: "It is too short" },
+      { id: "D", text: "It uses response options" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The wording signals that a positive answer is expected, which can bias responses.",
+    rationale: {
+      correct:
+        "The wording signals that a positive answer is expected, which can bias responses.",
+      distractors: {
+        A: "",
+        B: "Anonymity is not the flaw.",
+        C: "Length is not the problem.",
+        D: "Response options can be appropriate when wording is neutral.",
+      },
+    },
+    tags: ["survey design", "bias", "STI screening", "worksite wellness program", "new mothers"],
+  },
+
+  {
+    id: "AE-023",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on concussion reporting, a health educator changes several items on a validated scale before using it with middle school students. What should happen before the results guide major decisions?",
+    choices: [
+      { id: "A", text: "Reassess reliability and validity with the intended audience" },
+      { id: "B", text: "Assume the original validation fully applies" },
+      { id: "C", text: "Use only favorable items" },
+      { id: "D", text: "Remove all demographic questions" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+    rationale: {
+      correct:
+        "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+      distractors: {
+        A: "",
+        B: "Original validation may not apply after major changes.",
+        C: "Selecting favorable items creates bias.",
+        D: "Removing demographics does not address measurement quality.",
+      },
+    },
+    tags: ["validity", "reliability", "instrument adaptation", "concussion reporting", "FQHC", "middle school students"],
+  },
+
+  {
+    id: "AE-024",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a senior center focused on diabetes prevention, a senior center compares diabetes prevention outcomes for participants with similar nonparticipants. Which feature strengthens interpretation of program effects?",
+    choices: [
+      { id: "A", text: "Use of a comparison group" },
+      { id: "B", text: "Use of a slogan" },
+      { id: "C", text: "Use of a flyer count" },
+      { id: "D", text: "Use of a single testimonial" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A comparison group helps estimate whether observed changes may be associated with the program.",
+    rationale: {
+      correct:
+        "A comparison group helps estimate whether observed changes may be associated with the program.",
+      distractors: {
+        A: "",
+        B: "A slogan is a communication tool.",
+        C: "Flyer counts are outputs.",
+        D: "A testimonial alone does not strengthen causal interpretation.",
+      },
+    },
+    tags: ["evaluation design", "comparison group", "diabetes prevention", "senior center", "caregivers"],
+  },
+
+  {
+    id: "AE-025",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on nutrition education, a nutrition education evaluation shows improved knowledge immediately after instruction, but no behavior change at three months. What is the BEST interpretation?",
+    choices: [
+      { id: "A", text: "The program may have achieved immediate impact without sustained behavior outcome" },
+      { id: "B", text: "The program definitely had no value" },
+      { id: "C", text: "The survey must be invalid" },
+      { id: "D", text: "The budget caused the result" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+    rationale: {
+      correct:
+        "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+      distractors: {
+        A: "",
+        B: "A lack of behavior change does not mean there was no learning.",
+        C: "The stem does not prove invalid measurement.",
+        D: "Budget is not presented as the cause.",
+      },
+    },
+    tags: ["impact evaluation", "outcome evaluation", "nutrition education", "state health agency", "parents"],
+  },
+
+  {
+    id: "AE-026",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on mental health referral, a nonprofit agency program reports that nearly all mental health referral lessons were delivered as planned, but participant behavior did not change. Which conclusion is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Implementation fidelity was high, but the desired outcome was not achieved" },
+      { id: "B", text: "The program cannot be evaluated" },
+      { id: "C", text: "The process result proves long-term effectiveness" },
+      { id: "D", text: "The program automatically had low reach" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+    rationale: {
+      correct:
+        "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+      distractors: {
+        A: "",
+        B: "Programs can be evaluated even when implemented well.",
+        C: "Process success does not prove outcomes.",
+        D: "Reach concerns who participated, which is not stated.",
+      },
+    },
+    tags: ["process evaluation", "outcome evaluation", "fidelity", "mental health referral", "nonprofit agency", "college students"],
+  },
+
+  {
+    id: "AE-027",
+    domain: "Assessment & Evaluation",
+    difficulty: "intermediate",
+    stem: "In a rural health partnership focused on vaping prevention, a survey item for a vaping prevention program asks, 'How helpful was our excellent and highly successful program?' What is the main problem?",
+    choices: [
+      { id: "A", text: "It is leading" },
+      { id: "B", text: "It is anonymous" },
+      { id: "C", text: "It is too short" },
+      { id: "D", text: "It uses response options" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The wording signals that a positive answer is expected, which can bias responses.",
+    rationale: {
+      correct:
+        "The wording signals that a positive answer is expected, which can bias responses.",
+      distractors: {
+        A: "",
+        B: "Anonymity is not the flaw.",
+        C: "Length is not the problem.",
+        D: "Response options can be appropriate when wording is neutral.",
+      },
+    },
+    tags: ["survey design", "bias", "vaping prevention", "rural health partnership", "new mothers"],
+  },
+
+  {
+    id: "AE-028",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a school district focused on opioid overdose prevention, a health educator changes several items on a validated scale before using it with middle school students. What should happen before the results guide major decisions?",
+    choices: [
+      { id: "A", text: "Reassess reliability and validity with the intended audience" },
+      { id: "B", text: "Assume the original validation fully applies" },
+      { id: "C", text: "Use only favorable items" },
+      { id: "D", text: "Remove all demographic questions" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+    rationale: {
+      correct:
+        "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+      distractors: {
+        A: "",
+        B: "Original validation may not apply after major changes.",
+        C: "Selecting favorable items creates bias.",
+        D: "Removing demographics does not address measurement quality.",
+      },
+    },
+    tags: ["validity", "reliability", "instrument adaptation", "opioid overdose prevention", "school district", "middle school students"],
+  },
+
+  {
+    id: "AE-029",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a county health department focused on physical activity, a county health department compares physical activity outcomes for participants with similar nonparticipants. Which feature strengthens interpretation of program effects?",
+    choices: [
+      { id: "A", text: "Use of a comparison group" },
+      { id: "B", text: "Use of a slogan" },
+      { id: "C", text: "Use of a flyer count" },
+      { id: "D", text: "Use of a single testimonial" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A comparison group helps estimate whether observed changes may be associated with the program.",
+    rationale: {
+      correct:
+        "A comparison group helps estimate whether observed changes may be associated with the program.",
+      distractors: {
+        A: "",
+        B: "A slogan is a communication tool.",
+        C: "Flyer counts are outputs.",
+        D: "A testimonial alone does not strengthen causal interpretation.",
+      },
+    },
+    tags: ["evaluation design", "comparison group", "physical activity", "county health department", "caregivers"],
+  },
+
+  {
+    id: "AE-030",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on HPV vaccination, a HPV vaccination evaluation shows improved knowledge immediately after instruction, but no behavior change at three months. What is the BEST interpretation?",
+    choices: [
+      { id: "A", text: "The program may have achieved immediate impact without sustained behavior outcome" },
+      { id: "B", text: "The program definitely had no value" },
+      { id: "C", text: "The survey must be invalid" },
+      { id: "D", text: "The budget caused the result" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+    rationale: {
+      correct:
+        "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+      distractors: {
+        A: "",
+        B: "A lack of behavior change does not mean there was no learning.",
+        C: "The stem does not prove invalid measurement.",
+        D: "Budget is not presented as the cause.",
+      },
+    },
+    tags: ["impact evaluation", "outcome evaluation", "HPV vaccination", "community coalition", "parents"],
+  },
+
+  {
+    id: "AE-031",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on asthma management, a university wellness center program reports that nearly all asthma management lessons were delivered as planned, but participant behavior did not change. Which conclusion is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Implementation fidelity was high, but the desired outcome was not achieved" },
+      { id: "B", text: "The program cannot be evaluated" },
+      { id: "C", text: "The process result proves long-term effectiveness" },
+      { id: "D", text: "The program automatically had low reach" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+    rationale: {
+      correct:
+        "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+      distractors: {
+        A: "",
+        B: "Programs can be evaluated even when implemented well.",
+        C: "Process success does not prove outcomes.",
+        D: "Reach concerns who participated, which is not stated.",
+      },
+    },
+    tags: ["process evaluation", "outcome evaluation", "fidelity", "asthma management", "university wellness center", "college students"],
+  },
+
+  {
+    id: "AE-032",
+    domain: "Assessment & Evaluation",
+    difficulty: "intermediate",
+    stem: "In a worksite wellness program focused on STI screening, a survey item for a STI screening program asks, 'How helpful was our excellent and highly successful program?' What is the main problem?",
+    choices: [
+      { id: "A", text: "It is leading" },
+      { id: "B", text: "It is anonymous" },
+      { id: "C", text: "It is too short" },
+      { id: "D", text: "It uses response options" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The wording signals that a positive answer is expected, which can bias responses.",
+    rationale: {
+      correct:
+        "The wording signals that a positive answer is expected, which can bias responses.",
+      distractors: {
+        A: "",
+        B: "Anonymity is not the flaw.",
+        C: "Length is not the problem.",
+        D: "Response options can be appropriate when wording is neutral.",
+      },
+    },
+    tags: ["survey design", "bias", "STI screening", "worksite wellness program", "new mothers"],
+  },
+
+  {
+    id: "AE-033",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on concussion reporting, a health educator changes several items on a validated scale before using it with middle school students. What should happen before the results guide major decisions?",
+    choices: [
+      { id: "A", text: "Reassess reliability and validity with the intended audience" },
+      { id: "B", text: "Assume the original validation fully applies" },
+      { id: "C", text: "Use only favorable items" },
+      { id: "D", text: "Remove all demographic questions" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+    rationale: {
+      correct:
+        "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+      distractors: {
+        A: "",
+        B: "Original validation may not apply after major changes.",
+        C: "Selecting favorable items creates bias.",
+        D: "Removing demographics does not address measurement quality.",
+      },
+    },
+    tags: ["validity", "reliability", "instrument adaptation", "concussion reporting", "FQHC", "middle school students"],
+  },
+
+  {
+    id: "AE-034",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a senior center focused on diabetes prevention, a senior center compares diabetes prevention outcomes for participants with similar nonparticipants. Which feature strengthens interpretation of program effects?",
+    choices: [
+      { id: "A", text: "Use of a comparison group" },
+      { id: "B", text: "Use of a slogan" },
+      { id: "C", text: "Use of a flyer count" },
+      { id: "D", text: "Use of a single testimonial" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A comparison group helps estimate whether observed changes may be associated with the program.",
+    rationale: {
+      correct:
+        "A comparison group helps estimate whether observed changes may be associated with the program.",
+      distractors: {
+        A: "",
+        B: "A slogan is a communication tool.",
+        C: "Flyer counts are outputs.",
+        D: "A testimonial alone does not strengthen causal interpretation.",
+      },
+    },
+    tags: ["evaluation design", "comparison group", "diabetes prevention", "senior center", "caregivers"],
+  },
+
+  {
+    id: "AE-035",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on nutrition education, a nutrition education evaluation shows improved knowledge immediately after instruction, but no behavior change at three months. What is the BEST interpretation?",
+    choices: [
+      { id: "A", text: "The program may have achieved immediate impact without sustained behavior outcome" },
+      { id: "B", text: "The program definitely had no value" },
+      { id: "C", text: "The survey must be invalid" },
+      { id: "D", text: "The budget caused the result" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+    rationale: {
+      correct:
+        "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+      distractors: {
+        A: "",
+        B: "A lack of behavior change does not mean there was no learning.",
+        C: "The stem does not prove invalid measurement.",
+        D: "Budget is not presented as the cause.",
+      },
+    },
+    tags: ["impact evaluation", "outcome evaluation", "nutrition education", "state health agency", "parents"],
+  },
+
+  {
+    id: "AE-036",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on mental health referral, a nonprofit agency program reports that nearly all mental health referral lessons were delivered as planned, but participant behavior did not change. Which conclusion is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Implementation fidelity was high, but the desired outcome was not achieved" },
+      { id: "B", text: "The program cannot be evaluated" },
+      { id: "C", text: "The process result proves long-term effectiveness" },
+      { id: "D", text: "The program automatically had low reach" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+    rationale: {
+      correct:
+        "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+      distractors: {
+        A: "",
+        B: "Programs can be evaluated even when implemented well.",
+        C: "Process success does not prove outcomes.",
+        D: "Reach concerns who participated, which is not stated.",
+      },
+    },
+    tags: ["process evaluation", "outcome evaluation", "fidelity", "mental health referral", "nonprofit agency", "college students"],
+  },
+
+  {
+    id: "AE-037",
+    domain: "Assessment & Evaluation",
+    difficulty: "intermediate",
+    stem: "In a rural health partnership focused on vaping prevention, a survey item for a vaping prevention program asks, 'How helpful was our excellent and highly successful program?' What is the main problem?",
+    choices: [
+      { id: "A", text: "It is leading" },
+      { id: "B", text: "It is anonymous" },
+      { id: "C", text: "It is too short" },
+      { id: "D", text: "It uses response options" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The wording signals that a positive answer is expected, which can bias responses.",
+    rationale: {
+      correct:
+        "The wording signals that a positive answer is expected, which can bias responses.",
+      distractors: {
+        A: "",
+        B: "Anonymity is not the flaw.",
+        C: "Length is not the problem.",
+        D: "Response options can be appropriate when wording is neutral.",
+      },
+    },
+    tags: ["survey design", "bias", "vaping prevention", "rural health partnership", "new mothers"],
+  },
+
+  {
+    id: "AE-038",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a school district focused on opioid overdose prevention, a health educator changes several items on a validated scale before using it with middle school students. What should happen before the results guide major decisions?",
+    choices: [
+      { id: "A", text: "Reassess reliability and validity with the intended audience" },
+      { id: "B", text: "Assume the original validation fully applies" },
+      { id: "C", text: "Use only favorable items" },
+      { id: "D", text: "Remove all demographic questions" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+    rationale: {
+      correct:
+        "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+      distractors: {
+        A: "",
+        B: "Original validation may not apply after major changes.",
+        C: "Selecting favorable items creates bias.",
+        D: "Removing demographics does not address measurement quality.",
+      },
+    },
+    tags: ["validity", "reliability", "instrument adaptation", "opioid overdose prevention", "school district", "middle school students"],
+  },
+
+  {
+    id: "AE-039",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a county health department focused on physical activity, a county health department compares physical activity outcomes for participants with similar nonparticipants. Which feature strengthens interpretation of program effects?",
+    choices: [
+      { id: "A", text: "Use of a comparison group" },
+      { id: "B", text: "Use of a slogan" },
+      { id: "C", text: "Use of a flyer count" },
+      { id: "D", text: "Use of a single testimonial" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A comparison group helps estimate whether observed changes may be associated with the program.",
+    rationale: {
+      correct:
+        "A comparison group helps estimate whether observed changes may be associated with the program.",
+      distractors: {
+        A: "",
+        B: "A slogan is a communication tool.",
+        C: "Flyer counts are outputs.",
+        D: "A testimonial alone does not strengthen causal interpretation.",
+      },
+    },
+    tags: ["evaluation design", "comparison group", "physical activity", "county health department", "caregivers"],
+  },
+
+  {
+    id: "AE-040",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on HPV vaccination, a HPV vaccination evaluation shows improved knowledge immediately after instruction, but no behavior change at three months. What is the BEST interpretation?",
+    choices: [
+      { id: "A", text: "The program may have achieved immediate impact without sustained behavior outcome" },
+      { id: "B", text: "The program definitely had no value" },
+      { id: "C", text: "The survey must be invalid" },
+      { id: "D", text: "The budget caused the result" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+    rationale: {
+      correct:
+        "Immediate knowledge gain and later behavior change are different evaluation outcomes.",
+      distractors: {
+        A: "",
+        B: "A lack of behavior change does not mean there was no learning.",
+        C: "The stem does not prove invalid measurement.",
+        D: "Budget is not presented as the cause.",
+      },
+    },
+    tags: ["impact evaluation", "outcome evaluation", "HPV vaccination", "community coalition", "parents"],
+  },
+
+  {
+    id: "AE-041",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on asthma management, a university wellness center program reports that nearly all asthma management lessons were delivered as planned, but participant behavior did not change. Which conclusion is MOST appropriate?",
+    choices: [
+      { id: "A", text: "Implementation fidelity was high, but the desired outcome was not achieved" },
+      { id: "B", text: "The program cannot be evaluated" },
+      { id: "C", text: "The process result proves long-term effectiveness" },
+      { id: "D", text: "The program automatically had low reach" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+    rationale: {
+      correct:
+        "Delivery data describe fidelity, while behavior data describe impact or outcome.",
+      distractors: {
+        A: "",
+        B: "Programs can be evaluated even when implemented well.",
+        C: "Process success does not prove outcomes.",
+        D: "Reach concerns who participated, which is not stated.",
+      },
+    },
+    tags: ["process evaluation", "outcome evaluation", "fidelity", "asthma management", "university wellness center", "college students"],
+  },
+
+  {
+    id: "AE-042",
+    domain: "Assessment & Evaluation",
+    difficulty: "intermediate",
+    stem: "In a worksite wellness program focused on STI screening, a survey item for a STI screening program asks, 'How helpful was our excellent and highly successful program?' What is the main problem?",
+    choices: [
+      { id: "A", text: "It is leading" },
+      { id: "B", text: "It is anonymous" },
+      { id: "C", text: "It is too short" },
+      { id: "D", text: "It uses response options" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The wording signals that a positive answer is expected, which can bias responses.",
+    rationale: {
+      correct:
+        "The wording signals that a positive answer is expected, which can bias responses.",
+      distractors: {
+        A: "",
+        B: "Anonymity is not the flaw.",
+        C: "Length is not the problem.",
+        D: "Response options can be appropriate when wording is neutral.",
+      },
+    },
+    tags: ["survey design", "bias", "STI screening", "worksite wellness program", "new mothers"],
+  },
+
+  {
+    id: "AE-043",
+    domain: "Assessment & Evaluation",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on concussion reporting, a health educator changes several items on a validated scale before using it with middle school students. What should happen before the results guide major decisions?",
+    choices: [
+      { id: "A", text: "Reassess reliability and validity with the intended audience" },
+      { id: "B", text: "Assume the original validation fully applies" },
+      { id: "C", text: "Use only favorable items" },
+      { id: "D", text: "Remove all demographic questions" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+    rationale: {
+      correct:
+        "Substantial item changes can affect whether the instrument measures accurately and consistently.",
+      distractors: {
+        A: "",
+        B: "Original validation may not apply after major changes.",
+        C: "Selecting favorable items creates bias.",
+        D: "Removing demographics does not address measurement quality.",
+      },
+    },
+    tags: ["validity", "reliability", "instrument adaptation", "concussion reporting", "FQHC", "middle school students"],
+  },
+
+  {
+    id: "AC-001",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "A health educator prepares testimony for a worksite wellness program decision on opioid overdose prevention. Which approach is MOST effective?",
+    choices: [
+      { id: "A", text: "Present local data, a concise health rationale, and a specific policy request" },
+      { id: "B", text: "Use emotional language only" },
+      { id: "C", text: "Provide a long technical review without an action request" },
+      { id: "D", text: "Discuss unrelated agency activities" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+    rationale: {
+      correct:
+        "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Emotion alone is not enough for credible advocacy.",
+        C: "Technical detail without a clear ask is weak for decision makers.",
+        D: "Unrelated content distracts from the policy issue.",
+      },
+    },
+    tags: ["advocacy", "policy communication"],
+  },
+
+  {
+    id: "AC-002",
+    domain: "Advocacy & Communication",
+    difficulty: "intermediate",
+    stem: "During teach-back about physical activity, a participant explains the instructions incorrectly. What should the educator do NEXT?",
+    choices: [
+      { id: "A", text: "Clarify using simpler language and ask the participant to explain again" },
+      { id: "B", text: "End the session to avoid embarrassment" },
+      { id: "C", text: "Document noncompliance immediately" },
+      { id: "D", text: "Assume understanding will improve later" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+    rationale: {
+      correct:
+        "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+      distractors: {
+        A: "",
+        B: "Ending the session leaves confusion unresolved.",
+        C: "Misunderstanding is not noncompliance.",
+        D: "Assuming understanding is unsafe.",
+      },
+    },
+    tags: ["teach-back", "health literacy"],
+  },
+
+  {
+    id: "AC-003",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "A public health agency must communicate about HPV vaccination while some details are still uncertain. Which message strategy is BEST?",
+    choices: [
+      { id: "A", text: "State what is known, acknowledge uncertainty, and give clear protective actions" },
+      { id: "B", text: "Wait until every detail is certain" },
+      { id: "C", text: "Speculate confidently to reduce concern" },
+      { id: "D", text: "Use technical language only" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Risk communication should be timely, transparent, accurate, and action-oriented.",
+    rationale: {
+      correct:
+        "Risk communication should be timely, transparent, accurate, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Delay can increase harm.",
+        C: "Speculation can mislead the public.",
+        D: "Technical language can reduce understanding.",
+      },
+    },
+    tags: ["risk communication", "public messaging"],
+  },
+
+  {
+    id: "AC-004",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "A handout for high school students with limited literacy must explain asthma management. Which format is MOST appropriate?",
+    choices: [
+      { id: "A", text: "One page with plain language, visuals, headings, and key action steps" },
+      { id: "B", text: "A dense technical report" },
+      { id: "C", text: "A journal article for researchers" },
+      { id: "D", text: "A policy memo with unexplained acronyms" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Plain language, visuals, and clear action steps improve usability and comprehension.",
+    rationale: {
+      correct:
+        "Plain language, visuals, and clear action steps improve usability and comprehension.",
+      distractors: {
+        A: "",
+        B: "Dense reports are harder to use.",
+        C: "Research articles are not designed for general audiences.",
+        D: "Unexplained acronyms reduce comprehension.",
+      },
+    },
+    tags: ["plain language", "health literacy"],
+  },
+
+  {
+    id: "AC-005",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "A campaign on STI screening needs credibility with an audience that distrusts government messages but trusts local clinicians. Which strategy is BEST?",
+    choices: [
+      { id: "A", text: "Equip trusted clinicians with clear, evidence-based talking points" },
+      { id: "B", text: "Send only anonymous government mailers" },
+      { id: "C", text: "Avoid the topic entirely" },
+      { id: "D", text: "Use technical jargon to sound authoritative" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trusted messengers can improve message acceptance and credibility.",
+    rationale: {
+      correct:
+        "Trusted messengers can improve message acceptance and credibility.",
+      distractors: {
+        A: "",
+        B: "Mailers from a distrusted source may be ineffective.",
+        C: "Avoidance does not address the health need.",
+        D: "Jargon may reduce trust and comprehension.",
+      },
+    },
+    tags: ["trusted messenger", "communication"],
+  },
+
+  {
+    id: "AC-006",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a rural health partnership focused on concussion reporting, a health educator prepares testimony for a rural health partnership decision on concussion reporting. Which approach is MOST effective?",
+    choices: [
+      { id: "A", text: "Present local data, a concise health rationale, and a specific policy request" },
+      { id: "B", text: "Use emotional language only" },
+      { id: "C", text: "Provide a long technical review without an action request" },
+      { id: "D", text: "Discuss unrelated agency activities" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+    rationale: {
+      correct:
+        "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Emotion alone is not enough for credible advocacy.",
+        C: "Technical detail without a clear ask is weak for decision makers.",
+        D: "Unrelated content distracts from the policy issue.",
+      },
+    },
+    tags: ["advocacy", "policy communication", "concussion reporting", "rural health partnership", "rural residents"],
+  },
+
+  {
+    id: "AC-007",
+    domain: "Advocacy & Communication",
+    difficulty: "intermediate",
+    stem: "In a school district focused on diabetes prevention, during teach-back about diabetes prevention, a participant explains the instructions incorrectly. What should the educator do NEXT?",
+    choices: [
+      { id: "A", text: "Clarify using simpler language and ask the participant to explain again" },
+      { id: "B", text: "End the session to avoid embarrassment" },
+      { id: "C", text: "Document noncompliance immediately" },
+      { id: "D", text: "Assume understanding will improve later" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+    rationale: {
+      correct:
+        "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+      distractors: {
+        A: "",
+        B: "Ending the session leaves confusion unresolved.",
+        C: "Misunderstanding is not noncompliance.",
+        D: "Assuming understanding is unsafe.",
+      },
+    },
+    tags: ["teach-back", "health literacy", "diabetes prevention", "school district", "employees"],
+  },
+
+  {
+    id: "AC-008",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a county health department focused on nutrition education, a public health agency must communicate about nutrition education while some details are still uncertain. Which message strategy is BEST?",
+    choices: [
+      { id: "A", text: "State what is known, acknowledge uncertainty, and give clear protective actions" },
+      { id: "B", text: "Wait until every detail is certain" },
+      { id: "C", text: "Speculate confidently to reduce concern" },
+      { id: "D", text: "Use technical language only" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Risk communication should be timely, transparent, accurate, and action-oriented.",
+    rationale: {
+      correct:
+        "Risk communication should be timely, transparent, accurate, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Delay can increase harm.",
+        C: "Speculation can mislead the public.",
+        D: "Technical language can reduce understanding.",
+      },
+    },
+    tags: ["risk communication", "public messaging", "nutrition education", "county health department", "clinic patients"],
+  },
+
+  {
+    id: "AC-009",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on mental health referral, a handout for high school students with limited literacy must explain mental health referral. Which format is MOST appropriate?",
+    choices: [
+      { id: "A", text: "One page with plain language, visuals, headings, and key action steps" },
+      { id: "B", text: "A dense technical report" },
+      { id: "C", text: "A journal article for researchers" },
+      { id: "D", text: "A policy memo with unexplained acronyms" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Plain language, visuals, and clear action steps improve usability and comprehension.",
+    rationale: {
+      correct:
+        "Plain language, visuals, and clear action steps improve usability and comprehension.",
+      distractors: {
+        A: "",
+        B: "Dense reports are harder to use.",
+        C: "Research articles are not designed for general audiences.",
+        D: "Unexplained acronyms reduce comprehension.",
+      },
+    },
+    tags: ["plain language", "health literacy", "mental health referral", "community coalition", "high school students"],
+  },
+
+  {
+    id: "AC-010",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on vaping prevention, a campaign on vaping prevention needs credibility with an audience that distrusts government messages but trusts local clinicians. Which strategy is BEST?",
+    choices: [
+      { id: "A", text: "Equip trusted clinicians with clear, evidence-based talking points" },
+      { id: "B", text: "Send only anonymous government mailers" },
+      { id: "C", text: "Avoid the topic entirely" },
+      { id: "D", text: "Use technical jargon to sound authoritative" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trusted messengers can improve message acceptance and credibility.",
+    rationale: {
+      correct:
+        "Trusted messengers can improve message acceptance and credibility.",
+      distractors: {
+        A: "",
+        B: "Mailers from a distrusted source may be ineffective.",
+        C: "Avoidance does not address the health need.",
+        D: "Jargon may reduce trust and comprehension.",
+      },
+    },
+    tags: ["trusted messenger", "communication", "vaping prevention", "university wellness center", "older adults"],
+  },
+
+  {
+    id: "AC-011",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on opioid overdose prevention, a health educator prepares testimony for a worksite wellness program decision on opioid overdose prevention. Which approach is MOST effective?",
+    choices: [
+      { id: "A", text: "Present local data, a concise health rationale, and a specific policy request" },
+      { id: "B", text: "Use emotional language only" },
+      { id: "C", text: "Provide a long technical review without an action request" },
+      { id: "D", text: "Discuss unrelated agency activities" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+    rationale: {
+      correct:
+        "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Emotion alone is not enough for credible advocacy.",
+        C: "Technical detail without a clear ask is weak for decision makers.",
+        D: "Unrelated content distracts from the policy issue.",
+      },
+    },
+    tags: ["advocacy", "policy communication", "opioid overdose prevention", "worksite wellness program", "rural residents"],
+  },
+
+  {
+    id: "AC-012",
+    domain: "Advocacy & Communication",
+    difficulty: "intermediate",
+    stem: "In a FQHC focused on physical activity, during teach-back about physical activity, a participant explains the instructions incorrectly. What should the educator do NEXT?",
+    choices: [
+      { id: "A", text: "Clarify using simpler language and ask the participant to explain again" },
+      { id: "B", text: "End the session to avoid embarrassment" },
+      { id: "C", text: "Document noncompliance immediately" },
+      { id: "D", text: "Assume understanding will improve later" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+    rationale: {
+      correct:
+        "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+      distractors: {
+        A: "",
+        B: "Ending the session leaves confusion unresolved.",
+        C: "Misunderstanding is not noncompliance.",
+        D: "Assuming understanding is unsafe.",
+      },
+    },
+    tags: ["teach-back", "health literacy", "physical activity", "FQHC", "employees"],
+  },
+
+  {
+    id: "AC-013",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a senior center focused on HPV vaccination, a public health agency must communicate about HPV vaccination while some details are still uncertain. Which message strategy is BEST?",
+    choices: [
+      { id: "A", text: "State what is known, acknowledge uncertainty, and give clear protective actions" },
+      { id: "B", text: "Wait until every detail is certain" },
+      { id: "C", text: "Speculate confidently to reduce concern" },
+      { id: "D", text: "Use technical language only" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Risk communication should be timely, transparent, accurate, and action-oriented.",
+    rationale: {
+      correct:
+        "Risk communication should be timely, transparent, accurate, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Delay can increase harm.",
+        C: "Speculation can mislead the public.",
+        D: "Technical language can reduce understanding.",
+      },
+    },
+    tags: ["risk communication", "public messaging", "HPV vaccination", "senior center", "clinic patients"],
+  },
+
+  {
+    id: "AC-014",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on asthma management, a handout for high school students with limited literacy must explain asthma management. Which format is MOST appropriate?",
+    choices: [
+      { id: "A", text: "One page with plain language, visuals, headings, and key action steps" },
+      { id: "B", text: "A dense technical report" },
+      { id: "C", text: "A journal article for researchers" },
+      { id: "D", text: "A policy memo with unexplained acronyms" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Plain language, visuals, and clear action steps improve usability and comprehension.",
+    rationale: {
+      correct:
+        "Plain language, visuals, and clear action steps improve usability and comprehension.",
+      distractors: {
+        A: "",
+        B: "Dense reports are harder to use.",
+        C: "Research articles are not designed for general audiences.",
+        D: "Unexplained acronyms reduce comprehension.",
+      },
+    },
+    tags: ["plain language", "health literacy", "asthma management", "state health agency", "high school students"],
+  },
+
+  {
+    id: "AC-015",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on STI screening, a campaign on STI screening needs credibility with an audience that distrusts government messages but trusts local clinicians. Which strategy is BEST?",
+    choices: [
+      { id: "A", text: "Equip trusted clinicians with clear, evidence-based talking points" },
+      { id: "B", text: "Send only anonymous government mailers" },
+      { id: "C", text: "Avoid the topic entirely" },
+      { id: "D", text: "Use technical jargon to sound authoritative" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trusted messengers can improve message acceptance and credibility.",
+    rationale: {
+      correct:
+        "Trusted messengers can improve message acceptance and credibility.",
+      distractors: {
+        A: "",
+        B: "Mailers from a distrusted source may be ineffective.",
+        C: "Avoidance does not address the health need.",
+        D: "Jargon may reduce trust and comprehension.",
+      },
+    },
+    tags: ["trusted messenger", "communication", "STI screening", "nonprofit agency", "older adults"],
+  },
+
+  {
+    id: "AC-016",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a rural health partnership focused on concussion reporting, a health educator prepares testimony for a rural health partnership decision on concussion reporting. Which approach is MOST effective?",
+    choices: [
+      { id: "A", text: "Present local data, a concise health rationale, and a specific policy request" },
+      { id: "B", text: "Use emotional language only" },
+      { id: "C", text: "Provide a long technical review without an action request" },
+      { id: "D", text: "Discuss unrelated agency activities" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+    rationale: {
+      correct:
+        "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Emotion alone is not enough for credible advocacy.",
+        C: "Technical detail without a clear ask is weak for decision makers.",
+        D: "Unrelated content distracts from the policy issue.",
+      },
+    },
+    tags: ["advocacy", "policy communication", "concussion reporting", "rural health partnership", "rural residents"],
+  },
+
+  {
+    id: "AC-017",
+    domain: "Advocacy & Communication",
+    difficulty: "intermediate",
+    stem: "In a school district focused on diabetes prevention, during teach-back about diabetes prevention, a participant explains the instructions incorrectly. What should the educator do NEXT?",
+    choices: [
+      { id: "A", text: "Clarify using simpler language and ask the participant to explain again" },
+      { id: "B", text: "End the session to avoid embarrassment" },
+      { id: "C", text: "Document noncompliance immediately" },
+      { id: "D", text: "Assume understanding will improve later" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+    rationale: {
+      correct:
+        "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+      distractors: {
+        A: "",
+        B: "Ending the session leaves confusion unresolved.",
+        C: "Misunderstanding is not noncompliance.",
+        D: "Assuming understanding is unsafe.",
+      },
+    },
+    tags: ["teach-back", "health literacy", "diabetes prevention", "school district", "employees"],
+  },
+
+  {
+    id: "AC-018",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a county health department focused on nutrition education, a public health agency must communicate about nutrition education while some details are still uncertain. Which message strategy is BEST?",
+    choices: [
+      { id: "A", text: "State what is known, acknowledge uncertainty, and give clear protective actions" },
+      { id: "B", text: "Wait until every detail is certain" },
+      { id: "C", text: "Speculate confidently to reduce concern" },
+      { id: "D", text: "Use technical language only" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Risk communication should be timely, transparent, accurate, and action-oriented.",
+    rationale: {
+      correct:
+        "Risk communication should be timely, transparent, accurate, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Delay can increase harm.",
+        C: "Speculation can mislead the public.",
+        D: "Technical language can reduce understanding.",
+      },
+    },
+    tags: ["risk communication", "public messaging", "nutrition education", "county health department", "clinic patients"],
+  },
+
+  {
+    id: "AC-019",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on mental health referral, a handout for high school students with limited literacy must explain mental health referral. Which format is MOST appropriate?",
+    choices: [
+      { id: "A", text: "One page with plain language, visuals, headings, and key action steps" },
+      { id: "B", text: "A dense technical report" },
+      { id: "C", text: "A journal article for researchers" },
+      { id: "D", text: "A policy memo with unexplained acronyms" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Plain language, visuals, and clear action steps improve usability and comprehension.",
+    rationale: {
+      correct:
+        "Plain language, visuals, and clear action steps improve usability and comprehension.",
+      distractors: {
+        A: "",
+        B: "Dense reports are harder to use.",
+        C: "Research articles are not designed for general audiences.",
+        D: "Unexplained acronyms reduce comprehension.",
+      },
+    },
+    tags: ["plain language", "health literacy", "mental health referral", "community coalition", "high school students"],
+  },
+
+  {
+    id: "AC-020",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on vaping prevention, a campaign on vaping prevention needs credibility with an audience that distrusts government messages but trusts local clinicians. Which strategy is BEST?",
+    choices: [
+      { id: "A", text: "Equip trusted clinicians with clear, evidence-based talking points" },
+      { id: "B", text: "Send only anonymous government mailers" },
+      { id: "C", text: "Avoid the topic entirely" },
+      { id: "D", text: "Use technical jargon to sound authoritative" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trusted messengers can improve message acceptance and credibility.",
+    rationale: {
+      correct:
+        "Trusted messengers can improve message acceptance and credibility.",
+      distractors: {
+        A: "",
+        B: "Mailers from a distrusted source may be ineffective.",
+        C: "Avoidance does not address the health need.",
+        D: "Jargon may reduce trust and comprehension.",
+      },
+    },
+    tags: ["trusted messenger", "communication", "vaping prevention", "university wellness center", "older adults"],
+  },
+
+  {
+    id: "AC-021",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on opioid overdose prevention, a health educator prepares testimony for a worksite wellness program decision on opioid overdose prevention. Which approach is MOST effective?",
+    choices: [
+      { id: "A", text: "Present local data, a concise health rationale, and a specific policy request" },
+      { id: "B", text: "Use emotional language only" },
+      { id: "C", text: "Provide a long technical review without an action request" },
+      { id: "D", text: "Discuss unrelated agency activities" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+    rationale: {
+      correct:
+        "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Emotion alone is not enough for credible advocacy.",
+        C: "Technical detail without a clear ask is weak for decision makers.",
+        D: "Unrelated content distracts from the policy issue.",
+      },
+    },
+    tags: ["advocacy", "policy communication", "opioid overdose prevention", "worksite wellness program", "rural residents"],
+  },
+
+  {
+    id: "AC-022",
+    domain: "Advocacy & Communication",
+    difficulty: "intermediate",
+    stem: "In a FQHC focused on physical activity, during teach-back about physical activity, a participant explains the instructions incorrectly. What should the educator do NEXT?",
+    choices: [
+      { id: "A", text: "Clarify using simpler language and ask the participant to explain again" },
+      { id: "B", text: "End the session to avoid embarrassment" },
+      { id: "C", text: "Document noncompliance immediately" },
+      { id: "D", text: "Assume understanding will improve later" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+    rationale: {
+      correct:
+        "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+      distractors: {
+        A: "",
+        B: "Ending the session leaves confusion unresolved.",
+        C: "Misunderstanding is not noncompliance.",
+        D: "Assuming understanding is unsafe.",
+      },
+    },
+    tags: ["teach-back", "health literacy", "physical activity", "FQHC", "employees"],
+  },
+
+  {
+    id: "AC-023",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a senior center focused on HPV vaccination, a public health agency must communicate about HPV vaccination while some details are still uncertain. Which message strategy is BEST?",
+    choices: [
+      { id: "A", text: "State what is known, acknowledge uncertainty, and give clear protective actions" },
+      { id: "B", text: "Wait until every detail is certain" },
+      { id: "C", text: "Speculate confidently to reduce concern" },
+      { id: "D", text: "Use technical language only" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Risk communication should be timely, transparent, accurate, and action-oriented.",
+    rationale: {
+      correct:
+        "Risk communication should be timely, transparent, accurate, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Delay can increase harm.",
+        C: "Speculation can mislead the public.",
+        D: "Technical language can reduce understanding.",
+      },
+    },
+    tags: ["risk communication", "public messaging", "HPV vaccination", "senior center", "clinic patients"],
+  },
+
+  {
+    id: "AC-024",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on asthma management, a handout for high school students with limited literacy must explain asthma management. Which format is MOST appropriate?",
+    choices: [
+      { id: "A", text: "One page with plain language, visuals, headings, and key action steps" },
+      { id: "B", text: "A dense technical report" },
+      { id: "C", text: "A journal article for researchers" },
+      { id: "D", text: "A policy memo with unexplained acronyms" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Plain language, visuals, and clear action steps improve usability and comprehension.",
+    rationale: {
+      correct:
+        "Plain language, visuals, and clear action steps improve usability and comprehension.",
+      distractors: {
+        A: "",
+        B: "Dense reports are harder to use.",
+        C: "Research articles are not designed for general audiences.",
+        D: "Unexplained acronyms reduce comprehension.",
+      },
+    },
+    tags: ["plain language", "health literacy", "asthma management", "state health agency", "high school students"],
+  },
+
+  {
+    id: "AC-025",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on STI screening, a campaign on STI screening needs credibility with an audience that distrusts government messages but trusts local clinicians. Which strategy is BEST?",
+    choices: [
+      { id: "A", text: "Equip trusted clinicians with clear, evidence-based talking points" },
+      { id: "B", text: "Send only anonymous government mailers" },
+      { id: "C", text: "Avoid the topic entirely" },
+      { id: "D", text: "Use technical jargon to sound authoritative" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trusted messengers can improve message acceptance and credibility.",
+    rationale: {
+      correct:
+        "Trusted messengers can improve message acceptance and credibility.",
+      distractors: {
+        A: "",
+        B: "Mailers from a distrusted source may be ineffective.",
+        C: "Avoidance does not address the health need.",
+        D: "Jargon may reduce trust and comprehension.",
+      },
+    },
+    tags: ["trusted messenger", "communication", "STI screening", "nonprofit agency", "older adults"],
+  },
+
+  {
+    id: "AC-026",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a rural health partnership focused on concussion reporting, a health educator prepares testimony for a rural health partnership decision on concussion reporting. Which approach is MOST effective?",
+    choices: [
+      { id: "A", text: "Present local data, a concise health rationale, and a specific policy request" },
+      { id: "B", text: "Use emotional language only" },
+      { id: "C", text: "Provide a long technical review without an action request" },
+      { id: "D", text: "Discuss unrelated agency activities" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+    rationale: {
+      correct:
+        "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Emotion alone is not enough for credible advocacy.",
+        C: "Technical detail without a clear ask is weak for decision makers.",
+        D: "Unrelated content distracts from the policy issue.",
+      },
+    },
+    tags: ["advocacy", "policy communication", "concussion reporting", "rural health partnership", "rural residents"],
+  },
+
+  {
+    id: "AC-027",
+    domain: "Advocacy & Communication",
+    difficulty: "intermediate",
+    stem: "In a school district focused on diabetes prevention, during teach-back about diabetes prevention, a participant explains the instructions incorrectly. What should the educator do NEXT?",
+    choices: [
+      { id: "A", text: "Clarify using simpler language and ask the participant to explain again" },
+      { id: "B", text: "End the session to avoid embarrassment" },
+      { id: "C", text: "Document noncompliance immediately" },
+      { id: "D", text: "Assume understanding will improve later" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+    rationale: {
+      correct:
+        "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+      distractors: {
+        A: "",
+        B: "Ending the session leaves confusion unresolved.",
+        C: "Misunderstanding is not noncompliance.",
+        D: "Assuming understanding is unsafe.",
+      },
+    },
+    tags: ["teach-back", "health literacy", "diabetes prevention", "school district", "employees"],
+  },
+
+  {
+    id: "AC-028",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a county health department focused on nutrition education, a public health agency must communicate about nutrition education while some details are still uncertain. Which message strategy is BEST?",
+    choices: [
+      { id: "A", text: "State what is known, acknowledge uncertainty, and give clear protective actions" },
+      { id: "B", text: "Wait until every detail is certain" },
+      { id: "C", text: "Speculate confidently to reduce concern" },
+      { id: "D", text: "Use technical language only" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Risk communication should be timely, transparent, accurate, and action-oriented.",
+    rationale: {
+      correct:
+        "Risk communication should be timely, transparent, accurate, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Delay can increase harm.",
+        C: "Speculation can mislead the public.",
+        D: "Technical language can reduce understanding.",
+      },
+    },
+    tags: ["risk communication", "public messaging", "nutrition education", "county health department", "clinic patients"],
+  },
+
+  {
+    id: "AC-029",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on mental health referral, a handout for high school students with limited literacy must explain mental health referral. Which format is MOST appropriate?",
+    choices: [
+      { id: "A", text: "One page with plain language, visuals, headings, and key action steps" },
+      { id: "B", text: "A dense technical report" },
+      { id: "C", text: "A journal article for researchers" },
+      { id: "D", text: "A policy memo with unexplained acronyms" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Plain language, visuals, and clear action steps improve usability and comprehension.",
+    rationale: {
+      correct:
+        "Plain language, visuals, and clear action steps improve usability and comprehension.",
+      distractors: {
+        A: "",
+        B: "Dense reports are harder to use.",
+        C: "Research articles are not designed for general audiences.",
+        D: "Unexplained acronyms reduce comprehension.",
+      },
+    },
+    tags: ["plain language", "health literacy", "mental health referral", "community coalition", "high school students"],
+  },
+
+  {
+    id: "AC-030",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on vaping prevention, a campaign on vaping prevention needs credibility with an audience that distrusts government messages but trusts local clinicians. Which strategy is BEST?",
+    choices: [
+      { id: "A", text: "Equip trusted clinicians with clear, evidence-based talking points" },
+      { id: "B", text: "Send only anonymous government mailers" },
+      { id: "C", text: "Avoid the topic entirely" },
+      { id: "D", text: "Use technical jargon to sound authoritative" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trusted messengers can improve message acceptance and credibility.",
+    rationale: {
+      correct:
+        "Trusted messengers can improve message acceptance and credibility.",
+      distractors: {
+        A: "",
+        B: "Mailers from a distrusted source may be ineffective.",
+        C: "Avoidance does not address the health need.",
+        D: "Jargon may reduce trust and comprehension.",
+      },
+    },
+    tags: ["trusted messenger", "communication", "vaping prevention", "university wellness center", "older adults"],
+  },
+
+  {
+    id: "AC-031",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on opioid overdose prevention, a health educator prepares testimony for a worksite wellness program decision on opioid overdose prevention. Which approach is MOST effective?",
+    choices: [
+      { id: "A", text: "Present local data, a concise health rationale, and a specific policy request" },
+      { id: "B", text: "Use emotional language only" },
+      { id: "C", text: "Provide a long technical review without an action request" },
+      { id: "D", text: "Discuss unrelated agency activities" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+    rationale: {
+      correct:
+        "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Emotion alone is not enough for credible advocacy.",
+        C: "Technical detail without a clear ask is weak for decision makers.",
+        D: "Unrelated content distracts from the policy issue.",
+      },
+    },
+    tags: ["advocacy", "policy communication", "opioid overdose prevention", "worksite wellness program", "rural residents"],
+  },
+
+  {
+    id: "AC-032",
+    domain: "Advocacy & Communication",
+    difficulty: "intermediate",
+    stem: "In a FQHC focused on physical activity, during teach-back about physical activity, a participant explains the instructions incorrectly. What should the educator do NEXT?",
+    choices: [
+      { id: "A", text: "Clarify using simpler language and ask the participant to explain again" },
+      { id: "B", text: "End the session to avoid embarrassment" },
+      { id: "C", text: "Document noncompliance immediately" },
+      { id: "D", text: "Assume understanding will improve later" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+    rationale: {
+      correct:
+        "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+      distractors: {
+        A: "",
+        B: "Ending the session leaves confusion unresolved.",
+        C: "Misunderstanding is not noncompliance.",
+        D: "Assuming understanding is unsafe.",
+      },
+    },
+    tags: ["teach-back", "health literacy", "physical activity", "FQHC", "employees"],
+  },
+
+  {
+    id: "AC-033",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a senior center focused on HPV vaccination, a public health agency must communicate about HPV vaccination while some details are still uncertain. Which message strategy is BEST?",
+    choices: [
+      { id: "A", text: "State what is known, acknowledge uncertainty, and give clear protective actions" },
+      { id: "B", text: "Wait until every detail is certain" },
+      { id: "C", text: "Speculate confidently to reduce concern" },
+      { id: "D", text: "Use technical language only" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Risk communication should be timely, transparent, accurate, and action-oriented.",
+    rationale: {
+      correct:
+        "Risk communication should be timely, transparent, accurate, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Delay can increase harm.",
+        C: "Speculation can mislead the public.",
+        D: "Technical language can reduce understanding.",
+      },
+    },
+    tags: ["risk communication", "public messaging", "HPV vaccination", "senior center", "clinic patients"],
+  },
+
+  {
+    id: "AC-034",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on asthma management, a handout for high school students with limited literacy must explain asthma management. Which format is MOST appropriate?",
+    choices: [
+      { id: "A", text: "One page with plain language, visuals, headings, and key action steps" },
+      { id: "B", text: "A dense technical report" },
+      { id: "C", text: "A journal article for researchers" },
+      { id: "D", text: "A policy memo with unexplained acronyms" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Plain language, visuals, and clear action steps improve usability and comprehension.",
+    rationale: {
+      correct:
+        "Plain language, visuals, and clear action steps improve usability and comprehension.",
+      distractors: {
+        A: "",
+        B: "Dense reports are harder to use.",
+        C: "Research articles are not designed for general audiences.",
+        D: "Unexplained acronyms reduce comprehension.",
+      },
+    },
+    tags: ["plain language", "health literacy", "asthma management", "state health agency", "high school students"],
+  },
+
+  {
+    id: "AC-035",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on STI screening, a campaign on STI screening needs credibility with an audience that distrusts government messages but trusts local clinicians. Which strategy is BEST?",
+    choices: [
+      { id: "A", text: "Equip trusted clinicians with clear, evidence-based talking points" },
+      { id: "B", text: "Send only anonymous government mailers" },
+      { id: "C", text: "Avoid the topic entirely" },
+      { id: "D", text: "Use technical jargon to sound authoritative" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trusted messengers can improve message acceptance and credibility.",
+    rationale: {
+      correct:
+        "Trusted messengers can improve message acceptance and credibility.",
+      distractors: {
+        A: "",
+        B: "Mailers from a distrusted source may be ineffective.",
+        C: "Avoidance does not address the health need.",
+        D: "Jargon may reduce trust and comprehension.",
+      },
+    },
+    tags: ["trusted messenger", "communication", "STI screening", "nonprofit agency", "older adults"],
+  },
+
+  {
+    id: "AC-036",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a rural health partnership focused on concussion reporting, a health educator prepares testimony for a rural health partnership decision on concussion reporting. Which approach is MOST effective?",
+    choices: [
+      { id: "A", text: "Present local data, a concise health rationale, and a specific policy request" },
+      { id: "B", text: "Use emotional language only" },
+      { id: "C", text: "Provide a long technical review without an action request" },
+      { id: "D", text: "Discuss unrelated agency activities" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+    rationale: {
+      correct:
+        "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Emotion alone is not enough for credible advocacy.",
+        C: "Technical detail without a clear ask is weak for decision makers.",
+        D: "Unrelated content distracts from the policy issue.",
+      },
+    },
+    tags: ["advocacy", "policy communication", "concussion reporting", "rural health partnership", "rural residents"],
+  },
+
+  {
+    id: "AC-037",
+    domain: "Advocacy & Communication",
+    difficulty: "intermediate",
+    stem: "In a school district focused on diabetes prevention, during teach-back about diabetes prevention, a participant explains the instructions incorrectly. What should the educator do NEXT?",
+    choices: [
+      { id: "A", text: "Clarify using simpler language and ask the participant to explain again" },
+      { id: "B", text: "End the session to avoid embarrassment" },
+      { id: "C", text: "Document noncompliance immediately" },
+      { id: "D", text: "Assume understanding will improve later" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+    rationale: {
+      correct:
+        "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+      distractors: {
+        A: "",
+        B: "Ending the session leaves confusion unresolved.",
+        C: "Misunderstanding is not noncompliance.",
+        D: "Assuming understanding is unsafe.",
+      },
+    },
+    tags: ["teach-back", "health literacy", "diabetes prevention", "school district", "employees"],
+  },
+
+  {
+    id: "AC-038",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a county health department focused on nutrition education, a public health agency must communicate about nutrition education while some details are still uncertain. Which message strategy is BEST?",
+    choices: [
+      { id: "A", text: "State what is known, acknowledge uncertainty, and give clear protective actions" },
+      { id: "B", text: "Wait until every detail is certain" },
+      { id: "C", text: "Speculate confidently to reduce concern" },
+      { id: "D", text: "Use technical language only" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Risk communication should be timely, transparent, accurate, and action-oriented.",
+    rationale: {
+      correct:
+        "Risk communication should be timely, transparent, accurate, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Delay can increase harm.",
+        C: "Speculation can mislead the public.",
+        D: "Technical language can reduce understanding.",
+      },
+    },
+    tags: ["risk communication", "public messaging", "nutrition education", "county health department", "clinic patients"],
+  },
+
+  {
+    id: "AC-039",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on mental health referral, a handout for high school students with limited literacy must explain mental health referral. Which format is MOST appropriate?",
+    choices: [
+      { id: "A", text: "One page with plain language, visuals, headings, and key action steps" },
+      { id: "B", text: "A dense technical report" },
+      { id: "C", text: "A journal article for researchers" },
+      { id: "D", text: "A policy memo with unexplained acronyms" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Plain language, visuals, and clear action steps improve usability and comprehension.",
+    rationale: {
+      correct:
+        "Plain language, visuals, and clear action steps improve usability and comprehension.",
+      distractors: {
+        A: "",
+        B: "Dense reports are harder to use.",
+        C: "Research articles are not designed for general audiences.",
+        D: "Unexplained acronyms reduce comprehension.",
+      },
+    },
+    tags: ["plain language", "health literacy", "mental health referral", "community coalition", "high school students"],
+  },
+
+  {
+    id: "AC-040",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on vaping prevention, a campaign on vaping prevention needs credibility with an audience that distrusts government messages but trusts local clinicians. Which strategy is BEST?",
+    choices: [
+      { id: "A", text: "Equip trusted clinicians with clear, evidence-based talking points" },
+      { id: "B", text: "Send only anonymous government mailers" },
+      { id: "C", text: "Avoid the topic entirely" },
+      { id: "D", text: "Use technical jargon to sound authoritative" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Trusted messengers can improve message acceptance and credibility.",
+    rationale: {
+      correct:
+        "Trusted messengers can improve message acceptance and credibility.",
+      distractors: {
+        A: "",
+        B: "Mailers from a distrusted source may be ineffective.",
+        C: "Avoidance does not address the health need.",
+        D: "Jargon may reduce trust and comprehension.",
+      },
+    },
+    tags: ["trusted messenger", "communication", "vaping prevention", "university wellness center", "older adults"],
+  },
+
+  {
+    id: "AC-041",
+    domain: "Advocacy & Communication",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on opioid overdose prevention, a health educator prepares testimony for a worksite wellness program decision on opioid overdose prevention. Which approach is MOST effective?",
+    choices: [
+      { id: "A", text: "Present local data, a concise health rationale, and a specific policy request" },
+      { id: "B", text: "Use emotional language only" },
+      { id: "C", text: "Provide a long technical review without an action request" },
+      { id: "D", text: "Discuss unrelated agency activities" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+    rationale: {
+      correct:
+        "Effective advocacy is locally relevant, evidence-based, concise, and action-oriented.",
+      distractors: {
+        A: "",
+        B: "Emotion alone is not enough for credible advocacy.",
+        C: "Technical detail without a clear ask is weak for decision makers.",
+        D: "Unrelated content distracts from the policy issue.",
+      },
+    },
+    tags: ["advocacy", "policy communication", "opioid overdose prevention", "worksite wellness program", "rural residents"],
+  },
+
+  {
+    id: "AC-042",
+    domain: "Advocacy & Communication",
+    difficulty: "intermediate",
+    stem: "In a FQHC focused on physical activity, during teach-back about physical activity, a participant explains the instructions incorrectly. What should the educator do NEXT?",
+    choices: [
+      { id: "A", text: "Clarify using simpler language and ask the participant to explain again" },
+      { id: "B", text: "End the session to avoid embarrassment" },
+      { id: "C", text: "Document noncompliance immediately" },
+      { id: "D", text: "Assume understanding will improve later" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+    rationale: {
+      correct:
+        "Teach-back identifies misunderstanding so the educator can reteach and verify understanding.",
+      distractors: {
+        A: "",
+        B: "Ending the session leaves confusion unresolved.",
+        C: "Misunderstanding is not noncompliance.",
+        D: "Assuming understanding is unsafe.",
+      },
+    },
+    tags: ["teach-back", "health literacy", "physical activity", "FQHC", "employees"],
+  },
+
+  {
+    id: "AM-001",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "A health teacher receives a mini-grant for physical activity and compares spending on materials, speakers, and incentives with the approved grant budget each month. Which management activity is being performed?",
+    choices: [
+      { id: "A", text: "Budget monitoring" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Community diagnosis" },
+      { id: "D", text: "Risk communication" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The teacher is comparing actual spending to the approved spending plan.",
+    rationale: {
+      correct:
+        "The teacher is comparing actual spending to the approved spending plan.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation measures program effects.",
+        C: "Community diagnosis identifies needs.",
+        D: "Risk communication provides guidance during risk events.",
+      },
+    },
+    tags: ["budget monitoring", "grant management", "school health"],
+  },
+
+  {
+    id: "AM-002",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "A program director reviews fidelity data and finds one site consistently skips the skill-practice portion of a HPV vaccination curriculum. Which response BEST supports quality improvement?",
+    choices: [
+      { id: "A", text: "Provide targeted coaching and monitor whether fidelity improves" },
+      { id: "B", text: "Delete the component from all sites immediately" },
+      { id: "C", text: "Ignore the finding because the site is busy" },
+      { id: "D", text: "Stop collecting fidelity data" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Quality improvement uses data to correct implementation problems.",
+    rationale: {
+      correct:
+        "Quality improvement uses data to correct implementation problems.",
+      distractors: {
+        A: "",
+        B: "Removing a core component may weaken the program.",
+        C: "Ignoring fidelity problems undermines quality.",
+        D: "Stopping data collection prevents improvement.",
+      },
+    },
+    tags: ["quality improvement", "fidelity"],
+  },
+
+  {
+    id: "AM-003",
+    domain: "Administration & Management",
+    difficulty: "intermediate",
+    stem: "A grant application for asthma management asks why funds are needed for staff time, printing, and participant incentives. Which section should explain this?",
+    choices: [
+      { id: "A", text: "Budget justification" },
+      { id: "B", text: "Outcome table" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Case definition" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A budget justification explains requested costs and why they are necessary.",
+    rationale: {
+      correct:
+        "A budget justification explains requested costs and why they are necessary.",
+      distractors: {
+        A: "",
+        B: "Outcome tables summarize results.",
+        C: "Consent forms explain participant rights.",
+        D: "Case definitions identify cases.",
+      },
+    },
+    tags: ["budget justification", "grant writing"],
+  },
+
+  {
+    id: "AM-004",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "A multi-site STI screening program is behind schedule because every site uses a different reporting format. What is the BEST administrative response?",
+    choices: [
+      { id: "A", text: "Create a standard reporting template and timeline" },
+      { id: "B", text: "Tell sites to report only if they have time" },
+      { id: "C", text: "Remove documentation requirements" },
+      { id: "D", text: "Wait until the grant ends" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Standardized tools and timelines improve coordination and accountability.",
+    rationale: {
+      correct:
+        "Standardized tools and timelines improve coordination and accountability.",
+      distractors: {
+        A: "",
+        B: "Optional reporting worsens inconsistency.",
+        C: "Documentation supports management and evaluation.",
+        D: "Waiting delays correction.",
+      },
+    },
+    tags: ["multi-site program", "reporting"],
+  },
+
+  {
+    id: "AM-005",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "A supervisor observes a health educator teaching concussion reporting and provides specific feedback tied to program standards. Which management function is reflected?",
+    choices: [
+      { id: "A", text: "Performance management" },
+      { id: "B", text: "Incidence calculation" },
+      { id: "C", text: "Sample selection" },
+      { id: "D", text: "Adopter classification" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Performance management includes observation, feedback, and support for improvement.",
+    rationale: {
+      correct:
+        "Performance management includes observation, feedback, and support for improvement.",
+      distractors: {
+        A: "",
+        B: "Incidence measures new cases.",
+        C: "Sample selection is research-related.",
+        D: "Adopter classification is diffusion-related.",
+      },
+    },
+    tags: ["performance management", "supervision"],
+  },
+
+  {
+    id: "AM-006",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on diabetes prevention, a health teacher receives a mini-grant for diabetes prevention and compares spending on materials, speakers, and incentives with the approved grant budget each month. Which management activity is being performed?",
+    choices: [
+      { id: "A", text: "Budget monitoring" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Community diagnosis" },
+      { id: "D", text: "Risk communication" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The teacher is comparing actual spending to the approved spending plan.",
+    rationale: {
+      correct:
+        "The teacher is comparing actual spending to the approved spending plan.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation measures program effects.",
+        C: "Community diagnosis identifies needs.",
+        D: "Risk communication provides guidance during risk events.",
+      },
+    },
+    tags: ["budget monitoring", "grant management", "school health", "diabetes prevention", "community coalition", "middle school students"],
+  },
+
+  {
+    id: "AM-007",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on nutrition education, a program director reviews fidelity data and finds one site consistently skips the skill-practice portion of a nutrition education curriculum. Which response BEST supports quality improvement?",
+    choices: [
+      { id: "A", text: "Provide targeted coaching and monitor whether fidelity improves" },
+      { id: "B", text: "Delete the component from all sites immediately" },
+      { id: "C", text: "Ignore the finding because the site is busy" },
+      { id: "D", text: "Stop collecting fidelity data" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Quality improvement uses data to correct implementation problems.",
+    rationale: {
+      correct:
+        "Quality improvement uses data to correct implementation problems.",
+      distractors: {
+        A: "",
+        B: "Removing a core component may weaken the program.",
+        C: "Ignoring fidelity problems undermines quality.",
+        D: "Stopping data collection prevents improvement.",
+      },
+    },
+    tags: ["quality improvement", "fidelity", "nutrition education", "university wellness center", "caregivers"],
+  },
+
+  {
+    id: "AM-008",
+    domain: "Administration & Management",
+    difficulty: "intermediate",
+    stem: "In a worksite wellness program focused on mental health referral, a grant application for mental health referral asks why funds are needed for staff time, printing, and participant incentives. Which section should explain this?",
+    choices: [
+      { id: "A", text: "Budget justification" },
+      { id: "B", text: "Outcome table" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Case definition" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A budget justification explains requested costs and why they are necessary.",
+    rationale: {
+      correct:
+        "A budget justification explains requested costs and why they are necessary.",
+      distractors: {
+        A: "",
+        B: "Outcome tables summarize results.",
+        C: "Consent forms explain participant rights.",
+        D: "Case definitions identify cases.",
+      },
+    },
+    tags: ["budget justification", "grant writing", "mental health referral", "worksite wellness program", "parents"],
+  },
+
+  {
+    id: "AM-009",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on vaping prevention, a multi-site vaping prevention program is behind schedule because every site uses a different reporting format. What is the BEST administrative response?",
+    choices: [
+      { id: "A", text: "Create a standard reporting template and timeline" },
+      { id: "B", text: "Tell sites to report only if they have time" },
+      { id: "C", text: "Remove documentation requirements" },
+      { id: "D", text: "Wait until the grant ends" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Standardized tools and timelines improve coordination and accountability.",
+    rationale: {
+      correct:
+        "Standardized tools and timelines improve coordination and accountability.",
+      distractors: {
+        A: "",
+        B: "Optional reporting worsens inconsistency.",
+        C: "Documentation supports management and evaluation.",
+        D: "Waiting delays correction.",
+      },
+    },
+    tags: ["multi-site program", "reporting", "vaping prevention", "FQHC", "college students"],
+  },
+
+  {
+    id: "AM-010",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a senior center focused on opioid overdose prevention, a supervisor observes a health educator teaching opioid overdose prevention and provides specific feedback tied to program standards. Which management function is reflected?",
+    choices: [
+      { id: "A", text: "Performance management" },
+      { id: "B", text: "Incidence calculation" },
+      { id: "C", text: "Sample selection" },
+      { id: "D", text: "Adopter classification" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Performance management includes observation, feedback, and support for improvement.",
+    rationale: {
+      correct:
+        "Performance management includes observation, feedback, and support for improvement.",
+      distractors: {
+        A: "",
+        B: "Incidence measures new cases.",
+        C: "Sample selection is research-related.",
+        D: "Adopter classification is diffusion-related.",
+      },
+    },
+    tags: ["performance management", "supervision", "opioid overdose prevention", "senior center", "new mothers"],
+  },
+
+  {
+    id: "AM-011",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on physical activity, a health teacher receives a mini-grant for physical activity and compares spending on materials, speakers, and incentives with the approved grant budget each month. Which management activity is being performed?",
+    choices: [
+      { id: "A", text: "Budget monitoring" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Community diagnosis" },
+      { id: "D", text: "Risk communication" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The teacher is comparing actual spending to the approved spending plan.",
+    rationale: {
+      correct:
+        "The teacher is comparing actual spending to the approved spending plan.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation measures program effects.",
+        C: "Community diagnosis identifies needs.",
+        D: "Risk communication provides guidance during risk events.",
+      },
+    },
+    tags: ["budget monitoring", "grant management", "school health", "physical activity", "state health agency", "middle school students"],
+  },
+
+  {
+    id: "AM-012",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on HPV vaccination, a program director reviews fidelity data and finds one site consistently skips the skill-practice portion of a HPV vaccination curriculum. Which response BEST supports quality improvement?",
+    choices: [
+      { id: "A", text: "Provide targeted coaching and monitor whether fidelity improves" },
+      { id: "B", text: "Delete the component from all sites immediately" },
+      { id: "C", text: "Ignore the finding because the site is busy" },
+      { id: "D", text: "Stop collecting fidelity data" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Quality improvement uses data to correct implementation problems.",
+    rationale: {
+      correct:
+        "Quality improvement uses data to correct implementation problems.",
+      distractors: {
+        A: "",
+        B: "Removing a core component may weaken the program.",
+        C: "Ignoring fidelity problems undermines quality.",
+        D: "Stopping data collection prevents improvement.",
+      },
+    },
+    tags: ["quality improvement", "fidelity", "HPV vaccination", "nonprofit agency", "caregivers"],
+  },
+
+  {
+    id: "AM-013",
+    domain: "Administration & Management",
+    difficulty: "intermediate",
+    stem: "In a rural health partnership focused on asthma management, a grant application for asthma management asks why funds are needed for staff time, printing, and participant incentives. Which section should explain this?",
+    choices: [
+      { id: "A", text: "Budget justification" },
+      { id: "B", text: "Outcome table" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Case definition" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A budget justification explains requested costs and why they are necessary.",
+    rationale: {
+      correct:
+        "A budget justification explains requested costs and why they are necessary.",
+      distractors: {
+        A: "",
+        B: "Outcome tables summarize results.",
+        C: "Consent forms explain participant rights.",
+        D: "Case definitions identify cases.",
+      },
+    },
+    tags: ["budget justification", "grant writing", "asthma management", "rural health partnership", "parents"],
+  },
+
+  {
+    id: "AM-014",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a school district focused on STI screening, a multi-site STI screening program is behind schedule because every site uses a different reporting format. What is the BEST administrative response?",
+    choices: [
+      { id: "A", text: "Create a standard reporting template and timeline" },
+      { id: "B", text: "Tell sites to report only if they have time" },
+      { id: "C", text: "Remove documentation requirements" },
+      { id: "D", text: "Wait until the grant ends" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Standardized tools and timelines improve coordination and accountability.",
+    rationale: {
+      correct:
+        "Standardized tools and timelines improve coordination and accountability.",
+      distractors: {
+        A: "",
+        B: "Optional reporting worsens inconsistency.",
+        C: "Documentation supports management and evaluation.",
+        D: "Waiting delays correction.",
+      },
+    },
+    tags: ["multi-site program", "reporting", "STI screening", "school district", "college students"],
+  },
+
+  {
+    id: "AM-015",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a county health department focused on concussion reporting, a supervisor observes a health educator teaching concussion reporting and provides specific feedback tied to program standards. Which management function is reflected?",
+    choices: [
+      { id: "A", text: "Performance management" },
+      { id: "B", text: "Incidence calculation" },
+      { id: "C", text: "Sample selection" },
+      { id: "D", text: "Adopter classification" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Performance management includes observation, feedback, and support for improvement.",
+    rationale: {
+      correct:
+        "Performance management includes observation, feedback, and support for improvement.",
+      distractors: {
+        A: "",
+        B: "Incidence measures new cases.",
+        C: "Sample selection is research-related.",
+        D: "Adopter classification is diffusion-related.",
+      },
+    },
+    tags: ["performance management", "supervision", "concussion reporting", "county health department", "new mothers"],
+  },
+
+  {
+    id: "AM-016",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on diabetes prevention, a health teacher receives a mini-grant for diabetes prevention and compares spending on materials, speakers, and incentives with the approved grant budget each month. Which management activity is being performed?",
+    choices: [
+      { id: "A", text: "Budget monitoring" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Community diagnosis" },
+      { id: "D", text: "Risk communication" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The teacher is comparing actual spending to the approved spending plan.",
+    rationale: {
+      correct:
+        "The teacher is comparing actual spending to the approved spending plan.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation measures program effects.",
+        C: "Community diagnosis identifies needs.",
+        D: "Risk communication provides guidance during risk events.",
+      },
+    },
+    tags: ["budget monitoring", "grant management", "school health", "diabetes prevention", "community coalition", "middle school students"],
+  },
+
+  {
+    id: "AM-017",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on nutrition education, a program director reviews fidelity data and finds one site consistently skips the skill-practice portion of a nutrition education curriculum. Which response BEST supports quality improvement?",
+    choices: [
+      { id: "A", text: "Provide targeted coaching and monitor whether fidelity improves" },
+      { id: "B", text: "Delete the component from all sites immediately" },
+      { id: "C", text: "Ignore the finding because the site is busy" },
+      { id: "D", text: "Stop collecting fidelity data" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Quality improvement uses data to correct implementation problems.",
+    rationale: {
+      correct:
+        "Quality improvement uses data to correct implementation problems.",
+      distractors: {
+        A: "",
+        B: "Removing a core component may weaken the program.",
+        C: "Ignoring fidelity problems undermines quality.",
+        D: "Stopping data collection prevents improvement.",
+      },
+    },
+    tags: ["quality improvement", "fidelity", "nutrition education", "university wellness center", "caregivers"],
+  },
+
+  {
+    id: "AM-018",
+    domain: "Administration & Management",
+    difficulty: "intermediate",
+    stem: "In a worksite wellness program focused on mental health referral, a grant application for mental health referral asks why funds are needed for staff time, printing, and participant incentives. Which section should explain this?",
+    choices: [
+      { id: "A", text: "Budget justification" },
+      { id: "B", text: "Outcome table" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Case definition" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A budget justification explains requested costs and why they are necessary.",
+    rationale: {
+      correct:
+        "A budget justification explains requested costs and why they are necessary.",
+      distractors: {
+        A: "",
+        B: "Outcome tables summarize results.",
+        C: "Consent forms explain participant rights.",
+        D: "Case definitions identify cases.",
+      },
+    },
+    tags: ["budget justification", "grant writing", "mental health referral", "worksite wellness program", "parents"],
+  },
+
+  {
+    id: "AM-019",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on vaping prevention, a multi-site vaping prevention program is behind schedule because every site uses a different reporting format. What is the BEST administrative response?",
+    choices: [
+      { id: "A", text: "Create a standard reporting template and timeline" },
+      { id: "B", text: "Tell sites to report only if they have time" },
+      { id: "C", text: "Remove documentation requirements" },
+      { id: "D", text: "Wait until the grant ends" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Standardized tools and timelines improve coordination and accountability.",
+    rationale: {
+      correct:
+        "Standardized tools and timelines improve coordination and accountability.",
+      distractors: {
+        A: "",
+        B: "Optional reporting worsens inconsistency.",
+        C: "Documentation supports management and evaluation.",
+        D: "Waiting delays correction.",
+      },
+    },
+    tags: ["multi-site program", "reporting", "vaping prevention", "FQHC", "college students"],
+  },
+
+  {
+    id: "AM-020",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a senior center focused on opioid overdose prevention, a supervisor observes a health educator teaching opioid overdose prevention and provides specific feedback tied to program standards. Which management function is reflected?",
+    choices: [
+      { id: "A", text: "Performance management" },
+      { id: "B", text: "Incidence calculation" },
+      { id: "C", text: "Sample selection" },
+      { id: "D", text: "Adopter classification" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Performance management includes observation, feedback, and support for improvement.",
+    rationale: {
+      correct:
+        "Performance management includes observation, feedback, and support for improvement.",
+      distractors: {
+        A: "",
+        B: "Incidence measures new cases.",
+        C: "Sample selection is research-related.",
+        D: "Adopter classification is diffusion-related.",
+      },
+    },
+    tags: ["performance management", "supervision", "opioid overdose prevention", "senior center", "new mothers"],
+  },
+
+  {
+    id: "AM-021",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on physical activity, a health teacher receives a mini-grant for physical activity and compares spending on materials, speakers, and incentives with the approved grant budget each month. Which management activity is being performed?",
+    choices: [
+      { id: "A", text: "Budget monitoring" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Community diagnosis" },
+      { id: "D", text: "Risk communication" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The teacher is comparing actual spending to the approved spending plan.",
+    rationale: {
+      correct:
+        "The teacher is comparing actual spending to the approved spending plan.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation measures program effects.",
+        C: "Community diagnosis identifies needs.",
+        D: "Risk communication provides guidance during risk events.",
+      },
+    },
+    tags: ["budget monitoring", "grant management", "school health", "physical activity", "state health agency", "middle school students"],
+  },
+
+  {
+    id: "AM-022",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on HPV vaccination, a program director reviews fidelity data and finds one site consistently skips the skill-practice portion of a HPV vaccination curriculum. Which response BEST supports quality improvement?",
+    choices: [
+      { id: "A", text: "Provide targeted coaching and monitor whether fidelity improves" },
+      { id: "B", text: "Delete the component from all sites immediately" },
+      { id: "C", text: "Ignore the finding because the site is busy" },
+      { id: "D", text: "Stop collecting fidelity data" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Quality improvement uses data to correct implementation problems.",
+    rationale: {
+      correct:
+        "Quality improvement uses data to correct implementation problems.",
+      distractors: {
+        A: "",
+        B: "Removing a core component may weaken the program.",
+        C: "Ignoring fidelity problems undermines quality.",
+        D: "Stopping data collection prevents improvement.",
+      },
+    },
+    tags: ["quality improvement", "fidelity", "HPV vaccination", "nonprofit agency", "caregivers"],
+  },
+
+  {
+    id: "AM-023",
+    domain: "Administration & Management",
+    difficulty: "intermediate",
+    stem: "In a rural health partnership focused on asthma management, a grant application for asthma management asks why funds are needed for staff time, printing, and participant incentives. Which section should explain this?",
+    choices: [
+      { id: "A", text: "Budget justification" },
+      { id: "B", text: "Outcome table" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Case definition" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A budget justification explains requested costs and why they are necessary.",
+    rationale: {
+      correct:
+        "A budget justification explains requested costs and why they are necessary.",
+      distractors: {
+        A: "",
+        B: "Outcome tables summarize results.",
+        C: "Consent forms explain participant rights.",
+        D: "Case definitions identify cases.",
+      },
+    },
+    tags: ["budget justification", "grant writing", "asthma management", "rural health partnership", "parents"],
+  },
+
+  {
+    id: "AM-024",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a school district focused on STI screening, a multi-site STI screening program is behind schedule because every site uses a different reporting format. What is the BEST administrative response?",
+    choices: [
+      { id: "A", text: "Create a standard reporting template and timeline" },
+      { id: "B", text: "Tell sites to report only if they have time" },
+      { id: "C", text: "Remove documentation requirements" },
+      { id: "D", text: "Wait until the grant ends" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Standardized tools and timelines improve coordination and accountability.",
+    rationale: {
+      correct:
+        "Standardized tools and timelines improve coordination and accountability.",
+      distractors: {
+        A: "",
+        B: "Optional reporting worsens inconsistency.",
+        C: "Documentation supports management and evaluation.",
+        D: "Waiting delays correction.",
+      },
+    },
+    tags: ["multi-site program", "reporting", "STI screening", "school district", "college students"],
+  },
+
+  {
+    id: "AM-025",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a county health department focused on concussion reporting, a supervisor observes a health educator teaching concussion reporting and provides specific feedback tied to program standards. Which management function is reflected?",
+    choices: [
+      { id: "A", text: "Performance management" },
+      { id: "B", text: "Incidence calculation" },
+      { id: "C", text: "Sample selection" },
+      { id: "D", text: "Adopter classification" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Performance management includes observation, feedback, and support for improvement.",
+    rationale: {
+      correct:
+        "Performance management includes observation, feedback, and support for improvement.",
+      distractors: {
+        A: "",
+        B: "Incidence measures new cases.",
+        C: "Sample selection is research-related.",
+        D: "Adopter classification is diffusion-related.",
+      },
+    },
+    tags: ["performance management", "supervision", "concussion reporting", "county health department", "new mothers"],
+  },
+
+  {
+    id: "AM-026",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on diabetes prevention, a health teacher receives a mini-grant for diabetes prevention and compares spending on materials, speakers, and incentives with the approved grant budget each month. Which management activity is being performed?",
+    choices: [
+      { id: "A", text: "Budget monitoring" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Community diagnosis" },
+      { id: "D", text: "Risk communication" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The teacher is comparing actual spending to the approved spending plan.",
+    rationale: {
+      correct:
+        "The teacher is comparing actual spending to the approved spending plan.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation measures program effects.",
+        C: "Community diagnosis identifies needs.",
+        D: "Risk communication provides guidance during risk events.",
+      },
+    },
+    tags: ["budget monitoring", "grant management", "school health", "diabetes prevention", "community coalition", "middle school students"],
+  },
+
+  {
+    id: "AM-027",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on nutrition education, a program director reviews fidelity data and finds one site consistently skips the skill-practice portion of a nutrition education curriculum. Which response BEST supports quality improvement?",
+    choices: [
+      { id: "A", text: "Provide targeted coaching and monitor whether fidelity improves" },
+      { id: "B", text: "Delete the component from all sites immediately" },
+      { id: "C", text: "Ignore the finding because the site is busy" },
+      { id: "D", text: "Stop collecting fidelity data" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Quality improvement uses data to correct implementation problems.",
+    rationale: {
+      correct:
+        "Quality improvement uses data to correct implementation problems.",
+      distractors: {
+        A: "",
+        B: "Removing a core component may weaken the program.",
+        C: "Ignoring fidelity problems undermines quality.",
+        D: "Stopping data collection prevents improvement.",
+      },
+    },
+    tags: ["quality improvement", "fidelity", "nutrition education", "university wellness center", "caregivers"],
+  },
+
+  {
+    id: "AM-028",
+    domain: "Administration & Management",
+    difficulty: "intermediate",
+    stem: "In a worksite wellness program focused on mental health referral, a grant application for mental health referral asks why funds are needed for staff time, printing, and participant incentives. Which section should explain this?",
+    choices: [
+      { id: "A", text: "Budget justification" },
+      { id: "B", text: "Outcome table" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Case definition" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A budget justification explains requested costs and why they are necessary.",
+    rationale: {
+      correct:
+        "A budget justification explains requested costs and why they are necessary.",
+      distractors: {
+        A: "",
+        B: "Outcome tables summarize results.",
+        C: "Consent forms explain participant rights.",
+        D: "Case definitions identify cases.",
+      },
+    },
+    tags: ["budget justification", "grant writing", "mental health referral", "worksite wellness program", "parents"],
+  },
+
+  {
+    id: "AM-029",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on vaping prevention, a multi-site vaping prevention program is behind schedule because every site uses a different reporting format. What is the BEST administrative response?",
+    choices: [
+      { id: "A", text: "Create a standard reporting template and timeline" },
+      { id: "B", text: "Tell sites to report only if they have time" },
+      { id: "C", text: "Remove documentation requirements" },
+      { id: "D", text: "Wait until the grant ends" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Standardized tools and timelines improve coordination and accountability.",
+    rationale: {
+      correct:
+        "Standardized tools and timelines improve coordination and accountability.",
+      distractors: {
+        A: "",
+        B: "Optional reporting worsens inconsistency.",
+        C: "Documentation supports management and evaluation.",
+        D: "Waiting delays correction.",
+      },
+    },
+    tags: ["multi-site program", "reporting", "vaping prevention", "FQHC", "college students"],
+  },
+
+  {
+    id: "AM-030",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a senior center focused on opioid overdose prevention, a supervisor observes a health educator teaching opioid overdose prevention and provides specific feedback tied to program standards. Which management function is reflected?",
+    choices: [
+      { id: "A", text: "Performance management" },
+      { id: "B", text: "Incidence calculation" },
+      { id: "C", text: "Sample selection" },
+      { id: "D", text: "Adopter classification" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Performance management includes observation, feedback, and support for improvement.",
+    rationale: {
+      correct:
+        "Performance management includes observation, feedback, and support for improvement.",
+      distractors: {
+        A: "",
+        B: "Incidence measures new cases.",
+        C: "Sample selection is research-related.",
+        D: "Adopter classification is diffusion-related.",
+      },
+    },
+    tags: ["performance management", "supervision", "opioid overdose prevention", "senior center", "new mothers"],
+  },
+
+  {
+    id: "AM-031",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on physical activity, a health teacher receives a mini-grant for physical activity and compares spending on materials, speakers, and incentives with the approved grant budget each month. Which management activity is being performed?",
+    choices: [
+      { id: "A", text: "Budget monitoring" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Community diagnosis" },
+      { id: "D", text: "Risk communication" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The teacher is comparing actual spending to the approved spending plan.",
+    rationale: {
+      correct:
+        "The teacher is comparing actual spending to the approved spending plan.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation measures program effects.",
+        C: "Community diagnosis identifies needs.",
+        D: "Risk communication provides guidance during risk events.",
+      },
+    },
+    tags: ["budget monitoring", "grant management", "school health", "physical activity", "state health agency", "middle school students"],
+  },
+
+  {
+    id: "AM-032",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on HPV vaccination, a program director reviews fidelity data and finds one site consistently skips the skill-practice portion of a HPV vaccination curriculum. Which response BEST supports quality improvement?",
+    choices: [
+      { id: "A", text: "Provide targeted coaching and monitor whether fidelity improves" },
+      { id: "B", text: "Delete the component from all sites immediately" },
+      { id: "C", text: "Ignore the finding because the site is busy" },
+      { id: "D", text: "Stop collecting fidelity data" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Quality improvement uses data to correct implementation problems.",
+    rationale: {
+      correct:
+        "Quality improvement uses data to correct implementation problems.",
+      distractors: {
+        A: "",
+        B: "Removing a core component may weaken the program.",
+        C: "Ignoring fidelity problems undermines quality.",
+        D: "Stopping data collection prevents improvement.",
+      },
+    },
+    tags: ["quality improvement", "fidelity", "HPV vaccination", "nonprofit agency", "caregivers"],
+  },
+
+  {
+    id: "AM-033",
+    domain: "Administration & Management",
+    difficulty: "intermediate",
+    stem: "In a rural health partnership focused on asthma management, a grant application for asthma management asks why funds are needed for staff time, printing, and participant incentives. Which section should explain this?",
+    choices: [
+      { id: "A", text: "Budget justification" },
+      { id: "B", text: "Outcome table" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Case definition" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A budget justification explains requested costs and why they are necessary.",
+    rationale: {
+      correct:
+        "A budget justification explains requested costs and why they are necessary.",
+      distractors: {
+        A: "",
+        B: "Outcome tables summarize results.",
+        C: "Consent forms explain participant rights.",
+        D: "Case definitions identify cases.",
+      },
+    },
+    tags: ["budget justification", "grant writing", "asthma management", "rural health partnership", "parents"],
+  },
+
+  {
+    id: "AM-034",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a school district focused on STI screening, a multi-site STI screening program is behind schedule because every site uses a different reporting format. What is the BEST administrative response?",
+    choices: [
+      { id: "A", text: "Create a standard reporting template and timeline" },
+      { id: "B", text: "Tell sites to report only if they have time" },
+      { id: "C", text: "Remove documentation requirements" },
+      { id: "D", text: "Wait until the grant ends" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Standardized tools and timelines improve coordination and accountability.",
+    rationale: {
+      correct:
+        "Standardized tools and timelines improve coordination and accountability.",
+      distractors: {
+        A: "",
+        B: "Optional reporting worsens inconsistency.",
+        C: "Documentation supports management and evaluation.",
+        D: "Waiting delays correction.",
+      },
+    },
+    tags: ["multi-site program", "reporting", "STI screening", "school district", "college students"],
+  },
+
+  {
+    id: "AM-035",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a county health department focused on concussion reporting, a supervisor observes a health educator teaching concussion reporting and provides specific feedback tied to program standards. Which management function is reflected?",
+    choices: [
+      { id: "A", text: "Performance management" },
+      { id: "B", text: "Incidence calculation" },
+      { id: "C", text: "Sample selection" },
+      { id: "D", text: "Adopter classification" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Performance management includes observation, feedback, and support for improvement.",
+    rationale: {
+      correct:
+        "Performance management includes observation, feedback, and support for improvement.",
+      distractors: {
+        A: "",
+        B: "Incidence measures new cases.",
+        C: "Sample selection is research-related.",
+        D: "Adopter classification is diffusion-related.",
+      },
+    },
+    tags: ["performance management", "supervision", "concussion reporting", "county health department", "new mothers"],
+  },
+
+  {
+    id: "AM-036",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on diabetes prevention, a health teacher receives a mini-grant for diabetes prevention and compares spending on materials, speakers, and incentives with the approved grant budget each month. Which management activity is being performed?",
+    choices: [
+      { id: "A", text: "Budget monitoring" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Community diagnosis" },
+      { id: "D", text: "Risk communication" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The teacher is comparing actual spending to the approved spending plan.",
+    rationale: {
+      correct:
+        "The teacher is comparing actual spending to the approved spending plan.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation measures program effects.",
+        C: "Community diagnosis identifies needs.",
+        D: "Risk communication provides guidance during risk events.",
+      },
+    },
+    tags: ["budget monitoring", "grant management", "school health", "diabetes prevention", "community coalition", "middle school students"],
+  },
+
+  {
+    id: "AM-037",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a university wellness center focused on nutrition education, a program director reviews fidelity data and finds one site consistently skips the skill-practice portion of a nutrition education curriculum. Which response BEST supports quality improvement?",
+    choices: [
+      { id: "A", text: "Provide targeted coaching and monitor whether fidelity improves" },
+      { id: "B", text: "Delete the component from all sites immediately" },
+      { id: "C", text: "Ignore the finding because the site is busy" },
+      { id: "D", text: "Stop collecting fidelity data" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Quality improvement uses data to correct implementation problems.",
+    rationale: {
+      correct:
+        "Quality improvement uses data to correct implementation problems.",
+      distractors: {
+        A: "",
+        B: "Removing a core component may weaken the program.",
+        C: "Ignoring fidelity problems undermines quality.",
+        D: "Stopping data collection prevents improvement.",
+      },
+    },
+    tags: ["quality improvement", "fidelity", "nutrition education", "university wellness center", "caregivers"],
+  },
+
+  {
+    id: "AM-038",
+    domain: "Administration & Management",
+    difficulty: "intermediate",
+    stem: "In a worksite wellness program focused on mental health referral, a grant application for mental health referral asks why funds are needed for staff time, printing, and participant incentives. Which section should explain this?",
+    choices: [
+      { id: "A", text: "Budget justification" },
+      { id: "B", text: "Outcome table" },
+      { id: "C", text: "Consent form" },
+      { id: "D", text: "Case definition" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "A budget justification explains requested costs and why they are necessary.",
+    rationale: {
+      correct:
+        "A budget justification explains requested costs and why they are necessary.",
+      distractors: {
+        A: "",
+        B: "Outcome tables summarize results.",
+        C: "Consent forms explain participant rights.",
+        D: "Case definitions identify cases.",
+      },
+    },
+    tags: ["budget justification", "grant writing", "mental health referral", "worksite wellness program", "parents"],
+  },
+
+  {
+    id: "AM-039",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on vaping prevention, a multi-site vaping prevention program is behind schedule because every site uses a different reporting format. What is the BEST administrative response?",
+    choices: [
+      { id: "A", text: "Create a standard reporting template and timeline" },
+      { id: "B", text: "Tell sites to report only if they have time" },
+      { id: "C", text: "Remove documentation requirements" },
+      { id: "D", text: "Wait until the grant ends" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Standardized tools and timelines improve coordination and accountability.",
+    rationale: {
+      correct:
+        "Standardized tools and timelines improve coordination and accountability.",
+      distractors: {
+        A: "",
+        B: "Optional reporting worsens inconsistency.",
+        C: "Documentation supports management and evaluation.",
+        D: "Waiting delays correction.",
+      },
+    },
+    tags: ["multi-site program", "reporting", "vaping prevention", "FQHC", "college students"],
+  },
+
+  {
+    id: "AM-040",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a senior center focused on opioid overdose prevention, a supervisor observes a health educator teaching opioid overdose prevention and provides specific feedback tied to program standards. Which management function is reflected?",
+    choices: [
+      { id: "A", text: "Performance management" },
+      { id: "B", text: "Incidence calculation" },
+      { id: "C", text: "Sample selection" },
+      { id: "D", text: "Adopter classification" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Performance management includes observation, feedback, and support for improvement.",
+    rationale: {
+      correct:
+        "Performance management includes observation, feedback, and support for improvement.",
+      distractors: {
+        A: "",
+        B: "Incidence measures new cases.",
+        C: "Sample selection is research-related.",
+        D: "Adopter classification is diffusion-related.",
+      },
+    },
+    tags: ["performance management", "supervision", "opioid overdose prevention", "senior center", "new mothers"],
+  },
+
+  {
+    id: "AM-041",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on physical activity, a health teacher receives a mini-grant for physical activity and compares spending on materials, speakers, and incentives with the approved grant budget each month. Which management activity is being performed?",
+    choices: [
+      { id: "A", text: "Budget monitoring" },
+      { id: "B", text: "Outcome evaluation" },
+      { id: "C", text: "Community diagnosis" },
+      { id: "D", text: "Risk communication" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The teacher is comparing actual spending to the approved spending plan.",
+    rationale: {
+      correct:
+        "The teacher is comparing actual spending to the approved spending plan.",
+      distractors: {
+        A: "",
+        B: "Outcome evaluation measures program effects.",
+        C: "Community diagnosis identifies needs.",
+        D: "Risk communication provides guidance during risk events.",
+      },
+    },
+    tags: ["budget monitoring", "grant management", "school health", "physical activity", "state health agency", "middle school students"],
+  },
+
+  {
+    id: "AM-042",
+    domain: "Administration & Management",
+    difficulty: "advanced",
+    stem: "In a nonprofit agency focused on HPV vaccination, a program director reviews fidelity data and finds one site consistently skips the skill-practice portion of a HPV vaccination curriculum. Which response BEST supports quality improvement?",
+    choices: [
+      { id: "A", text: "Provide targeted coaching and monitor whether fidelity improves" },
+      { id: "B", text: "Delete the component from all sites immediately" },
+      { id: "C", text: "Ignore the finding because the site is busy" },
+      { id: "D", text: "Stop collecting fidelity data" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Quality improvement uses data to correct implementation problems.",
+    rationale: {
+      correct:
+        "Quality improvement uses data to correct implementation problems.",
+      distractors: {
+        A: "",
+        B: "Removing a core component may weaken the program.",
+        C: "Ignoring fidelity problems undermines quality.",
+        D: "Stopping data collection prevents improvement.",
+      },
+    },
+    tags: ["quality improvement", "fidelity", "HPV vaccination", "nonprofit agency", "caregivers"],
+  },
+
+  {
+    id: "CPH-001",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "A city has high asthma hospitalization rates in neighborhoods near heavy truck routes. Which intervention BEST reflects a population health approach?",
+    choices: [
+      { id: "A", text: "Work with transportation and environmental partners to reduce exposure while supporting affected residents" },
+      { id: "B", text: "Tell families to manage symptoms privately" },
+      { id: "C", text: "Focus only on emergency department staffing" },
+      { id: "D", text: "Mail a one-time pamphlet" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The scenario points to upstream environmental contributors and population risk.",
+    rationale: {
+      correct:
+        "The scenario points to upstream environmental contributors and population risk.",
+      distractors: {
+        A: "",
+        B: "Private symptom management ignores the community exposure.",
+        C: "Emergency staffing does not address the source of risk.",
+        D: "A pamphlet alone is insufficient.",
+      },
+    },
+    tags: ["population health", "environmental health"],
+  },
+
+  {
+    id: "CPH-002",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "A health department reports new cases of mental health referral during May among residents of one county. Which measure is being described?",
+    choices: [
+      { id: "A", text: "Incidence" },
+      { id: "B", text: "Prevalence" },
+      { id: "C", text: "Mortality" },
+      { id: "D", text: "Reliability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Incidence measures new cases in a defined population during a specified time.",
+    rationale: {
+      correct:
+        "Incidence measures new cases in a defined population during a specified time.",
+      distractors: {
+        A: "",
+        B: "Prevalence includes existing cases.",
+        C: "Mortality measures deaths.",
+        D: "Reliability concerns consistency.",
+      },
+    },
+    tags: ["epidemiology", "incidence"],
+  },
+
+  {
+    id: "CPH-003",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "A coalition includes residents, schools, clinics, housing agencies, and businesses to address vaping prevention. Which principle is BEST demonstrated?",
+    choices: [
+      { id: "A", text: "Multi-sector collaboration" },
+      { id: "B", text: "Single-factor intervention" },
+      { id: "C", text: "Clinical diagnosis only" },
+      { id: "D", text: "Posttest-only design" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition brings together multiple sectors that influence health.",
+    rationale: {
+      correct:
+        "The coalition brings together multiple sectors that influence health.",
+      distractors: {
+        A: "",
+        B: "The strategy addresses multiple factors.",
+        C: "The focus is community prevention, not diagnosis only.",
+        D: "Posttest-only design is evaluation-related.",
+      },
+    },
+    tags: ["coalition", "multi-sector collaboration"],
+  },
+
+  {
+    id: "CPH-004",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "Which activity is the BEST example of secondary prevention?",
+    choices: [
+      { id: "A", text: "Screening adults for hypertension at a community event" },
+      { id: "B", text: "Teaching children to wear helmets before injuries occur" },
+      { id: "C", text: "Providing rehabilitation after a heart attack" },
+      { id: "D", text: "Changing zoning to reduce pollution exposure" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Secondary prevention identifies disease early so action can be taken.",
+    rationale: {
+      correct:
+        "Secondary prevention identifies disease early so action can be taken.",
+      distractors: {
+        A: "",
+        B: "Helmet education is primary prevention.",
+        C: "Rehabilitation is tertiary prevention.",
+        D: "Zoning changes are primary prevention.",
+      },
+    },
+    tags: ["secondary prevention", "screening"],
+  },
+
+  {
+    id: "CPH-005",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "A rural county has low use of physical activity services because the nearest clinic is 60 miles away. Which intervention addresses an enabling factor?",
+    choices: [
+      { id: "A", text: "Offer mobile services in the county" },
+      { id: "B", text: "Post a definition online" },
+      { id: "C", text: "Tell residents the service is important" },
+      { id: "D", text: "Measure outcomes only after delivery" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Distance is an access barrier; mobile services make care more available.",
+    rationale: {
+      correct:
+        "Distance is an access barrier; mobile services make care more available.",
+      distractors: {
+        A: "",
+        B: "Definitions increase knowledge but not access.",
+        C: "Importance messages do not solve distance barriers.",
+        D: "Outcome measurement does not improve access.",
+      },
+    },
+    tags: ["enabling factors", "access"],
+  },
+
+  {
+    id: "CPH-006",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a school district focused on HPV vaccination, a city has high asthma hospitalization rates in neighborhoods near heavy truck routes. Which intervention BEST reflects a population health approach?",
+    choices: [
+      { id: "A", text: "Work with transportation and environmental partners to reduce exposure while supporting affected residents" },
+      { id: "B", text: "Tell families to manage symptoms privately" },
+      { id: "C", text: "Focus only on emergency department staffing" },
+      { id: "D", text: "Mail a one-time pamphlet" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The scenario points to upstream environmental contributors and population risk.",
+    rationale: {
+      correct:
+        "The scenario points to upstream environmental contributors and population risk.",
+      distractors: {
+        A: "",
+        B: "Private symptom management ignores the community exposure.",
+        C: "Emergency staffing does not address the source of risk.",
+        D: "A pamphlet alone is insufficient.",
+      },
+    },
+    tags: ["population health", "environmental health", "HPV vaccination", "school district", "new mothers"],
+  },
+
+  {
+    id: "CPH-007",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a county health department focused on asthma management, a health department reports new cases of asthma management during May among residents of one county. Which measure is being described?",
+    choices: [
+      { id: "A", text: "Incidence" },
+      { id: "B", text: "Prevalence" },
+      { id: "C", text: "Mortality" },
+      { id: "D", text: "Reliability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Incidence measures new cases in a defined population during a specified time.",
+    rationale: {
+      correct:
+        "Incidence measures new cases in a defined population during a specified time.",
+      distractors: {
+        A: "",
+        B: "Prevalence includes existing cases.",
+        C: "Mortality measures deaths.",
+        D: "Reliability concerns consistency.",
+      },
+    },
+    tags: ["epidemiology", "incidence", "asthma management", "county health department", "middle school students"],
+  },
+
+  {
+    id: "CPH-008",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on STI screening, a coalition includes residents, schools, clinics, housing agencies, and businesses to address STI screening. Which principle is BEST demonstrated?",
+    choices: [
+      { id: "A", text: "Multi-sector collaboration" },
+      { id: "B", text: "Single-factor intervention" },
+      { id: "C", text: "Clinical diagnosis only" },
+      { id: "D", text: "Posttest-only design" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition brings together multiple sectors that influence health.",
+    rationale: {
+      correct:
+        "The coalition brings together multiple sectors that influence health.",
+      distractors: {
+        A: "",
+        B: "The strategy addresses multiple factors.",
+        C: "The focus is community prevention, not diagnosis only.",
+        D: "Posttest-only design is evaluation-related.",
+      },
+    },
+    tags: ["coalition", "multi-sector collaboration", "STI screening", "community coalition", "caregivers"],
+  },
+
+  {
+    id: "CPH-009",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a university wellness center focused on concussion reporting, which activity is the BEST example of secondary prevention?",
+    choices: [
+      { id: "A", text: "Screening adults for hypertension at a community event" },
+      { id: "B", text: "Teaching children to wear helmets before injuries occur" },
+      { id: "C", text: "Providing rehabilitation after a heart attack" },
+      { id: "D", text: "Changing zoning to reduce pollution exposure" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Secondary prevention identifies disease early so action can be taken.",
+    rationale: {
+      correct:
+        "Secondary prevention identifies disease early so action can be taken.",
+      distractors: {
+        A: "",
+        B: "Helmet education is primary prevention.",
+        C: "Rehabilitation is tertiary prevention.",
+        D: "Zoning changes are primary prevention.",
+      },
+    },
+    tags: ["secondary prevention", "screening", "concussion reporting", "university wellness center", "parents"],
+  },
+
+  {
+    id: "CPH-010",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on diabetes prevention, a rural county has low use of diabetes prevention services because the nearest clinic is 60 miles away. Which intervention addresses an enabling factor?",
+    choices: [
+      { id: "A", text: "Offer mobile services in the county" },
+      { id: "B", text: "Post a definition online" },
+      { id: "C", text: "Tell residents the service is important" },
+      { id: "D", text: "Measure outcomes only after delivery" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Distance is an access barrier; mobile services make care more available.",
+    rationale: {
+      correct:
+        "Distance is an access barrier; mobile services make care more available.",
+      distractors: {
+        A: "",
+        B: "Definitions increase knowledge but not access.",
+        C: "Importance messages do not solve distance barriers.",
+        D: "Outcome measurement does not improve access.",
+      },
+    },
+    tags: ["enabling factors", "access", "diabetes prevention", "worksite wellness program", "college students"],
+  },
+
+  {
+    id: "CPH-011",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on nutrition education, a city has high asthma hospitalization rates in neighborhoods near heavy truck routes. Which intervention BEST reflects a population health approach?",
+    choices: [
+      { id: "A", text: "Work with transportation and environmental partners to reduce exposure while supporting affected residents" },
+      { id: "B", text: "Tell families to manage symptoms privately" },
+      { id: "C", text: "Focus only on emergency department staffing" },
+      { id: "D", text: "Mail a one-time pamphlet" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The scenario points to upstream environmental contributors and population risk.",
+    rationale: {
+      correct:
+        "The scenario points to upstream environmental contributors and population risk.",
+      distractors: {
+        A: "",
+        B: "Private symptom management ignores the community exposure.",
+        C: "Emergency staffing does not address the source of risk.",
+        D: "A pamphlet alone is insufficient.",
+      },
+    },
+    tags: ["population health", "environmental health", "nutrition education", "FQHC", "new mothers"],
+  },
+
+  {
+    id: "CPH-012",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a senior center focused on mental health referral, a health department reports new cases of mental health referral during May among residents of one county. Which measure is being described?",
+    choices: [
+      { id: "A", text: "Incidence" },
+      { id: "B", text: "Prevalence" },
+      { id: "C", text: "Mortality" },
+      { id: "D", text: "Reliability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Incidence measures new cases in a defined population during a specified time.",
+    rationale: {
+      correct:
+        "Incidence measures new cases in a defined population during a specified time.",
+      distractors: {
+        A: "",
+        B: "Prevalence includes existing cases.",
+        C: "Mortality measures deaths.",
+        D: "Reliability concerns consistency.",
+      },
+    },
+    tags: ["epidemiology", "incidence", "mental health referral", "senior center", "middle school students"],
+  },
+
+  {
+    id: "CPH-013",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on vaping prevention, a coalition includes residents, schools, clinics, housing agencies, and businesses to address vaping prevention. Which principle is BEST demonstrated?",
+    choices: [
+      { id: "A", text: "Multi-sector collaboration" },
+      { id: "B", text: "Single-factor intervention" },
+      { id: "C", text: "Clinical diagnosis only" },
+      { id: "D", text: "Posttest-only design" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition brings together multiple sectors that influence health.",
+    rationale: {
+      correct:
+        "The coalition brings together multiple sectors that influence health.",
+      distractors: {
+        A: "",
+        B: "The strategy addresses multiple factors.",
+        C: "The focus is community prevention, not diagnosis only.",
+        D: "Posttest-only design is evaluation-related.",
+      },
+    },
+    tags: ["coalition", "multi-sector collaboration", "vaping prevention", "state health agency", "caregivers"],
+  },
+
+  {
+    id: "CPH-014",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a nonprofit agency focused on opioid overdose prevention, which activity is the BEST example of secondary prevention?",
+    choices: [
+      { id: "A", text: "Screening adults for hypertension at a community event" },
+      { id: "B", text: "Teaching children to wear helmets before injuries occur" },
+      { id: "C", text: "Providing rehabilitation after a heart attack" },
+      { id: "D", text: "Changing zoning to reduce pollution exposure" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Secondary prevention identifies disease early so action can be taken.",
+    rationale: {
+      correct:
+        "Secondary prevention identifies disease early so action can be taken.",
+      distractors: {
+        A: "",
+        B: "Helmet education is primary prevention.",
+        C: "Rehabilitation is tertiary prevention.",
+        D: "Zoning changes are primary prevention.",
+      },
+    },
+    tags: ["secondary prevention", "screening", "opioid overdose prevention", "nonprofit agency", "parents"],
+  },
+
+  {
+    id: "CPH-015",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a rural health partnership focused on physical activity, a rural county has low use of physical activity services because the nearest clinic is 60 miles away. Which intervention addresses an enabling factor?",
+    choices: [
+      { id: "A", text: "Offer mobile services in the county" },
+      { id: "B", text: "Post a definition online" },
+      { id: "C", text: "Tell residents the service is important" },
+      { id: "D", text: "Measure outcomes only after delivery" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Distance is an access barrier; mobile services make care more available.",
+    rationale: {
+      correct:
+        "Distance is an access barrier; mobile services make care more available.",
+      distractors: {
+        A: "",
+        B: "Definitions increase knowledge but not access.",
+        C: "Importance messages do not solve distance barriers.",
+        D: "Outcome measurement does not improve access.",
+      },
+    },
+    tags: ["enabling factors", "access", "physical activity", "rural health partnership", "college students"],
+  },
+
+  {
+    id: "CPH-016",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a school district focused on HPV vaccination, a city has high asthma hospitalization rates in neighborhoods near heavy truck routes. Which intervention BEST reflects a population health approach?",
+    choices: [
+      { id: "A", text: "Work with transportation and environmental partners to reduce exposure while supporting affected residents" },
+      { id: "B", text: "Tell families to manage symptoms privately" },
+      { id: "C", text: "Focus only on emergency department staffing" },
+      { id: "D", text: "Mail a one-time pamphlet" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The scenario points to upstream environmental contributors and population risk.",
+    rationale: {
+      correct:
+        "The scenario points to upstream environmental contributors and population risk.",
+      distractors: {
+        A: "",
+        B: "Private symptom management ignores the community exposure.",
+        C: "Emergency staffing does not address the source of risk.",
+        D: "A pamphlet alone is insufficient.",
+      },
+    },
+    tags: ["population health", "environmental health", "HPV vaccination", "school district", "new mothers"],
+  },
+
+  {
+    id: "CPH-017",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a county health department focused on asthma management, a health department reports new cases of asthma management during May among residents of one county. Which measure is being described?",
+    choices: [
+      { id: "A", text: "Incidence" },
+      { id: "B", text: "Prevalence" },
+      { id: "C", text: "Mortality" },
+      { id: "D", text: "Reliability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Incidence measures new cases in a defined population during a specified time.",
+    rationale: {
+      correct:
+        "Incidence measures new cases in a defined population during a specified time.",
+      distractors: {
+        A: "",
+        B: "Prevalence includes existing cases.",
+        C: "Mortality measures deaths.",
+        D: "Reliability concerns consistency.",
+      },
+    },
+    tags: ["epidemiology", "incidence", "asthma management", "county health department", "middle school students"],
+  },
+
+  {
+    id: "CPH-018",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on STI screening, a coalition includes residents, schools, clinics, housing agencies, and businesses to address STI screening. Which principle is BEST demonstrated?",
+    choices: [
+      { id: "A", text: "Multi-sector collaboration" },
+      { id: "B", text: "Single-factor intervention" },
+      { id: "C", text: "Clinical diagnosis only" },
+      { id: "D", text: "Posttest-only design" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition brings together multiple sectors that influence health.",
+    rationale: {
+      correct:
+        "The coalition brings together multiple sectors that influence health.",
+      distractors: {
+        A: "",
+        B: "The strategy addresses multiple factors.",
+        C: "The focus is community prevention, not diagnosis only.",
+        D: "Posttest-only design is evaluation-related.",
+      },
+    },
+    tags: ["coalition", "multi-sector collaboration", "STI screening", "community coalition", "caregivers"],
+  },
+
+  {
+    id: "CPH-019",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a university wellness center focused on concussion reporting, which activity is the BEST example of secondary prevention?",
+    choices: [
+      { id: "A", text: "Screening adults for hypertension at a community event" },
+      { id: "B", text: "Teaching children to wear helmets before injuries occur" },
+      { id: "C", text: "Providing rehabilitation after a heart attack" },
+      { id: "D", text: "Changing zoning to reduce pollution exposure" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Secondary prevention identifies disease early so action can be taken.",
+    rationale: {
+      correct:
+        "Secondary prevention identifies disease early so action can be taken.",
+      distractors: {
+        A: "",
+        B: "Helmet education is primary prevention.",
+        C: "Rehabilitation is tertiary prevention.",
+        D: "Zoning changes are primary prevention.",
+      },
+    },
+    tags: ["secondary prevention", "screening", "concussion reporting", "university wellness center", "parents"],
+  },
+
+  {
+    id: "CPH-020",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on diabetes prevention, a rural county has low use of diabetes prevention services because the nearest clinic is 60 miles away. Which intervention addresses an enabling factor?",
+    choices: [
+      { id: "A", text: "Offer mobile services in the county" },
+      { id: "B", text: "Post a definition online" },
+      { id: "C", text: "Tell residents the service is important" },
+      { id: "D", text: "Measure outcomes only after delivery" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Distance is an access barrier; mobile services make care more available.",
+    rationale: {
+      correct:
+        "Distance is an access barrier; mobile services make care more available.",
+      distractors: {
+        A: "",
+        B: "Definitions increase knowledge but not access.",
+        C: "Importance messages do not solve distance barriers.",
+        D: "Outcome measurement does not improve access.",
+      },
+    },
+    tags: ["enabling factors", "access", "diabetes prevention", "worksite wellness program", "college students"],
+  },
+
+  {
+    id: "CPH-021",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on nutrition education, a city has high asthma hospitalization rates in neighborhoods near heavy truck routes. Which intervention BEST reflects a population health approach?",
+    choices: [
+      { id: "A", text: "Work with transportation and environmental partners to reduce exposure while supporting affected residents" },
+      { id: "B", text: "Tell families to manage symptoms privately" },
+      { id: "C", text: "Focus only on emergency department staffing" },
+      { id: "D", text: "Mail a one-time pamphlet" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The scenario points to upstream environmental contributors and population risk.",
+    rationale: {
+      correct:
+        "The scenario points to upstream environmental contributors and population risk.",
+      distractors: {
+        A: "",
+        B: "Private symptom management ignores the community exposure.",
+        C: "Emergency staffing does not address the source of risk.",
+        D: "A pamphlet alone is insufficient.",
+      },
+    },
+    tags: ["population health", "environmental health", "nutrition education", "FQHC", "new mothers"],
+  },
+
+  {
+    id: "CPH-022",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a senior center focused on mental health referral, a health department reports new cases of mental health referral during May among residents of one county. Which measure is being described?",
+    choices: [
+      { id: "A", text: "Incidence" },
+      { id: "B", text: "Prevalence" },
+      { id: "C", text: "Mortality" },
+      { id: "D", text: "Reliability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Incidence measures new cases in a defined population during a specified time.",
+    rationale: {
+      correct:
+        "Incidence measures new cases in a defined population during a specified time.",
+      distractors: {
+        A: "",
+        B: "Prevalence includes existing cases.",
+        C: "Mortality measures deaths.",
+        D: "Reliability concerns consistency.",
+      },
+    },
+    tags: ["epidemiology", "incidence", "mental health referral", "senior center", "middle school students"],
+  },
+
+  {
+    id: "CPH-023",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on vaping prevention, a coalition includes residents, schools, clinics, housing agencies, and businesses to address vaping prevention. Which principle is BEST demonstrated?",
+    choices: [
+      { id: "A", text: "Multi-sector collaboration" },
+      { id: "B", text: "Single-factor intervention" },
+      { id: "C", text: "Clinical diagnosis only" },
+      { id: "D", text: "Posttest-only design" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition brings together multiple sectors that influence health.",
+    rationale: {
+      correct:
+        "The coalition brings together multiple sectors that influence health.",
+      distractors: {
+        A: "",
+        B: "The strategy addresses multiple factors.",
+        C: "The focus is community prevention, not diagnosis only.",
+        D: "Posttest-only design is evaluation-related.",
+      },
+    },
+    tags: ["coalition", "multi-sector collaboration", "vaping prevention", "state health agency", "caregivers"],
+  },
+
+  {
+    id: "CPH-024",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a nonprofit agency focused on opioid overdose prevention, which activity is the BEST example of secondary prevention?",
+    choices: [
+      { id: "A", text: "Screening adults for hypertension at a community event" },
+      { id: "B", text: "Teaching children to wear helmets before injuries occur" },
+      { id: "C", text: "Providing rehabilitation after a heart attack" },
+      { id: "D", text: "Changing zoning to reduce pollution exposure" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Secondary prevention identifies disease early so action can be taken.",
+    rationale: {
+      correct:
+        "Secondary prevention identifies disease early so action can be taken.",
+      distractors: {
+        A: "",
+        B: "Helmet education is primary prevention.",
+        C: "Rehabilitation is tertiary prevention.",
+        D: "Zoning changes are primary prevention.",
+      },
+    },
+    tags: ["secondary prevention", "screening", "opioid overdose prevention", "nonprofit agency", "parents"],
+  },
+
+  {
+    id: "CPH-025",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a rural health partnership focused on physical activity, a rural county has low use of physical activity services because the nearest clinic is 60 miles away. Which intervention addresses an enabling factor?",
+    choices: [
+      { id: "A", text: "Offer mobile services in the county" },
+      { id: "B", text: "Post a definition online" },
+      { id: "C", text: "Tell residents the service is important" },
+      { id: "D", text: "Measure outcomes only after delivery" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Distance is an access barrier; mobile services make care more available.",
+    rationale: {
+      correct:
+        "Distance is an access barrier; mobile services make care more available.",
+      distractors: {
+        A: "",
+        B: "Definitions increase knowledge but not access.",
+        C: "Importance messages do not solve distance barriers.",
+        D: "Outcome measurement does not improve access.",
+      },
+    },
+    tags: ["enabling factors", "access", "physical activity", "rural health partnership", "college students"],
+  },
+
+  {
+    id: "CPH-026",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a school district focused on HPV vaccination, a city has high asthma hospitalization rates in neighborhoods near heavy truck routes. Which intervention BEST reflects a population health approach?",
+    choices: [
+      { id: "A", text: "Work with transportation and environmental partners to reduce exposure while supporting affected residents" },
+      { id: "B", text: "Tell families to manage symptoms privately" },
+      { id: "C", text: "Focus only on emergency department staffing" },
+      { id: "D", text: "Mail a one-time pamphlet" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The scenario points to upstream environmental contributors and population risk.",
+    rationale: {
+      correct:
+        "The scenario points to upstream environmental contributors and population risk.",
+      distractors: {
+        A: "",
+        B: "Private symptom management ignores the community exposure.",
+        C: "Emergency staffing does not address the source of risk.",
+        D: "A pamphlet alone is insufficient.",
+      },
+    },
+    tags: ["population health", "environmental health", "HPV vaccination", "school district", "new mothers"],
+  },
+
+  {
+    id: "CPH-027",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a county health department focused on asthma management, a health department reports new cases of asthma management during May among residents of one county. Which measure is being described?",
+    choices: [
+      { id: "A", text: "Incidence" },
+      { id: "B", text: "Prevalence" },
+      { id: "C", text: "Mortality" },
+      { id: "D", text: "Reliability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Incidence measures new cases in a defined population during a specified time.",
+    rationale: {
+      correct:
+        "Incidence measures new cases in a defined population during a specified time.",
+      distractors: {
+        A: "",
+        B: "Prevalence includes existing cases.",
+        C: "Mortality measures deaths.",
+        D: "Reliability concerns consistency.",
+      },
+    },
+    tags: ["epidemiology", "incidence", "asthma management", "county health department", "middle school students"],
+  },
+
+  {
+    id: "CPH-028",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on STI screening, a coalition includes residents, schools, clinics, housing agencies, and businesses to address STI screening. Which principle is BEST demonstrated?",
+    choices: [
+      { id: "A", text: "Multi-sector collaboration" },
+      { id: "B", text: "Single-factor intervention" },
+      { id: "C", text: "Clinical diagnosis only" },
+      { id: "D", text: "Posttest-only design" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition brings together multiple sectors that influence health.",
+    rationale: {
+      correct:
+        "The coalition brings together multiple sectors that influence health.",
+      distractors: {
+        A: "",
+        B: "The strategy addresses multiple factors.",
+        C: "The focus is community prevention, not diagnosis only.",
+        D: "Posttest-only design is evaluation-related.",
+      },
+    },
+    tags: ["coalition", "multi-sector collaboration", "STI screening", "community coalition", "caregivers"],
+  },
+
+  {
+    id: "CPH-029",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a university wellness center focused on concussion reporting, which activity is the BEST example of secondary prevention?",
+    choices: [
+      { id: "A", text: "Screening adults for hypertension at a community event" },
+      { id: "B", text: "Teaching children to wear helmets before injuries occur" },
+      { id: "C", text: "Providing rehabilitation after a heart attack" },
+      { id: "D", text: "Changing zoning to reduce pollution exposure" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Secondary prevention identifies disease early so action can be taken.",
+    rationale: {
+      correct:
+        "Secondary prevention identifies disease early so action can be taken.",
+      distractors: {
+        A: "",
+        B: "Helmet education is primary prevention.",
+        C: "Rehabilitation is tertiary prevention.",
+        D: "Zoning changes are primary prevention.",
+      },
+    },
+    tags: ["secondary prevention", "screening", "concussion reporting", "university wellness center", "parents"],
+  },
+
+  {
+    id: "CPH-030",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on diabetes prevention, a rural county has low use of diabetes prevention services because the nearest clinic is 60 miles away. Which intervention addresses an enabling factor?",
+    choices: [
+      { id: "A", text: "Offer mobile services in the county" },
+      { id: "B", text: "Post a definition online" },
+      { id: "C", text: "Tell residents the service is important" },
+      { id: "D", text: "Measure outcomes only after delivery" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Distance is an access barrier; mobile services make care more available.",
+    rationale: {
+      correct:
+        "Distance is an access barrier; mobile services make care more available.",
+      distractors: {
+        A: "",
+        B: "Definitions increase knowledge but not access.",
+        C: "Importance messages do not solve distance barriers.",
+        D: "Outcome measurement does not improve access.",
+      },
+    },
+    tags: ["enabling factors", "access", "diabetes prevention", "worksite wellness program", "college students"],
+  },
+
+  {
+    id: "CPH-031",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on nutrition education, a city has high asthma hospitalization rates in neighborhoods near heavy truck routes. Which intervention BEST reflects a population health approach?",
+    choices: [
+      { id: "A", text: "Work with transportation and environmental partners to reduce exposure while supporting affected residents" },
+      { id: "B", text: "Tell families to manage symptoms privately" },
+      { id: "C", text: "Focus only on emergency department staffing" },
+      { id: "D", text: "Mail a one-time pamphlet" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The scenario points to upstream environmental contributors and population risk.",
+    rationale: {
+      correct:
+        "The scenario points to upstream environmental contributors and population risk.",
+      distractors: {
+        A: "",
+        B: "Private symptom management ignores the community exposure.",
+        C: "Emergency staffing does not address the source of risk.",
+        D: "A pamphlet alone is insufficient.",
+      },
+    },
+    tags: ["population health", "environmental health", "nutrition education", "FQHC", "new mothers"],
+  },
+
+  {
+    id: "CPH-032",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a senior center focused on mental health referral, a health department reports new cases of mental health referral during May among residents of one county. Which measure is being described?",
+    choices: [
+      { id: "A", text: "Incidence" },
+      { id: "B", text: "Prevalence" },
+      { id: "C", text: "Mortality" },
+      { id: "D", text: "Reliability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Incidence measures new cases in a defined population during a specified time.",
+    rationale: {
+      correct:
+        "Incidence measures new cases in a defined population during a specified time.",
+      distractors: {
+        A: "",
+        B: "Prevalence includes existing cases.",
+        C: "Mortality measures deaths.",
+        D: "Reliability concerns consistency.",
+      },
+    },
+    tags: ["epidemiology", "incidence", "mental health referral", "senior center", "middle school students"],
+  },
+
+  {
+    id: "CPH-033",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on vaping prevention, a coalition includes residents, schools, clinics, housing agencies, and businesses to address vaping prevention. Which principle is BEST demonstrated?",
+    choices: [
+      { id: "A", text: "Multi-sector collaboration" },
+      { id: "B", text: "Single-factor intervention" },
+      { id: "C", text: "Clinical diagnosis only" },
+      { id: "D", text: "Posttest-only design" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition brings together multiple sectors that influence health.",
+    rationale: {
+      correct:
+        "The coalition brings together multiple sectors that influence health.",
+      distractors: {
+        A: "",
+        B: "The strategy addresses multiple factors.",
+        C: "The focus is community prevention, not diagnosis only.",
+        D: "Posttest-only design is evaluation-related.",
+      },
+    },
+    tags: ["coalition", "multi-sector collaboration", "vaping prevention", "state health agency", "caregivers"],
+  },
+
+  {
+    id: "CPH-034",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a nonprofit agency focused on opioid overdose prevention, which activity is the BEST example of secondary prevention?",
+    choices: [
+      { id: "A", text: "Screening adults for hypertension at a community event" },
+      { id: "B", text: "Teaching children to wear helmets before injuries occur" },
+      { id: "C", text: "Providing rehabilitation after a heart attack" },
+      { id: "D", text: "Changing zoning to reduce pollution exposure" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Secondary prevention identifies disease early so action can be taken.",
+    rationale: {
+      correct:
+        "Secondary prevention identifies disease early so action can be taken.",
+      distractors: {
+        A: "",
+        B: "Helmet education is primary prevention.",
+        C: "Rehabilitation is tertiary prevention.",
+        D: "Zoning changes are primary prevention.",
+      },
+    },
+    tags: ["secondary prevention", "screening", "opioid overdose prevention", "nonprofit agency", "parents"],
+  },
+
+  {
+    id: "CPH-035",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a rural health partnership focused on physical activity, a rural county has low use of physical activity services because the nearest clinic is 60 miles away. Which intervention addresses an enabling factor?",
+    choices: [
+      { id: "A", text: "Offer mobile services in the county" },
+      { id: "B", text: "Post a definition online" },
+      { id: "C", text: "Tell residents the service is important" },
+      { id: "D", text: "Measure outcomes only after delivery" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Distance is an access barrier; mobile services make care more available.",
+    rationale: {
+      correct:
+        "Distance is an access barrier; mobile services make care more available.",
+      distractors: {
+        A: "",
+        B: "Definitions increase knowledge but not access.",
+        C: "Importance messages do not solve distance barriers.",
+        D: "Outcome measurement does not improve access.",
+      },
+    },
+    tags: ["enabling factors", "access", "physical activity", "rural health partnership", "college students"],
+  },
+
+  {
+    id: "CPH-036",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a school district focused on HPV vaccination, a city has high asthma hospitalization rates in neighborhoods near heavy truck routes. Which intervention BEST reflects a population health approach?",
+    choices: [
+      { id: "A", text: "Work with transportation and environmental partners to reduce exposure while supporting affected residents" },
+      { id: "B", text: "Tell families to manage symptoms privately" },
+      { id: "C", text: "Focus only on emergency department staffing" },
+      { id: "D", text: "Mail a one-time pamphlet" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The scenario points to upstream environmental contributors and population risk.",
+    rationale: {
+      correct:
+        "The scenario points to upstream environmental contributors and population risk.",
+      distractors: {
+        A: "",
+        B: "Private symptom management ignores the community exposure.",
+        C: "Emergency staffing does not address the source of risk.",
+        D: "A pamphlet alone is insufficient.",
+      },
+    },
+    tags: ["population health", "environmental health", "HPV vaccination", "school district", "new mothers"],
+  },
+
+  {
+    id: "CPH-037",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a county health department focused on asthma management, a health department reports new cases of asthma management during May among residents of one county. Which measure is being described?",
+    choices: [
+      { id: "A", text: "Incidence" },
+      { id: "B", text: "Prevalence" },
+      { id: "C", text: "Mortality" },
+      { id: "D", text: "Reliability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Incidence measures new cases in a defined population during a specified time.",
+    rationale: {
+      correct:
+        "Incidence measures new cases in a defined population during a specified time.",
+      distractors: {
+        A: "",
+        B: "Prevalence includes existing cases.",
+        C: "Mortality measures deaths.",
+        D: "Reliability concerns consistency.",
+      },
+    },
+    tags: ["epidemiology", "incidence", "asthma management", "county health department", "middle school students"],
+  },
+
+  {
+    id: "CPH-038",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on STI screening, a coalition includes residents, schools, clinics, housing agencies, and businesses to address STI screening. Which principle is BEST demonstrated?",
+    choices: [
+      { id: "A", text: "Multi-sector collaboration" },
+      { id: "B", text: "Single-factor intervention" },
+      { id: "C", text: "Clinical diagnosis only" },
+      { id: "D", text: "Posttest-only design" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition brings together multiple sectors that influence health.",
+    rationale: {
+      correct:
+        "The coalition brings together multiple sectors that influence health.",
+      distractors: {
+        A: "",
+        B: "The strategy addresses multiple factors.",
+        C: "The focus is community prevention, not diagnosis only.",
+        D: "Posttest-only design is evaluation-related.",
+      },
+    },
+    tags: ["coalition", "multi-sector collaboration", "STI screening", "community coalition", "caregivers"],
+  },
+
+  {
+    id: "CPH-039",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a university wellness center focused on concussion reporting, which activity is the BEST example of secondary prevention?",
+    choices: [
+      { id: "A", text: "Screening adults for hypertension at a community event" },
+      { id: "B", text: "Teaching children to wear helmets before injuries occur" },
+      { id: "C", text: "Providing rehabilitation after a heart attack" },
+      { id: "D", text: "Changing zoning to reduce pollution exposure" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Secondary prevention identifies disease early so action can be taken.",
+    rationale: {
+      correct:
+        "Secondary prevention identifies disease early so action can be taken.",
+      distractors: {
+        A: "",
+        B: "Helmet education is primary prevention.",
+        C: "Rehabilitation is tertiary prevention.",
+        D: "Zoning changes are primary prevention.",
+      },
+    },
+    tags: ["secondary prevention", "screening", "concussion reporting", "university wellness center", "parents"],
+  },
+
+  {
+    id: "CPH-040",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on diabetes prevention, a rural county has low use of diabetes prevention services because the nearest clinic is 60 miles away. Which intervention addresses an enabling factor?",
+    choices: [
+      { id: "A", text: "Offer mobile services in the county" },
+      { id: "B", text: "Post a definition online" },
+      { id: "C", text: "Tell residents the service is important" },
+      { id: "D", text: "Measure outcomes only after delivery" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Distance is an access barrier; mobile services make care more available.",
+    rationale: {
+      correct:
+        "Distance is an access barrier; mobile services make care more available.",
+      distractors: {
+        A: "",
+        B: "Definitions increase knowledge but not access.",
+        C: "Importance messages do not solve distance barriers.",
+        D: "Outcome measurement does not improve access.",
+      },
+    },
+    tags: ["enabling factors", "access", "diabetes prevention", "worksite wellness program", "college students"],
+  },
+
+  {
+    id: "CPH-041",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a FQHC focused on nutrition education, a city has high asthma hospitalization rates in neighborhoods near heavy truck routes. Which intervention BEST reflects a population health approach?",
+    choices: [
+      { id: "A", text: "Work with transportation and environmental partners to reduce exposure while supporting affected residents" },
+      { id: "B", text: "Tell families to manage symptoms privately" },
+      { id: "C", text: "Focus only on emergency department staffing" },
+      { id: "D", text: "Mail a one-time pamphlet" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The scenario points to upstream environmental contributors and population risk.",
+    rationale: {
+      correct:
+        "The scenario points to upstream environmental contributors and population risk.",
+      distractors: {
+        A: "",
+        B: "Private symptom management ignores the community exposure.",
+        C: "Emergency staffing does not address the source of risk.",
+        D: "A pamphlet alone is insufficient.",
+      },
+    },
+    tags: ["population health", "environmental health", "nutrition education", "FQHC", "new mothers"],
+  },
+
+  {
+    id: "CPH-042",
+    domain: "Community & Public Health",
+    difficulty: "intermediate",
+    stem: "In a senior center focused on mental health referral, a health department reports new cases of mental health referral during May among residents of one county. Which measure is being described?",
+    choices: [
+      { id: "A", text: "Incidence" },
+      { id: "B", text: "Prevalence" },
+      { id: "C", text: "Mortality" },
+      { id: "D", text: "Reliability" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Incidence measures new cases in a defined population during a specified time.",
+    rationale: {
+      correct:
+        "Incidence measures new cases in a defined population during a specified time.",
+      distractors: {
+        A: "",
+        B: "Prevalence includes existing cases.",
+        C: "Mortality measures deaths.",
+        D: "Reliability concerns consistency.",
+      },
+    },
+    tags: ["epidemiology", "incidence", "mental health referral", "senior center", "middle school students"],
+  },
+
+  {
+    id: "CPH-043",
+    domain: "Community & Public Health",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on vaping prevention, a coalition includes residents, schools, clinics, housing agencies, and businesses to address vaping prevention. Which principle is BEST demonstrated?",
+    choices: [
+      { id: "A", text: "Multi-sector collaboration" },
+      { id: "B", text: "Single-factor intervention" },
+      { id: "C", text: "Clinical diagnosis only" },
+      { id: "D", text: "Posttest-only design" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "The coalition brings together multiple sectors that influence health.",
+    rationale: {
+      correct:
+        "The coalition brings together multiple sectors that influence health.",
+      distractors: {
+        A: "",
+        B: "The strategy addresses multiple factors.",
+        C: "The focus is community prevention, not diagnosis only.",
+        D: "Posttest-only design is evaluation-related.",
+      },
+    },
+    tags: ["coalition", "multi-sector collaboration", "vaping prevention", "state health agency", "caregivers"],
+  },
+
+  {
+    id: "PE-001",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "A health educator is asked to send identifiable participant survey data to a partner agency not named in the consent form. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Decline to share identifiable data unless proper authorization and privacy protections are in place" },
+      { id: "B", text: "Share the data because the agency supports the program" },
+      { id: "C", text: "Remove only first names and send the rest" },
+      { id: "D", text: "Post the file in a shared public folder" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+    rationale: {
+      correct:
+        "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+      distractors: {
+        A: "",
+        B: "Good intentions do not override privacy obligations.",
+        C: "Other details may still identify participants.",
+        D: "A public folder would breach confidentiality.",
+      },
+    },
+    tags: ["confidentiality", "data privacy"],
+  },
+
+  {
+    id: "PE-002",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "A participant asks a health educator to diagnose symptoms during a physical activity workshop. What should the educator do?",
+    choices: [
+      { id: "A", text: "Provide general education and refer to an appropriate healthcare provider" },
+      { id: "B", text: "Diagnose the condition" },
+      { id: "C", text: "Recommend prescription medication" },
+      { id: "D", text: "Ignore the question completely" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Health educators should stay within scope while helping participants access appropriate care.",
+    rationale: {
+      correct:
+        "Health educators should stay within scope while helping participants access appropriate care.",
+      distractors: {
+        A: "",
+        B: "Diagnosis is outside scope unless properly licensed.",
+        C: "Prescription recommendations require clinical authority.",
+        D: "Ignoring the concern misses appropriate referral.",
+      },
+    },
+    tags: ["scope of practice", "referral"],
+  },
+
+  {
+    id: "PE-003",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "A funder pressures a health educator to omit unfavorable HPV vaccination evaluation findings from a report. Which response is MOST ethical?",
+    choices: [
+      { id: "A", text: "Report findings accurately and explain limitations and implications" },
+      { id: "B", text: "Remove unfavorable findings to protect the grant" },
+      { id: "C", text: "Change the data so results appear stronger" },
+      { id: "D", text: "Destroy the evaluation records" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Ethical reporting requires honesty, accuracy, and transparency.",
+    rationale: {
+      correct:
+        "Ethical reporting requires honesty, accuracy, and transparency.",
+      distractors: {
+        A: "",
+        B: "Selective reporting misleads stakeholders.",
+        C: "Changing data is falsification.",
+        D: "Destroying records undermines accountability.",
+      },
+    },
+    tags: ["integrity", "evaluation reporting"],
+  },
+
+  {
+    id: "PE-004",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "A registration process for asthma management excludes people who do not have internet access. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Offer accessible registration options such as phone, paper, or in-person enrollment" },
+      { id: "B", text: "Continue online-only registration because it is easier for staff" },
+      { id: "C", text: "Assume people without internet are not interested" },
+      { id: "D", text: "Remove registration information from all materials" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Accessible procedures reduce inequitable barriers to participation.",
+    rationale: {
+      correct:
+        "Accessible procedures reduce inequitable barriers to participation.",
+      distractors: {
+        A: "",
+        B: "Staff convenience does not justify exclusion.",
+        C: "Lack of internet does not mean lack of interest.",
+        D: "Removing information worsens access.",
+      },
+    },
+    tags: ["equity", "accessibility"],
+  },
+
+  {
+    id: "PE-005",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "Which action BEST demonstrates cultural humility in a STI screening program?",
+    choices: [
+      { id: "A", text: "Engage in self-reflection and learn from community members throughout planning" },
+      { id: "B", text: "Assume all members of a cultural group share the same beliefs" },
+      { id: "C", text: "Use stereotypes to tailor messages quickly" },
+      { id: "D", text: "Avoid asking the community for input" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+    rationale: {
+      correct:
+        "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+      distractors: {
+        A: "",
+        B: "This is stereotyping.",
+        C: "Stereotypes can cause harm.",
+        D: "Avoiding input undermines relevance.",
+      },
+    },
+    tags: ["cultural humility", "community engagement"],
+  },
+
+  {
+    id: "PE-006",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a rural health partnership focused on concussion reporting, a health educator is asked to send identifiable participant survey data to a partner agency not named in the consent form. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Decline to share identifiable data unless proper authorization and privacy protections are in place" },
+      { id: "B", text: "Share the data because the agency supports the program" },
+      { id: "C", text: "Remove only first names and send the rest" },
+      { id: "D", text: "Post the file in a shared public folder" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+    rationale: {
+      correct:
+        "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+      distractors: {
+        A: "",
+        B: "Good intentions do not override privacy obligations.",
+        C: "Other details may still identify participants.",
+        D: "A public folder would breach confidentiality.",
+      },
+    },
+    tags: ["confidentiality", "data privacy", "concussion reporting", "rural health partnership", "rural residents"],
+  },
+
+  {
+    id: "PE-007",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a school district focused on diabetes prevention, a participant asks a health educator to diagnose symptoms during a diabetes prevention workshop. What should the educator do?",
+    choices: [
+      { id: "A", text: "Provide general education and refer to an appropriate healthcare provider" },
+      { id: "B", text: "Diagnose the condition" },
+      { id: "C", text: "Recommend prescription medication" },
+      { id: "D", text: "Ignore the question completely" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Health educators should stay within scope while helping participants access appropriate care.",
+    rationale: {
+      correct:
+        "Health educators should stay within scope while helping participants access appropriate care.",
+      distractors: {
+        A: "",
+        B: "Diagnosis is outside scope unless properly licensed.",
+        C: "Prescription recommendations require clinical authority.",
+        D: "Ignoring the concern misses appropriate referral.",
+      },
+    },
+    tags: ["scope of practice", "referral", "diabetes prevention", "school district", "employees"],
+  },
+
+  {
+    id: "PE-008",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a county health department focused on nutrition education, a funder pressures a health educator to omit unfavorable nutrition education evaluation findings from a report. Which response is MOST ethical?",
+    choices: [
+      { id: "A", text: "Report findings accurately and explain limitations and implications" },
+      { id: "B", text: "Remove unfavorable findings to protect the grant" },
+      { id: "C", text: "Change the data so results appear stronger" },
+      { id: "D", text: "Destroy the evaluation records" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Ethical reporting requires honesty, accuracy, and transparency.",
+    rationale: {
+      correct:
+        "Ethical reporting requires honesty, accuracy, and transparency.",
+      distractors: {
+        A: "",
+        B: "Selective reporting misleads stakeholders.",
+        C: "Changing data is falsification.",
+        D: "Destroying records undermines accountability.",
+      },
+    },
+    tags: ["integrity", "evaluation reporting", "nutrition education", "county health department", "clinic patients"],
+  },
+
+  {
+    id: "PE-009",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on mental health referral, a registration process for mental health referral excludes people who do not have internet access. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Offer accessible registration options such as phone, paper, or in-person enrollment" },
+      { id: "B", text: "Continue online-only registration because it is easier for staff" },
+      { id: "C", text: "Assume people without internet are not interested" },
+      { id: "D", text: "Remove registration information from all materials" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Accessible procedures reduce inequitable barriers to participation.",
+    rationale: {
+      correct:
+        "Accessible procedures reduce inequitable barriers to participation.",
+      distractors: {
+        A: "",
+        B: "Staff convenience does not justify exclusion.",
+        C: "Lack of internet does not mean lack of interest.",
+        D: "Removing information worsens access.",
+      },
+    },
+    tags: ["equity", "accessibility", "mental health referral", "community coalition", "high school students"],
+  },
+
+  {
+    id: "PE-010",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a university wellness center focused on vaping prevention, which action BEST demonstrates cultural humility in a vaping prevention program?",
+    choices: [
+      { id: "A", text: "Engage in self-reflection and learn from community members throughout planning" },
+      { id: "B", text: "Assume all members of a cultural group share the same beliefs" },
+      { id: "C", text: "Use stereotypes to tailor messages quickly" },
+      { id: "D", text: "Avoid asking the community for input" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+    rationale: {
+      correct:
+        "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+      distractors: {
+        A: "",
+        B: "This is stereotyping.",
+        C: "Stereotypes can cause harm.",
+        D: "Avoiding input undermines relevance.",
+      },
+    },
+    tags: ["cultural humility", "community engagement", "vaping prevention", "university wellness center", "older adults"],
+  },
+
+  {
+    id: "PE-011",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on opioid overdose prevention, a health educator is asked to send identifiable participant survey data to a partner agency not named in the consent form. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Decline to share identifiable data unless proper authorization and privacy protections are in place" },
+      { id: "B", text: "Share the data because the agency supports the program" },
+      { id: "C", text: "Remove only first names and send the rest" },
+      { id: "D", text: "Post the file in a shared public folder" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+    rationale: {
+      correct:
+        "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+      distractors: {
+        A: "",
+        B: "Good intentions do not override privacy obligations.",
+        C: "Other details may still identify participants.",
+        D: "A public folder would breach confidentiality.",
+      },
+    },
+    tags: ["confidentiality", "data privacy", "opioid overdose prevention", "worksite wellness program", "rural residents"],
+  },
+
+  {
+    id: "PE-012",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a FQHC focused on physical activity, a participant asks a health educator to diagnose symptoms during a physical activity workshop. What should the educator do?",
+    choices: [
+      { id: "A", text: "Provide general education and refer to an appropriate healthcare provider" },
+      { id: "B", text: "Diagnose the condition" },
+      { id: "C", text: "Recommend prescription medication" },
+      { id: "D", text: "Ignore the question completely" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Health educators should stay within scope while helping participants access appropriate care.",
+    rationale: {
+      correct:
+        "Health educators should stay within scope while helping participants access appropriate care.",
+      distractors: {
+        A: "",
+        B: "Diagnosis is outside scope unless properly licensed.",
+        C: "Prescription recommendations require clinical authority.",
+        D: "Ignoring the concern misses appropriate referral.",
+      },
+    },
+    tags: ["scope of practice", "referral", "physical activity", "FQHC", "employees"],
+  },
+
+  {
+    id: "PE-013",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a senior center focused on HPV vaccination, a funder pressures a health educator to omit unfavorable HPV vaccination evaluation findings from a report. Which response is MOST ethical?",
+    choices: [
+      { id: "A", text: "Report findings accurately and explain limitations and implications" },
+      { id: "B", text: "Remove unfavorable findings to protect the grant" },
+      { id: "C", text: "Change the data so results appear stronger" },
+      { id: "D", text: "Destroy the evaluation records" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Ethical reporting requires honesty, accuracy, and transparency.",
+    rationale: {
+      correct:
+        "Ethical reporting requires honesty, accuracy, and transparency.",
+      distractors: {
+        A: "",
+        B: "Selective reporting misleads stakeholders.",
+        C: "Changing data is falsification.",
+        D: "Destroying records undermines accountability.",
+      },
+    },
+    tags: ["integrity", "evaluation reporting", "HPV vaccination", "senior center", "clinic patients"],
+  },
+
+  {
+    id: "PE-014",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on asthma management, a registration process for asthma management excludes people who do not have internet access. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Offer accessible registration options such as phone, paper, or in-person enrollment" },
+      { id: "B", text: "Continue online-only registration because it is easier for staff" },
+      { id: "C", text: "Assume people without internet are not interested" },
+      { id: "D", text: "Remove registration information from all materials" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Accessible procedures reduce inequitable barriers to participation.",
+    rationale: {
+      correct:
+        "Accessible procedures reduce inequitable barriers to participation.",
+      distractors: {
+        A: "",
+        B: "Staff convenience does not justify exclusion.",
+        C: "Lack of internet does not mean lack of interest.",
+        D: "Removing information worsens access.",
+      },
+    },
+    tags: ["equity", "accessibility", "asthma management", "state health agency", "high school students"],
+  },
+
+  {
+    id: "PE-015",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a nonprofit agency focused on STI screening, which action BEST demonstrates cultural humility in a STI screening program?",
+    choices: [
+      { id: "A", text: "Engage in self-reflection and learn from community members throughout planning" },
+      { id: "B", text: "Assume all members of a cultural group share the same beliefs" },
+      { id: "C", text: "Use stereotypes to tailor messages quickly" },
+      { id: "D", text: "Avoid asking the community for input" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+    rationale: {
+      correct:
+        "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+      distractors: {
+        A: "",
+        B: "This is stereotyping.",
+        C: "Stereotypes can cause harm.",
+        D: "Avoiding input undermines relevance.",
+      },
+    },
+    tags: ["cultural humility", "community engagement", "STI screening", "nonprofit agency", "older adults"],
+  },
+
+  {
+    id: "PE-016",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a rural health partnership focused on concussion reporting, a health educator is asked to send identifiable participant survey data to a partner agency not named in the consent form. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Decline to share identifiable data unless proper authorization and privacy protections are in place" },
+      { id: "B", text: "Share the data because the agency supports the program" },
+      { id: "C", text: "Remove only first names and send the rest" },
+      { id: "D", text: "Post the file in a shared public folder" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+    rationale: {
+      correct:
+        "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+      distractors: {
+        A: "",
+        B: "Good intentions do not override privacy obligations.",
+        C: "Other details may still identify participants.",
+        D: "A public folder would breach confidentiality.",
+      },
+    },
+    tags: ["confidentiality", "data privacy", "concussion reporting", "rural health partnership", "rural residents"],
+  },
+
+  {
+    id: "PE-017",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a school district focused on diabetes prevention, a participant asks a health educator to diagnose symptoms during a diabetes prevention workshop. What should the educator do?",
+    choices: [
+      { id: "A", text: "Provide general education and refer to an appropriate healthcare provider" },
+      { id: "B", text: "Diagnose the condition" },
+      { id: "C", text: "Recommend prescription medication" },
+      { id: "D", text: "Ignore the question completely" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Health educators should stay within scope while helping participants access appropriate care.",
+    rationale: {
+      correct:
+        "Health educators should stay within scope while helping participants access appropriate care.",
+      distractors: {
+        A: "",
+        B: "Diagnosis is outside scope unless properly licensed.",
+        C: "Prescription recommendations require clinical authority.",
+        D: "Ignoring the concern misses appropriate referral.",
+      },
+    },
+    tags: ["scope of practice", "referral", "diabetes prevention", "school district", "employees"],
+  },
+
+  {
+    id: "PE-018",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a county health department focused on nutrition education, a funder pressures a health educator to omit unfavorable nutrition education evaluation findings from a report. Which response is MOST ethical?",
+    choices: [
+      { id: "A", text: "Report findings accurately and explain limitations and implications" },
+      { id: "B", text: "Remove unfavorable findings to protect the grant" },
+      { id: "C", text: "Change the data so results appear stronger" },
+      { id: "D", text: "Destroy the evaluation records" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Ethical reporting requires honesty, accuracy, and transparency.",
+    rationale: {
+      correct:
+        "Ethical reporting requires honesty, accuracy, and transparency.",
+      distractors: {
+        A: "",
+        B: "Selective reporting misleads stakeholders.",
+        C: "Changing data is falsification.",
+        D: "Destroying records undermines accountability.",
+      },
+    },
+    tags: ["integrity", "evaluation reporting", "nutrition education", "county health department", "clinic patients"],
+  },
+
+  {
+    id: "PE-019",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on mental health referral, a registration process for mental health referral excludes people who do not have internet access. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Offer accessible registration options such as phone, paper, or in-person enrollment" },
+      { id: "B", text: "Continue online-only registration because it is easier for staff" },
+      { id: "C", text: "Assume people without internet are not interested" },
+      { id: "D", text: "Remove registration information from all materials" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Accessible procedures reduce inequitable barriers to participation.",
+    rationale: {
+      correct:
+        "Accessible procedures reduce inequitable barriers to participation.",
+      distractors: {
+        A: "",
+        B: "Staff convenience does not justify exclusion.",
+        C: "Lack of internet does not mean lack of interest.",
+        D: "Removing information worsens access.",
+      },
+    },
+    tags: ["equity", "accessibility", "mental health referral", "community coalition", "high school students"],
+  },
+
+  {
+    id: "PE-020",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a university wellness center focused on vaping prevention, which action BEST demonstrates cultural humility in a vaping prevention program?",
+    choices: [
+      { id: "A", text: "Engage in self-reflection and learn from community members throughout planning" },
+      { id: "B", text: "Assume all members of a cultural group share the same beliefs" },
+      { id: "C", text: "Use stereotypes to tailor messages quickly" },
+      { id: "D", text: "Avoid asking the community for input" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+    rationale: {
+      correct:
+        "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+      distractors: {
+        A: "",
+        B: "This is stereotyping.",
+        C: "Stereotypes can cause harm.",
+        D: "Avoiding input undermines relevance.",
+      },
+    },
+    tags: ["cultural humility", "community engagement", "vaping prevention", "university wellness center", "older adults"],
+  },
+
+  {
+    id: "PE-021",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on opioid overdose prevention, a health educator is asked to send identifiable participant survey data to a partner agency not named in the consent form. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Decline to share identifiable data unless proper authorization and privacy protections are in place" },
+      { id: "B", text: "Share the data because the agency supports the program" },
+      { id: "C", text: "Remove only first names and send the rest" },
+      { id: "D", text: "Post the file in a shared public folder" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+    rationale: {
+      correct:
+        "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+      distractors: {
+        A: "",
+        B: "Good intentions do not override privacy obligations.",
+        C: "Other details may still identify participants.",
+        D: "A public folder would breach confidentiality.",
+      },
+    },
+    tags: ["confidentiality", "data privacy", "opioid overdose prevention", "worksite wellness program", "rural residents"],
+  },
+
+  {
+    id: "PE-022",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a FQHC focused on physical activity, a participant asks a health educator to diagnose symptoms during a physical activity workshop. What should the educator do?",
+    choices: [
+      { id: "A", text: "Provide general education and refer to an appropriate healthcare provider" },
+      { id: "B", text: "Diagnose the condition" },
+      { id: "C", text: "Recommend prescription medication" },
+      { id: "D", text: "Ignore the question completely" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Health educators should stay within scope while helping participants access appropriate care.",
+    rationale: {
+      correct:
+        "Health educators should stay within scope while helping participants access appropriate care.",
+      distractors: {
+        A: "",
+        B: "Diagnosis is outside scope unless properly licensed.",
+        C: "Prescription recommendations require clinical authority.",
+        D: "Ignoring the concern misses appropriate referral.",
+      },
+    },
+    tags: ["scope of practice", "referral", "physical activity", "FQHC", "employees"],
+  },
+
+  {
+    id: "PE-023",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a senior center focused on HPV vaccination, a funder pressures a health educator to omit unfavorable HPV vaccination evaluation findings from a report. Which response is MOST ethical?",
+    choices: [
+      { id: "A", text: "Report findings accurately and explain limitations and implications" },
+      { id: "B", text: "Remove unfavorable findings to protect the grant" },
+      { id: "C", text: "Change the data so results appear stronger" },
+      { id: "D", text: "Destroy the evaluation records" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Ethical reporting requires honesty, accuracy, and transparency.",
+    rationale: {
+      correct:
+        "Ethical reporting requires honesty, accuracy, and transparency.",
+      distractors: {
+        A: "",
+        B: "Selective reporting misleads stakeholders.",
+        C: "Changing data is falsification.",
+        D: "Destroying records undermines accountability.",
+      },
+    },
+    tags: ["integrity", "evaluation reporting", "HPV vaccination", "senior center", "clinic patients"],
+  },
+
+  {
+    id: "PE-024",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on asthma management, a registration process for asthma management excludes people who do not have internet access. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Offer accessible registration options such as phone, paper, or in-person enrollment" },
+      { id: "B", text: "Continue online-only registration because it is easier for staff" },
+      { id: "C", text: "Assume people without internet are not interested" },
+      { id: "D", text: "Remove registration information from all materials" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Accessible procedures reduce inequitable barriers to participation.",
+    rationale: {
+      correct:
+        "Accessible procedures reduce inequitable barriers to participation.",
+      distractors: {
+        A: "",
+        B: "Staff convenience does not justify exclusion.",
+        C: "Lack of internet does not mean lack of interest.",
+        D: "Removing information worsens access.",
+      },
+    },
+    tags: ["equity", "accessibility", "asthma management", "state health agency", "high school students"],
+  },
+
+  {
+    id: "PE-025",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a nonprofit agency focused on STI screening, which action BEST demonstrates cultural humility in a STI screening program?",
+    choices: [
+      { id: "A", text: "Engage in self-reflection and learn from community members throughout planning" },
+      { id: "B", text: "Assume all members of a cultural group share the same beliefs" },
+      { id: "C", text: "Use stereotypes to tailor messages quickly" },
+      { id: "D", text: "Avoid asking the community for input" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+    rationale: {
+      correct:
+        "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+      distractors: {
+        A: "",
+        B: "This is stereotyping.",
+        C: "Stereotypes can cause harm.",
+        D: "Avoiding input undermines relevance.",
+      },
+    },
+    tags: ["cultural humility", "community engagement", "STI screening", "nonprofit agency", "older adults"],
+  },
+
+  {
+    id: "PE-026",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a rural health partnership focused on concussion reporting, a health educator is asked to send identifiable participant survey data to a partner agency not named in the consent form. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Decline to share identifiable data unless proper authorization and privacy protections are in place" },
+      { id: "B", text: "Share the data because the agency supports the program" },
+      { id: "C", text: "Remove only first names and send the rest" },
+      { id: "D", text: "Post the file in a shared public folder" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+    rationale: {
+      correct:
+        "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+      distractors: {
+        A: "",
+        B: "Good intentions do not override privacy obligations.",
+        C: "Other details may still identify participants.",
+        D: "A public folder would breach confidentiality.",
+      },
+    },
+    tags: ["confidentiality", "data privacy", "concussion reporting", "rural health partnership", "rural residents"],
+  },
+
+  {
+    id: "PE-027",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a school district focused on diabetes prevention, a participant asks a health educator to diagnose symptoms during a diabetes prevention workshop. What should the educator do?",
+    choices: [
+      { id: "A", text: "Provide general education and refer to an appropriate healthcare provider" },
+      { id: "B", text: "Diagnose the condition" },
+      { id: "C", text: "Recommend prescription medication" },
+      { id: "D", text: "Ignore the question completely" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Health educators should stay within scope while helping participants access appropriate care.",
+    rationale: {
+      correct:
+        "Health educators should stay within scope while helping participants access appropriate care.",
+      distractors: {
+        A: "",
+        B: "Diagnosis is outside scope unless properly licensed.",
+        C: "Prescription recommendations require clinical authority.",
+        D: "Ignoring the concern misses appropriate referral.",
+      },
+    },
+    tags: ["scope of practice", "referral", "diabetes prevention", "school district", "employees"],
+  },
+
+  {
+    id: "PE-028",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a county health department focused on nutrition education, a funder pressures a health educator to omit unfavorable nutrition education evaluation findings from a report. Which response is MOST ethical?",
+    choices: [
+      { id: "A", text: "Report findings accurately and explain limitations and implications" },
+      { id: "B", text: "Remove unfavorable findings to protect the grant" },
+      { id: "C", text: "Change the data so results appear stronger" },
+      { id: "D", text: "Destroy the evaluation records" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Ethical reporting requires honesty, accuracy, and transparency.",
+    rationale: {
+      correct:
+        "Ethical reporting requires honesty, accuracy, and transparency.",
+      distractors: {
+        A: "",
+        B: "Selective reporting misleads stakeholders.",
+        C: "Changing data is falsification.",
+        D: "Destroying records undermines accountability.",
+      },
+    },
+    tags: ["integrity", "evaluation reporting", "nutrition education", "county health department", "clinic patients"],
+  },
+
+  {
+    id: "PE-029",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on mental health referral, a registration process for mental health referral excludes people who do not have internet access. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Offer accessible registration options such as phone, paper, or in-person enrollment" },
+      { id: "B", text: "Continue online-only registration because it is easier for staff" },
+      { id: "C", text: "Assume people without internet are not interested" },
+      { id: "D", text: "Remove registration information from all materials" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Accessible procedures reduce inequitable barriers to participation.",
+    rationale: {
+      correct:
+        "Accessible procedures reduce inequitable barriers to participation.",
+      distractors: {
+        A: "",
+        B: "Staff convenience does not justify exclusion.",
+        C: "Lack of internet does not mean lack of interest.",
+        D: "Removing information worsens access.",
+      },
+    },
+    tags: ["equity", "accessibility", "mental health referral", "community coalition", "high school students"],
+  },
+
+  {
+    id: "PE-030",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a university wellness center focused on vaping prevention, which action BEST demonstrates cultural humility in a vaping prevention program?",
+    choices: [
+      { id: "A", text: "Engage in self-reflection and learn from community members throughout planning" },
+      { id: "B", text: "Assume all members of a cultural group share the same beliefs" },
+      { id: "C", text: "Use stereotypes to tailor messages quickly" },
+      { id: "D", text: "Avoid asking the community for input" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+    rationale: {
+      correct:
+        "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+      distractors: {
+        A: "",
+        B: "This is stereotyping.",
+        C: "Stereotypes can cause harm.",
+        D: "Avoiding input undermines relevance.",
+      },
+    },
+    tags: ["cultural humility", "community engagement", "vaping prevention", "university wellness center", "older adults"],
+  },
+
+  {
+    id: "PE-031",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on opioid overdose prevention, a health educator is asked to send identifiable participant survey data to a partner agency not named in the consent form. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Decline to share identifiable data unless proper authorization and privacy protections are in place" },
+      { id: "B", text: "Share the data because the agency supports the program" },
+      { id: "C", text: "Remove only first names and send the rest" },
+      { id: "D", text: "Post the file in a shared public folder" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+    rationale: {
+      correct:
+        "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+      distractors: {
+        A: "",
+        B: "Good intentions do not override privacy obligations.",
+        C: "Other details may still identify participants.",
+        D: "A public folder would breach confidentiality.",
+      },
+    },
+    tags: ["confidentiality", "data privacy", "opioid overdose prevention", "worksite wellness program", "rural residents"],
+  },
+
+  {
+    id: "PE-032",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a FQHC focused on physical activity, a participant asks a health educator to diagnose symptoms during a physical activity workshop. What should the educator do?",
+    choices: [
+      { id: "A", text: "Provide general education and refer to an appropriate healthcare provider" },
+      { id: "B", text: "Diagnose the condition" },
+      { id: "C", text: "Recommend prescription medication" },
+      { id: "D", text: "Ignore the question completely" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Health educators should stay within scope while helping participants access appropriate care.",
+    rationale: {
+      correct:
+        "Health educators should stay within scope while helping participants access appropriate care.",
+      distractors: {
+        A: "",
+        B: "Diagnosis is outside scope unless properly licensed.",
+        C: "Prescription recommendations require clinical authority.",
+        D: "Ignoring the concern misses appropriate referral.",
+      },
+    },
+    tags: ["scope of practice", "referral", "physical activity", "FQHC", "employees"],
+  },
+
+  {
+    id: "PE-033",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a senior center focused on HPV vaccination, a funder pressures a health educator to omit unfavorable HPV vaccination evaluation findings from a report. Which response is MOST ethical?",
+    choices: [
+      { id: "A", text: "Report findings accurately and explain limitations and implications" },
+      { id: "B", text: "Remove unfavorable findings to protect the grant" },
+      { id: "C", text: "Change the data so results appear stronger" },
+      { id: "D", text: "Destroy the evaluation records" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Ethical reporting requires honesty, accuracy, and transparency.",
+    rationale: {
+      correct:
+        "Ethical reporting requires honesty, accuracy, and transparency.",
+      distractors: {
+        A: "",
+        B: "Selective reporting misleads stakeholders.",
+        C: "Changing data is falsification.",
+        D: "Destroying records undermines accountability.",
+      },
+    },
+    tags: ["integrity", "evaluation reporting", "HPV vaccination", "senior center", "clinic patients"],
+  },
+
+  {
+    id: "PE-034",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a state health agency focused on asthma management, a registration process for asthma management excludes people who do not have internet access. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Offer accessible registration options such as phone, paper, or in-person enrollment" },
+      { id: "B", text: "Continue online-only registration because it is easier for staff" },
+      { id: "C", text: "Assume people without internet are not interested" },
+      { id: "D", text: "Remove registration information from all materials" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Accessible procedures reduce inequitable barriers to participation.",
+    rationale: {
+      correct:
+        "Accessible procedures reduce inequitable barriers to participation.",
+      distractors: {
+        A: "",
+        B: "Staff convenience does not justify exclusion.",
+        C: "Lack of internet does not mean lack of interest.",
+        D: "Removing information worsens access.",
+      },
+    },
+    tags: ["equity", "accessibility", "asthma management", "state health agency", "high school students"],
+  },
+
+  {
+    id: "PE-035",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a nonprofit agency focused on STI screening, which action BEST demonstrates cultural humility in a STI screening program?",
+    choices: [
+      { id: "A", text: "Engage in self-reflection and learn from community members throughout planning" },
+      { id: "B", text: "Assume all members of a cultural group share the same beliefs" },
+      { id: "C", text: "Use stereotypes to tailor messages quickly" },
+      { id: "D", text: "Avoid asking the community for input" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+    rationale: {
+      correct:
+        "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+      distractors: {
+        A: "",
+        B: "This is stereotyping.",
+        C: "Stereotypes can cause harm.",
+        D: "Avoiding input undermines relevance.",
+      },
+    },
+    tags: ["cultural humility", "community engagement", "STI screening", "nonprofit agency", "older adults"],
+  },
+
+  {
+    id: "PE-036",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a rural health partnership focused on concussion reporting, a health educator is asked to send identifiable participant survey data to a partner agency not named in the consent form. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Decline to share identifiable data unless proper authorization and privacy protections are in place" },
+      { id: "B", text: "Share the data because the agency supports the program" },
+      { id: "C", text: "Remove only first names and send the rest" },
+      { id: "D", text: "Post the file in a shared public folder" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+    rationale: {
+      correct:
+        "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+      distractors: {
+        A: "",
+        B: "Good intentions do not override privacy obligations.",
+        C: "Other details may still identify participants.",
+        D: "A public folder would breach confidentiality.",
+      },
+    },
+    tags: ["confidentiality", "data privacy", "concussion reporting", "rural health partnership", "rural residents"],
+  },
+
+  {
+    id: "PE-037",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a school district focused on diabetes prevention, a participant asks a health educator to diagnose symptoms during a diabetes prevention workshop. What should the educator do?",
+    choices: [
+      { id: "A", text: "Provide general education and refer to an appropriate healthcare provider" },
+      { id: "B", text: "Diagnose the condition" },
+      { id: "C", text: "Recommend prescription medication" },
+      { id: "D", text: "Ignore the question completely" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Health educators should stay within scope while helping participants access appropriate care.",
+    rationale: {
+      correct:
+        "Health educators should stay within scope while helping participants access appropriate care.",
+      distractors: {
+        A: "",
+        B: "Diagnosis is outside scope unless properly licensed.",
+        C: "Prescription recommendations require clinical authority.",
+        D: "Ignoring the concern misses appropriate referral.",
+      },
+    },
+    tags: ["scope of practice", "referral", "diabetes prevention", "school district", "employees"],
+  },
+
+  {
+    id: "PE-038",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a county health department focused on nutrition education, a funder pressures a health educator to omit unfavorable nutrition education evaluation findings from a report. Which response is MOST ethical?",
+    choices: [
+      { id: "A", text: "Report findings accurately and explain limitations and implications" },
+      { id: "B", text: "Remove unfavorable findings to protect the grant" },
+      { id: "C", text: "Change the data so results appear stronger" },
+      { id: "D", text: "Destroy the evaluation records" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Ethical reporting requires honesty, accuracy, and transparency.",
+    rationale: {
+      correct:
+        "Ethical reporting requires honesty, accuracy, and transparency.",
+      distractors: {
+        A: "",
+        B: "Selective reporting misleads stakeholders.",
+        C: "Changing data is falsification.",
+        D: "Destroying records undermines accountability.",
+      },
+    },
+    tags: ["integrity", "evaluation reporting", "nutrition education", "county health department", "clinic patients"],
+  },
+
+  {
+    id: "PE-039",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a community coalition focused on mental health referral, a registration process for mental health referral excludes people who do not have internet access. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Offer accessible registration options such as phone, paper, or in-person enrollment" },
+      { id: "B", text: "Continue online-only registration because it is easier for staff" },
+      { id: "C", text: "Assume people without internet are not interested" },
+      { id: "D", text: "Remove registration information from all materials" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Accessible procedures reduce inequitable barriers to participation.",
+    rationale: {
+      correct:
+        "Accessible procedures reduce inequitable barriers to participation.",
+      distractors: {
+        A: "",
+        B: "Staff convenience does not justify exclusion.",
+        C: "Lack of internet does not mean lack of interest.",
+        D: "Removing information worsens access.",
+      },
+    },
+    tags: ["equity", "accessibility", "mental health referral", "community coalition", "high school students"],
+  },
+
+  {
+    id: "PE-040",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a university wellness center focused on vaping prevention, which action BEST demonstrates cultural humility in a vaping prevention program?",
+    choices: [
+      { id: "A", text: "Engage in self-reflection and learn from community members throughout planning" },
+      { id: "B", text: "Assume all members of a cultural group share the same beliefs" },
+      { id: "C", text: "Use stereotypes to tailor messages quickly" },
+      { id: "D", text: "Avoid asking the community for input" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+    rationale: {
+      correct:
+        "Cultural humility involves ongoing learning, self-reflection, and respect for community expertise.",
+      distractors: {
+        A: "",
+        B: "This is stereotyping.",
+        C: "Stereotypes can cause harm.",
+        D: "Avoiding input undermines relevance.",
+      },
+    },
+    tags: ["cultural humility", "community engagement", "vaping prevention", "university wellness center", "older adults"],
+  },
+
+  {
+    id: "PE-041",
+    domain: "Professionalism & Ethics",
+    difficulty: "advanced",
+    stem: "In a worksite wellness program focused on opioid overdose prevention, a health educator is asked to send identifiable participant survey data to a partner agency not named in the consent form. What is the BEST response?",
+    choices: [
+      { id: "A", text: "Decline to share identifiable data unless proper authorization and privacy protections are in place" },
+      { id: "B", text: "Share the data because the agency supports the program" },
+      { id: "C", text: "Remove only first names and send the rest" },
+      { id: "D", text: "Post the file in a shared public folder" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+    rationale: {
+      correct:
+        "Identifiable data should be shared only according to consent, authorization, and privacy requirements.",
+      distractors: {
+        A: "",
+        B: "Good intentions do not override privacy obligations.",
+        C: "Other details may still identify participants.",
+        D: "A public folder would breach confidentiality.",
+      },
+    },
+    tags: ["confidentiality", "data privacy", "opioid overdose prevention", "worksite wellness program", "rural residents"],
+  },
+
+  {
+    id: "PE-042",
+    domain: "Professionalism & Ethics",
+    difficulty: "intermediate",
+    stem: "In a FQHC focused on physical activity, a participant asks a health educator to diagnose symptoms during a physical activity workshop. What should the educator do?",
+    choices: [
+      { id: "A", text: "Provide general education and refer to an appropriate healthcare provider" },
+      { id: "B", text: "Diagnose the condition" },
+      { id: "C", text: "Recommend prescription medication" },
+      { id: "D", text: "Ignore the question completely" },
+    ],
+    correctAnswer: "A",
+    explanation:
+      "Health educators should stay within scope while helping participants access appropriate care.",
+    rationale: {
+      correct:
+        "Health educators should stay within scope while helping participants access appropriate care.",
+      distractors: {
+        A: "",
+        B: "Diagnosis is outside scope unless properly licensed.",
+        C: "Prescription recommendations require clinical authority.",
+        D: "Ignoring the concern misses appropriate referral.",
+      },
+    },
+    tags: ["scope of practice", "referral", "physical activity", "FQHC", "employees"],
   },
 ];
 
