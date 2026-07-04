@@ -20,11 +20,11 @@ function getScoreColor(pct: number): string {
 }
 
 function getScoreMessage(pct: number): string {
-  if (pct >= 90) return "Outstanding! You're mastery-level on this content.";
-  if (pct >= 80) return "Great work! You're approaching passing-level performance.";
-  if (pct >= 70) return "Good progress — review explanations to close the gap.";
+  if (pct >= 90) return "Outstanding! You are mastery-level on this content.";
+  if (pct >= 80) return "Great work! You are approaching passing-level performance.";
+  if (pct >= 70) return "Good progress. Review explanations to close the gap.";
   if (pct >= 60) return "Keep studying. Focus on your weak domains below.";
-  return "More review needed — read each explanation carefully before your next session.";
+  return "More review needed. Read each explanation carefully before your next session.";
 }
 
 export function ScoreCard({ session, masteryProfile, onStudyAgain, onReviewMistakes }: Props) {
@@ -120,7 +120,7 @@ export function ScoreCard({ session, masteryProfile, onStudyAgain, onReviewMista
           <ul className="space-y-2">
             {missedQuestions.map((q) => (
               <li key={q!.id} className="text-sm text-rose-800">
-                <span className="font-semibold">{q!.domain}</span> — {q!.stem.slice(0, 80)}…
+                <span className="font-semibold">{q!.domain}:</span> {q!.stem.slice(0, 80)}...
               </li>
             ))}
           </ul>

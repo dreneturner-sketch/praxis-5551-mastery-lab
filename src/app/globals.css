@@ -28,3 +28,103 @@
 button:active:not(:disabled) {
   transform: scale(0.98);
 }
+
+/* =========================================================
+   PRINT STYLES — Mastery Certificates
+   Hides all app UI and renders only the active certificate,
+   formatted for US Letter paper in landscape orientation.
+   ========================================================= */
+
+@media print {
+
+  /* --- Page setup --- */
+  @page {
+    size: letter landscape;
+    margin: 0.5in;
+  }
+
+  /* --- Hide everything by default --- */
+  body > * {
+    display: none !important;
+  }
+
+  /* --- Show only the print root --- */
+  #certificate-print-root {
+    display: block !important;
+    position: fixed;
+    inset: 0;
+    background: #ffffff;
+    z-index: 9999;
+  }
+
+  /* --- Certificate wrapper --- */
+  .certificate-print {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    border-width: 3px !important;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* --- Force background colors and gradients to print --- */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* --- Certificate header gradient backgrounds --- */
+  .certificate-print [class*="bg-gradient-to-r"] {
+    print-color-adjust: exact !important;
+  }
+
+  /* --- Hide non-certificate UI within the print root --- */
+  #certificate-print-root .no-print {
+    display: none !important;
+  }
+
+  /* --- Typography tuning for print --- */
+  .certificate-print h1 {
+    font-size: 1.5rem !important;
+    line-height: 1.3 !important;
+  }
+
+  .certificate-print p {
+    font-size: 0.875rem !important;
+    line-height: 1.5 !important;
+  }
+
+  /* Learner name — keep large for the certificate */
+  .certificate-print .certificate-learner-name {
+    font-size: 2.5rem !important;
+  }
+
+  /* --- Domain bars: ensure colors print --- */
+  .certificate-print .h-2\.5 {
+    height: 8px !important;
+  }
+
+  /* --- Stats grid --- */
+  .certificate-print .grid {
+    display: grid !important;
+  }
+
+  /* --- Footer text --- */
+  .certificate-print .font-mono {
+    font-family: "Courier New", Courier, monospace !important;
+  }
+
+  /* --- Logo: preserve invert filter for dark header --- */
+  .certificate-print img {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* --- Remove Tailwind's default link underlines in print --- */
+  a {
+    text-decoration: none !important;
+    color: inherit !important;
+  }
+}
