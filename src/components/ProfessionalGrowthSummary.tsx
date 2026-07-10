@@ -15,58 +15,56 @@ interface Props {
 
 // Per-domain mentor voice templates
 const DOMAIN_STRENGTH_PHRASES: Record<ContentDomain, string[]> = {
-  "Health Behavior Theory": [
+  "Health Education as a Discipline": [
     "consistently selected theory-aligned explanations for behavior change",
     "demonstrated fluency in applying behavioral frameworks to practice settings",
     "recognized the distinction between theory constructs with precision",
-  ],
-  "Health Education Planning": [
-    "selected appropriate planning models and sequenced program steps correctly",
-    "identified appropriate needs assessment strategies for varied contexts",
-    "matched program goals to appropriate planning frameworks",
-  ],
-  "Assessment and Evaluation": [
-    "correctly distinguished between process and outcome evaluation approaches",
-    "identified appropriate evaluation designs for program contexts",
-    "applied sound measurement principles to assessment scenarios",
-  ],
-  "Advocacy and Communication": [
-    "selected communication strategies appropriate to diverse audiences",
-    "recognized effective advocacy approaches within professional boundaries",
-    "distinguished between health literacy levels and matched messaging accordingly",
-  ],
-  "Administration and Management": [
-    "applied sound management principles to program administration scenarios",
-    "correctly identified appropriate supervisory and organizational responses",
-    "recognized budget and resource allocation priorities in complex scenarios",
-  ],
-  "Community and Public Health": [
-    "identified appropriate community engagement and coalition-building strategies",
-    "applied epidemiological reasoning to public health scenarios",
-    "correctly prioritized population-level interventions",
-  ],
-  "Professionalism and Ethics": [
     "consistently applied professional ethics frameworks to challenging scenarios",
     "recognized appropriate professional boundaries and reporting obligations",
     "selected responses that reflect the CHES Code of Ethics",
   ],
+  "Health Promotion and Disease Prevention": [
+    "consistently selected appropriate disease prevention strategies across varied contexts",
+    "demonstrated fluency in applying the FITT principle and nutrition guidelines to health scenarios",
+    "recognized the effects of substance use and abuse with precision",
+  ],
+  "Healthy Relationships and Mental and Emotional Health": [
+    "consistently selected appropriate interpersonal communication and refusal skill strategies",
+    "demonstrated fluency in applying conflict resolution and mental health principles to scenarios",
+    "recognized appropriate responses to abuse and violence prevention situations",
+  ],
+  "Community Health and Advocacy": [
+    "selected communication strategies appropriate to diverse audiences",
+    "recognized effective advocacy approaches within professional boundaries",
+    "distinguished between health literacy levels and matched messaging accordingly",
+    "identified appropriate community engagement and coalition-building strategies",
+    "applied epidemiological reasoning to public health scenarios",
+    "correctly prioritized population-level interventions",
+  ],
+  "Health Education Pedagogy": [
+    "selected appropriate planning models and sequenced program steps correctly",
+    "identified appropriate needs assessment strategies for varied contexts",
+    "matched program goals to appropriate planning frameworks",
+    "correctly distinguished between process and outcome evaluation approaches",
+    "identified appropriate evaluation designs for program contexts",
+    "applied sound measurement principles to assessment scenarios",
+    "applied sound management principles to program administration scenarios",
+    "correctly identified appropriate supervisory and organizational responses",
+    "recognized budget and resource allocation priorities in complex scenarios",
+  ],
 };
 
 const DOMAIN_OPPORTUNITY_PHRASES: Record<ContentDomain, string> = {
-  "Health Behavior Theory":
-    "Continue strengthening your ability to distinguish between overlapping theoretical constructs, particularly in scenario-based applications.",
-  "Health Education Planning":
-    "Focus on the distinctions between planning models and when each is most appropriate for a given community context.",
-  "Assessment and Evaluation":
-    "Pay close attention to the difference between process and outcome evaluation. This is a high-frequency distinction on the Praxis.",
-  "Advocacy and Communication":
-    "Practice matching communication strategies to specific audience characteristics and readiness levels.",
-  "Administration and Management":
-    "Review the distinctions between program management, staff supervision, and organizational policy in complex workplace scenarios.",
-  "Community and Public Health":
-    "Strengthen your application of epidemiological concepts, particularly rates, risk factors, and community health assessment.",
-  "Professionalism and Ethics":
-    "Continue reviewing the CHES competencies and Code of Ethics. Scenario-based ethics questions reward careful reasoning over quick pattern-matching.",
+  "Health Education as a Discipline":
+    "Continue strengthening your ability to distinguish between overlapping theoretical constructs, particularly in scenario-based applications. Continue reviewing the CHES competencies and Code of Ethics, since scenario-based ethics questions reward careful reasoning over quick pattern-matching.",
+  "Health Promotion and Disease Prevention":
+    "Review the distinctions between communicable and chronic disease prevention strategies, and practice applying the FITT principle and nutrition guidelines across varied health scenarios.",
+  "Healthy Relationships and Mental and Emotional Health":
+    "Practice distinguishing between interpersonal communication strategies and refusal skills, and review the signs of abuse and violence along with appropriate prevention responses.",
+  "Community Health and Advocacy":
+    "Practice matching communication strategies to specific audience characteristics and readiness levels, and strengthen your application of epidemiological concepts, particularly rates, risk factors, and community health assessment.",
+  "Health Education Pedagogy":
+    "Focus on the distinctions between planning models and when each is most appropriate for a given community context, and pay close attention to the difference between process and outcome evaluation. Review the distinctions between program management, staff supervision, and organizational policy in complex workplace scenarios.",
 };
 
 function getDomainPct(domain: ContentDomain, session: SessionProgress): number {
@@ -85,13 +83,11 @@ function buildNarrative(session: SessionProgress, profile: MasteryProfile): stri
 
   const domainResults = (
     [
-      "Health Behavior Theory",
-      "Health Education Planning",
-      "Assessment and Evaluation",
-      "Advocacy and Communication",
-      "Administration and Management",
-      "Community and Public Health",
-      "Professionalism and Ethics",
+      "Health Education as a Discipline",
+      "Health Promotion and Disease Prevention",
+      "Healthy Relationships and Mental and Emotional Health",
+      "Community Health and Advocacy",
+      "Health Education Pedagogy",
     ] as ContentDomain[]
   )
     .map((d) => ({ domain: d, pct: getDomainPct(d, session) }))
@@ -154,7 +150,7 @@ function buildNarrative(session: SessionProgress, profile: MasteryProfile): stri
   const domainsWithData = overallDp.filter((d) => d.attempted >= 10);
   if (domainsWithData.length >= 4 && profile.overallPercentage >= 78) {
     parts.push(
-      `Based on your recent performance, you appear well prepared for the Health Behavior Theory and ${strongDomains[0]?.domain ?? "Planning"} portions of the Praxis 5551.`
+      `Based on your recent performance, you appear well prepared for the Health Education as a Discipline and ${strongDomains[0]?.domain ?? "Health Education Pedagogy"} portions of the Praxis 5551.`
     );
   }
 
@@ -206,13 +202,11 @@ export default function ProfessionalGrowthSummary({ session, masteryProfile, onC
   // Domains covered in this session with scores
   const domainResults = (
     [
-      "Health Behavior Theory",
-      "Health Education Planning",
-      "Assessment and Evaluation",
-      "Advocacy and Communication",
-      "Administration and Management",
-      "Community and Public Health",
-      "Professionalism and Ethics",
+      "Health Education as a Discipline",
+      "Health Promotion and Disease Prevention",
+      "Healthy Relationships and Mental and Emotional Health",
+      "Community Health and Advocacy",
+      "Health Education Pedagogy",
     ] as ContentDomain[]
   )
     .map((d) => ({ domain: d, pct: getDomainPct(d, session) }))

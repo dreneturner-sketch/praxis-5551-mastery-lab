@@ -14,23 +14,19 @@ interface Props {
 }
 
 const DOMAIN_ICONS: Record<ContentDomain, string> = {
-  "Health Behavior Theory":      "HBT",
-  "Health Education Planning":   "HEP",
-  "Assessment and Evaluation":   "AE",
-  "Advocacy and Communication":  "AC",
-  "Administration and Management": "AM",
-  "Community and Public Health": "CPH",
-  "Professionalism and Ethics":  "PE",
+  "Health Education as a Discipline": "DISC",
+  "Health Promotion and Disease Prevention": "HP",
+  "Healthy Relationships and Mental and Emotional Health": "HR",
+  "Community Health and Advocacy": "COMM",
+  "Health Education Pedagogy": "PEDA",
 };
 
 const DOMAINS: ContentDomain[] = [
-  "Health Behavior Theory",
-  "Health Education Planning",
-  "Assessment and Evaluation",
-  "Advocacy and Communication",
-  "Administration and Management",
-  "Community and Public Health",
-  "Professionalism and Ethics",
+  "Health Education as a Discipline",
+  "Health Promotion and Disease Prevention",
+  "Healthy Relationships and Mental and Emotional Health",
+  "Community Health and Advocacy",
+  "Health Education Pedagogy",
 ];
 
 const MASTERY_LEVEL_COLOR: Record<MasteryLevel, string> = {

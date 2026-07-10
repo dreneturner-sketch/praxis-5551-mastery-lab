@@ -11,13 +11,11 @@ import { SessionProgress, MasteryProfile, ContentDomain, Question } from "@/type
 // ETS Praxis 5551 blueprint — domain weight per 120-item exam
 // ---------------------------------------------------------------------------
 const ETS_BLUEPRINT = {
-  "Health Behavior Theory": 17,
-  "Health Education Planning": 19,
-  "Assessment and Evaluation": 17,
-  "Advocacy and Communication": 16,
-  "Administration and Management": 17,
-  "Community and Public Health": 19,
-  "Professionalism and Ethics": 15,
+  "Health Education as a Discipline": 32,
+  "Health Promotion and Disease Prevention": 17,
+  "Healthy Relationships and Mental and Emotional Health": 16,
+  "Community Health and Advocacy": 35,
+  "Health Education Pedagogy": 53,
 };
 
 // Passing threshold: ETS scaled score 163/200 = approximately 68% raw correct
@@ -38,23 +36,19 @@ function estimateScaledScore(rawPercent: number): number {
 // Domain color palette
 // ---------------------------------------------------------------------------
 const DOMAIN_BAR = {
-  "Health Behavior Theory": "bg-violet-500",
-  "Health Education Planning": "bg-blue-500",
-  "Assessment and Evaluation": "bg-cyan-500",
-  "Advocacy and Communication": "bg-emerald-500",
-  "Administration and Management": "bg-amber-500",
-  "Community and Public Health": "bg-orange-500",
-  "Professionalism and Ethics": "bg-rose-500",
+  "Health Education as a Discipline": "bg-violet-500",
+  "Health Promotion and Disease Prevention": "bg-teal-500",
+  "Healthy Relationships and Mental and Emotional Health": "bg-pink-500",
+  "Community Health and Advocacy": "bg-emerald-500",
+  "Health Education Pedagogy": "bg-blue-500",
 };
 
 const DOMAIN_BADGE = {
-  "Health Behavior Theory": "bg-violet-100 text-violet-800",
-  "Health Education Planning": "bg-blue-100 text-blue-800",
-  "Assessment and Evaluation": "bg-cyan-100 text-cyan-800",
-  "Advocacy and Communication": "bg-emerald-100 text-emerald-800",
-  "Administration and Management": "bg-amber-100 text-amber-800",
-  "Community and Public Health": "bg-orange-100 text-orange-800",
-  "Professionalism and Ethics": "bg-rose-100 text-rose-800",
+  "Health Education as a Discipline": "bg-violet-100 text-violet-800",
+  "Health Promotion and Disease Prevention": "bg-teal-100 text-teal-800",
+  "Healthy Relationships and Mental and Emotional Health": "bg-pink-100 text-pink-800",
+  "Community Health and Advocacy": "bg-emerald-100 text-emerald-800",
+  "Health Education Pedagogy": "bg-blue-100 text-blue-800",
 };
 
 // ---------------------------------------------------------------------------

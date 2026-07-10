@@ -5,13 +5,11 @@
 export type Difficulty = "foundational" | "intermediate" | "advanced" | "challenge";
 
 export type ContentDomain =
-  | "Health Behavior Theory"
-  | "Health Education Planning"
-  | "Assessment and Evaluation"
-  | "Advocacy and Communication"
-  | "Administration and Management"
-  | "Community and Public Health"
-  | "Professionalism and Ethics";
+  | "Health Education as a Discipline"
+  | "Health Promotion and Disease Prevention"
+  | "Healthy Relationships and Mental and Emotional Health"
+  | "Community Health and Advocacy"
+  | "Health Education Pedagogy";
 
 export type ExamMode = "standard" | "challenge" | "confidence";
 

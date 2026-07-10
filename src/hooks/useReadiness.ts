@@ -15,13 +15,11 @@ import {
 
 // Domain weights on the actual Praxis 5551 blueprint
 const DOMAIN_WEIGHTS: Record<ContentDomain, number> = {
-  "Health Behavior Theory":      0.14,
-  "Health Education Planning":   0.16,
-  "Assessment and Evaluation":   0.14,
-  "Advocacy and Communication":  0.13,
-  "Administration and Management": 0.14,
-  "Community and Public Health": 0.16,
-  "Professionalism and Ethics":  0.13,
+  "Health Education as a Discipline": 0.16,
+  "Health Promotion and Disease Prevention": 0.30,
+  "Healthy Relationships and Mental and Emotional Health": 0.30,
+  "Community Health and Advocacy": 0.12,
+  "Health Education Pedagogy": 0.12,
 };
 
 // Minimum questions attempted per domain to count as meaningful data

@@ -27,13 +27,11 @@ export type QuizPhase = "idle" | "active" | "reviewing" | "complete";
 const STORAGE_KEY = "praxis5551_mastery_profile";
 
 const DOMAINS: ContentDomain[] = [
-  "Health Behavior Theory",
-  "Health Education Planning",
-  "Assessment and Evaluation",
-  "Advocacy and Communication",
-  "Administration and Management",
-  "Community and Public Health",
-  "Professionalism and Ethics",
+  "Health Education as a Discipline",
+  "Health Promotion and Disease Prevention",
+  "Healthy Relationships and Mental and Emotional Health",
+  "Community Health and Advocacy",
+  "Health Education Pedagogy",
 ];
 
 function buildEmptyProfile(): MasteryProfile {
@@ -346,7 +344,7 @@ export function useQuizSession() {
       );
       const newMissed = completedAttempts
         .filter((a) => !a.isCorrect)
-        .map((a) => ({ questionId: a.questionId, domain: (qMap.get(a.questionId)?.domain ?? "Health Behavior Theory") as ContentDomain }));
+        .map((a) => ({ questionId: a.questionId, domain: (qMap.get(a.questionId)?.domain ?? "Health Education as a Discipline") as ContentDomain }));
       const newCorrect = completedAttempts.filter((a) => a.isCorrect).map((a) => a.questionId);
       const updatedSpacedRep = updateSpacedRep(masteryProfile.spacedRepQueue, newMissed, newCorrect);
 
