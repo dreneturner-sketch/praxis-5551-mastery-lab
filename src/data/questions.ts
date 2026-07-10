@@ -1,14 +1,23 @@
 // src/data/questions.ts
 // Praxis 5551 Mastery Lab: Version 2 Full Mastery Bank
 // A VirtualVillageMom Learning Systems product
-// 1,001 questions across 7 competency domains
+// 1,601 questions across 9 domains (7 original + 2 Praxis 5551 content categories)
 // Editorial standard: ETS item-writing quality
-// Last updated: 2026-07-03
-// Version 4: 680 advanced/challenge questions enriched with professionalInsight and examStrategyInsight
+// Last updated: 2026-07-10
+// Phase 1 expansion: +600 questions for Praxis 5551 Categories II & III
 
 import { Question } from "@/types/quiz";
+import { hp1NutritionFitness } from "./expansion/hp1_nutrition_fitness";
+import { hp2Disease } from "./expansion/hp2_disease";
+import { hp3SubstanceFirstAid } from "./expansion/hp3_substance_firstaid";
+import { hp4AnatomyStress } from "./expansion/hp4_anatomy_stress";
+import { hr1CommunicationRefusal } from "./expansion/hr1_communication_refusal";
+import { hr2SexualityPsychosocial } from "./expansion/hr2_sexuality_psychosocial";
+import { hr3AbuseRelationships } from "./expansion/hr3_abuse_relationships";
+import { hr4MentalHealth } from "./expansion/hr4_mental_health";
 
-export const questions: Question[] = [
+// Original 1,001-question bank (7 process-oriented domains)
+const originalQuestions: Question[] = [
 {
     id: "HBT-001",
     domain: "Health Behavior Theory",
@@ -24478,6 +24487,19 @@ export const questions: Question[] = [
 
 ];
 
+// Combined bank: original 1,001 + 600 new Praxis 5551 Category II & III questions = 1,601 total
+export const questions: Question[] = [
+  ...originalQuestions,
+  ...hp1NutritionFitness,
+  ...hp2Disease,
+  ...hp3SubstanceFirstAid,
+  ...hp4AnatomyStress,
+  ...hr1CommunicationRefusal,
+  ...hr2SexualityPsychosocial,
+  ...hr3AbuseRelationships,
+  ...hr4MentalHealth,
+];
+
 export const getQuestionsByDomain = (domain: string): Question[] =>
   questions.filter((q) => q.domain === domain);
 
@@ -24500,4 +24522,6 @@ export const domains = [
   "Administration and Management",
   "Community and Public Health",
   "Professionalism and Ethics",
+  "Health Promotion and Disease Prevention",
+  "Healthy Relationships and Mental and Emotional Health",
 ] as const;

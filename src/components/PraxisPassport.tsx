@@ -21,6 +21,8 @@ const DOMAIN_ICONS: Record<ContentDomain, string> = {
   "Administration and Management": "AM",
   "Community and Public Health": "CPH",
   "Professionalism and Ethics":  "PE",
+  "Health Promotion and Disease Prevention": "HP",
+  "Healthy Relationships and Mental and Emotional Health": "HR",
 };
 
 const DOMAINS: ContentDomain[] = [
@@ -31,6 +33,8 @@ const DOMAINS: ContentDomain[] = [
   "Administration and Management",
   "Community and Public Health",
   "Professionalism and Ethics",
+  "Health Promotion and Disease Prevention",
+  "Healthy Relationships and Mental and Emotional Health",
 ];
 
 const MASTERY_LEVEL_COLOR: Record<MasteryLevel, string> = {

@@ -11,7 +11,10 @@ export type ContentDomain =
   | "Advocacy and Communication"
   | "Administration and Management"
   | "Community and Public Health"
-  | "Professionalism and Ethics";
+  | "Professionalism and Ethics"
+  // Praxis 5551 official content categories (Phase 1 expansion; full remap in Phase 2)
+  | "Health Promotion and Disease Prevention"
+  | "Healthy Relationships and Mental and Emotional Health";
 
 export type ExamMode = "standard" | "challenge" | "confidence";
 

@@ -22,6 +22,8 @@ const DOMAIN_WEIGHTS: Record<ContentDomain, number> = {
   "Administration and Management": 0.14,
   "Community and Public Health": 0.16,
   "Professionalism and Ethics":  0.13,
+  "Health Promotion and Disease Prevention": 0.30,
+  "Healthy Relationships and Mental and Emotional Health": 0.30,
 };
 
 // Minimum questions attempted per domain to count as meaningful data

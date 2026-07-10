@@ -24,6 +24,8 @@ const DOMAIN_COLORS = {
   "Administration and Management": "bg-amber-500",
   "Community and Public Health": "bg-orange-500",
   "Professionalism and Ethics": "bg-rose-500",
+  "Health Promotion and Disease Prevention": "bg-teal-500",
+  "Healthy Relationships and Mental and Emotional Health": "bg-pink-500",
 };
 
 const DOMAIN_BADGE = {
@@ -34,6 +36,8 @@ const DOMAIN_BADGE = {
   "Administration and Management": "bg-amber-100 text-amber-800 border-amber-200",
   "Community and Public Health": "bg-orange-100 text-orange-800 border-orange-200",
   "Professionalism and Ethics": "bg-rose-100 text-rose-800 border-rose-200",
+  "Health Promotion and Disease Prevention": "bg-teal-100 text-teal-800 border-teal-200",
+  "Healthy Relationships and Mental and Emotional Health": "bg-pink-100 text-pink-800 border-pink-200",
 };
 
 function TrendBadge({ trend }: { trend: IntelligentLearningState["overallTrend"] }) {

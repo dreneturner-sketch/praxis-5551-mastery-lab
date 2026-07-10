@@ -50,6 +50,16 @@ const DOMAIN_STRENGTH_PHRASES: Record<ContentDomain, string[]> = {
     "recognized appropriate professional boundaries and reporting obligations",
     "selected responses that reflect the CHES Code of Ethics",
   ],
+  "Health Promotion and Disease Prevention": [
+    "consistently selected appropriate disease prevention strategies across varied contexts",
+    "demonstrated fluency in applying the FITT principle and nutrition guidelines to health scenarios",
+    "recognized the effects of substance use and abuse with precision",
+  ],
+  "Healthy Relationships and Mental and Emotional Health": [
+    "consistently selected appropriate interpersonal communication and refusal skill strategies",
+    "demonstrated fluency in applying conflict resolution and mental health principles to scenarios",
+    "recognized appropriate responses to abuse and violence prevention situations",
+  ],
 };
 
 const DOMAIN_OPPORTUNITY_PHRASES: Record<ContentDomain, string> = {
@@ -67,6 +77,10 @@ const DOMAIN_OPPORTUNITY_PHRASES: Record<ContentDomain, string> = {
     "Strengthen your application of epidemiological concepts, particularly rates, risk factors, and community health assessment.",
   "Professionalism and Ethics":
     "Continue reviewing the CHES competencies and Code of Ethics. Scenario-based ethics questions reward careful reasoning over quick pattern-matching.",
+  "Health Promotion and Disease Prevention":
+    "Review the distinctions between communicable and chronic disease prevention strategies, and practice applying the FITT principle and nutrition guidelines across varied health scenarios.",
+  "Healthy Relationships and Mental and Emotional Health":
+    "Practice distinguishing between interpersonal communication strategies and refusal skills, and review the signs of abuse and violence along with appropriate prevention responses.",
 };
 
 function getDomainPct(domain: ContentDomain, session: SessionProgress): number {
@@ -92,6 +106,8 @@ function buildNarrative(session: SessionProgress, profile: MasteryProfile): stri
       "Administration and Management",
       "Community and Public Health",
       "Professionalism and Ethics",
+      "Health Promotion and Disease Prevention",
+      "Healthy Relationships and Mental and Emotional Health",
     ] as ContentDomain[]
   )
     .map((d) => ({ domain: d, pct: getDomainPct(d, session) }))
@@ -213,6 +229,8 @@ export default function ProfessionalGrowthSummary({ session, masteryProfile, onC
       "Administration and Management",
       "Community and Public Health",
       "Professionalism and Ethics",
+      "Health Promotion and Disease Prevention",
+      "Healthy Relationships and Mental and Emotional Health",
     ] as ContentDomain[]
   )
     .map((d) => ({ domain: d, pct: getDomainPct(d, session) }))

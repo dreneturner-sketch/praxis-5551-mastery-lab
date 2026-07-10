@@ -43,6 +43,8 @@ const DOMAIN_COLORS: Record<string, string> = {
   "Administration and Management": "bg-amber-500",
   "Community and Public Health": "bg-orange-500",
   "Professionalism and Ethics":  "bg-rose-500",
+  "Health Promotion and Disease Prevention": "bg-teal-500",
+  "Healthy Relationships and Mental and Emotional Health": "bg-pink-500",
 };
 
 const DOMAIN_LIGHT: Record<string, string> = {
@@ -53,6 +55,8 @@ const DOMAIN_LIGHT: Record<string, string> = {
   "Administration and Management": "bg-amber-100 text-amber-800",
   "Community and Public Health": "bg-orange-100 text-orange-800",
   "Professionalism and Ethics":  "bg-rose-100 text-rose-800",
+  "Health Promotion and Disease Prevention": "bg-teal-100 text-teal-800",
+  "Healthy Relationships and Mental and Emotional Health": "bg-pink-100 text-pink-800",
 };
 
 const SESSION_SIZES = [5, 10, 15, 25, 50];
@@ -65,6 +69,8 @@ const ALL_DOMAINS: ContentDomain[] = [
   "Administration and Management",
   "Community and Public Health",
   "Professionalism and Ethics",
+  "Health Promotion and Disease Prevention",
+  "Healthy Relationships and Mental and Emotional Health",
 ];
 
 const DOMAIN_QUESTION_COUNTS: Record<ContentDomain, number> = {
@@ -75,6 +81,8 @@ const DOMAIN_QUESTION_COUNTS: Record<ContentDomain, number> = {
   "Administration and Management": 143,
   "Community and Public Health":   143,
   "Professionalism and Ethics":    143,
+  "Health Promotion and Disease Prevention": 300,
+  "Healthy Relationships and Mental and Emotional Health": 300,
 };
 
 const DOMAIN_DESCRIPTIONS: Record<ContentDomain, string> = {
@@ -85,6 +93,8 @@ const DOMAIN_DESCRIPTIONS: Record<ContentDomain, string> = {
   "Administration and Management": "Program administration, budget management, staff supervision, grant writing, organizational structure, and resource allocation.",
   "Community and Public Health":   "Epidemiology, community assessment, population-level interventions, health disparities, and public health systems.",
   "Professionalism and Ethics":    "CHES competencies, Code of Ethics, professional boundaries, reporting obligations, and professional development.",
+  "Health Promotion and Disease Prevention": "Nutrition, physical fitness and the FITT principle, communicable and chronic disease prevention, substance use and abuse effects, first aid/CPR/AED, stress management, anatomy and body systems, and personal hygiene.",
+  "Healthy Relationships and Mental and Emotional Health": "Interpersonal communication, refusal skills, conflict resolution, human sexuality, abuse and violence prevention, mental and emotional health, and psychosocial development.",
 };
 
 const COMPETENCY_SIZES = [10, 20, 30, 50, "All"] as const;

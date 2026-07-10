@@ -118,6 +118,18 @@ Once Phase 1 content exists, mechanically remap:
 ## 5. Progress Log
 
 - [x] Phase 0: 11 question replacements (PR #1)
-- [ ] Phase 1: 150 new Category II + III questions
-- [ ] Phase 2: taxonomy remap (7 → 5)
-- [ ] Phase 3: rebalance to blueprint proportions
+- [x] Phase 1: 600 new Category II & III questions (300 + 300) — written, typechecked, build passes
+- [x] Phase 1 glue: 2 new domains added to ContentDomain type + all UI Records/arrays across 7 files
+- [ ] Phase 2: remap taxonomy (7 → 5) — collapse the 7 process domains onto the 3 Praxis categories they map to
+- [ ] Phase 3: rebalance to blueprint proportions + cull grad-level AE/AM questions (~80)
+
+### Phase 1 deliverable details
+
+Bank grew from 1,001 → 1,601 questions. New categories populated at full blueprint proportion:
+
+| New category | Count | New IDs | Sub-topics |
+|---|---|---|---|
+| Health Promotion and Disease Prevention (30%) | 300 | HP-001–HP-300 | nutrition/MyPlate, FITT/fitness, communicable & chronic disease, substance use/abuse, first aid/CPR/AED, anatomy/body systems, stress, hygiene |
+| Healthy Relationships & Mental/Emotional Health (30%) | 300 | HR-001–HR-300 | interpersonal communication, refusal skills, conflict resolution, human sexuality, abuse/violence, mental/emotional health, psychosocial development |
+
+Files: `src/data/expansion/` (8 files of 75 questions each), merged into `questions.ts` via spread; `ContentDomain` type extended; `useReadiness`, `useQuizSession` DOMAIN arrays, `DashboardPanel`, `PraxisPassport`, `MasteryDashboard`, `ExamScoreCard`, `ChallengeExamScoreCard`, `ProfessionalGrowthSummary` all updated with the two new domain keys.

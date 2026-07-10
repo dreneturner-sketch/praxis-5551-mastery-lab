@@ -15,6 +15,8 @@ const ETS_BLUEPRINT = {
   "Administration and Management": 17,
   "Community and Public Health": 19,
   "Professionalism and Ethics": 15,
+  "Health Promotion and Disease Prevention": 17,
+  "Healthy Relationships and Mental and Emotional Health": 16,
 } as const;
 
 // Challenge exam passing bar is set higher than ETS (75% correct vs approx 63-69% correct depending on state)
@@ -36,6 +38,8 @@ const DOMAIN_BAR = {
   "Administration and Management": "bg-amber-500",
   "Community and Public Health": "bg-orange-500",
   "Professionalism and Ethics": "bg-rose-500",
+  "Health Promotion and Disease Prevention": "bg-teal-500",
+  "Healthy Relationships and Mental and Emotional Health": "bg-pink-500",
 };
 
 const DOMAIN_BADGE = {
@@ -46,6 +50,8 @@ const DOMAIN_BADGE = {
   "Administration and Management": "bg-amber-100 text-amber-800",
   "Community and Public Health": "bg-orange-100 text-orange-800",
   "Professionalism and Ethics": "bg-rose-100 text-rose-800",
+  "Health Promotion and Disease Prevention": "bg-teal-100 text-teal-800",
+  "Healthy Relationships and Mental and Emotional Health": "bg-pink-100 text-pink-800",
 };
 
 interface DomainResult {
