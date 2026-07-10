@@ -20,7 +20,7 @@ import { hr4MentalHealth } from "./expansion/hr4_mental_health";
 const originalQuestions: Question[] = [
 {
     id: "HBT-001",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A middle school health educator notices that students who watched a peer successfully complete a five-minute mindfulness exercise are more likely to attempt it themselves. Which construct of Social Cognitive Theory best explains this outcome?",
     choices: {
@@ -43,7 +43,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-002",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A high school student tells the school nurse, 'I know I should exercise every day, but I just don't think I can stick with it.' Which Social Cognitive Theory construct most directly represents this student's statement?",
     choices: {
@@ -66,7 +66,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-003",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A school health educator designs a tobacco-prevention program in which students learn refusal skills through role-play, receive praise from their teacher when they practice the skills correctly, and observe classmates successfully declining cigarettes. According to Social Cognitive Theory, which three constructs are most prominently addressed by this design?",
     choices: {
@@ -91,7 +91,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-004",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "According to Social Cognitive Theory, reciprocal determinism refers to the dynamic interaction among which three elements?",
     choices: {
@@ -114,7 +114,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-005",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A health educator wants to increase eighth-graders' confidence in their ability to resist peer pressure to try alcohol. Based on Social Cognitive Theory, which strategy would most directly strengthen this confidence?",
     choices: {
@@ -137,7 +137,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-006",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A school health educator teaches students both why physical activity is beneficial (outcome expectations) and how to do jumping jacks with proper form (behavioral capability). A student understands both but still does not exercise regularly. According to Social Cognitive Theory, which additional construct most likely explains this gap?",
     choices: {
@@ -162,7 +162,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-007",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A district wellness coordinator reviews two after-school fitness programs. Program A uses extrinsic rewards (prizes for attendance), while Program B pairs new students with trained student fitness mentors who model exercises and offer encouragement. Six months later, Program B shows significantly higher sustained physical activity rates even after the formal program ends. Which Social Cognitive Theory explanation best accounts for Program B's superior long-term outcome?",
     choices: {
@@ -187,7 +187,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-008",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "The Health Belief Model proposes that a person's likelihood of taking a health action depends primarily on their perceptions about which two dimensions of a health threat?",
     choices: {
@@ -210,7 +210,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-009",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A school nurse wants to encourage students who have never had a cavity to schedule their first dental exam. The nurse's main challenge is that many students feel they are at low risk for dental problems. Which Health Belief Model construct should be the primary target of the nurse's communication?",
     choices: {
@@ -233,7 +233,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-010",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator is designing a campaign to increase HPV vaccination rates among high school students. Focus groups reveal that students understand the vaccine is available and covered by insurance, that HPV can cause cancer, and that the vaccine is effective. However, vaccination rates remain low. Which Health Belief Model construct most likely explains the gap, and what message should the educator target?",
     choices: {
@@ -258,7 +258,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-011",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A student tells the school health educator, 'I know smoking causes lung cancer, but I don't think I could ever get cancer from it because I only smoke on weekends.' According to the Health Belief Model, this student is demonstrating low:",
     choices: {
@@ -281,7 +281,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-012",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A school health educator provides students with a short documentary about a classmate who was seriously injured in a texting-while-driving accident. According to the Health Belief Model, this documentary is primarily serving as:",
     choices: {
@@ -304,7 +304,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-013",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator evaluates a sun-safety program and finds that students who received the intervention show high perceived susceptibility to skin cancer and high perceived benefits of sunscreen use, but sunscreen application rates did not improve. Applying the Health Belief Model, which construct should the educator investigate next?",
     choices: {
@@ -329,7 +329,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-014",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "Self-efficacy was added to the Health Belief Model to address a gap in the original model. Which gap did self-efficacy fill?",
     choices: {
@@ -352,7 +352,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-015",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A school health educator wants to use the Health Belief Model to design a hand-washing campaign for elementary students. The educator plans to use colorful posters of sick children (cue to action), lessons about cold and flu transmission (perceived susceptibility), and videos showing how easy hand washing is (perceived barriers). Which HBM construct has the educator most clearly overlooked?",
     choices: {
@@ -377,7 +377,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-016",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator compares the Health Belief Model to Social Cognitive Theory and concludes that both models include a construct related to confidence or capability. A colleague disagrees, arguing that the two constructs are meaningfully different even though they share the name 'self-efficacy.' Which statement best supports the colleague's position?",
     choices: {
@@ -402,7 +402,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-017",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A seventh-grade student refuses to use the school's new mindfulness app, saying, 'Apps like that are for kids who can't handle stress on their own.' According to the Health Belief Model, this student's statement best illustrates:",
     choices: {
@@ -425,7 +425,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-018",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "Two students have identical perceived susceptibility and perceived severity scores for type 2 diabetes. Student A takes action to improve diet and exercise; Student B does not. Assuming no difference in cues to action, which Health Belief Model variable most likely differentiates the two students?",
     choices: {
@@ -450,7 +450,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-019",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "According to the Health Belief Model, which combination of perceptions is most likely to motivate a student to get an annual flu vaccine?",
     choices: {
@@ -473,7 +473,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-020",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator uses the Health Belief Model to design a skin cancer prevention program for outdoor-sport student athletes. Formative research shows athletes have high perceived susceptibility and severity, few barriers (sunscreen is provided free), and frequent cues to action (coaches remind them). Yet compliance with daily sunscreen use is only 30%. A colleague suggests the HBM is insufficient to explain or resolve this gap and recommends supplementing it with Social Cognitive Theory. Which argument best justifies the colleague's recommendation?",
     choices: {
@@ -498,7 +498,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-021",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A health educator learns that students in a low-income school district rarely see a doctor for preventive visits even though the school offers free clinic appointments. The educator suspects the main barrier is not cost or access but something else. Which Health Belief Model construct should the educator assess first?",
     choices: {
@@ -521,7 +521,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-022",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A community health educator works with a group of adult smokers who acknowledge that smoking is dangerous and that the health benefits of quitting are significant, but who describe quitting as 'impossible for someone like me.' Which combination of Health Belief Model constructs captures this pattern, and what does it suggest about intervention priorities?",
     choices: {
@@ -546,7 +546,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-023",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A physical education teacher's personal doctor calls to say his cholesterol is dangerously high and he needs to change his diet immediately. According to the Health Belief Model, this phone call primarily functions as:",
     choices: {
@@ -569,7 +569,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-024",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A school health educator wants to use the Health Belief Model to address student non-compliance with wearing protective eyewear during chemistry lab. The educator assesses students and finds that perceived susceptibility, severity, and barriers are all adequate, but students report that wearing goggles does not actually prevent injury ('they fog up and you can barely see anything'). Which construct should be the educator's primary intervention target, and what is the most appropriate strategy?",
     choices: {
@@ -594,7 +594,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-025",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator is designing a program for high school students to increase HIV testing rates. The educator applies the Health Belief Model and constructs messages targeting all six HBM constructs. A program evaluator argues that no matter how well the HBM is applied, it will be insufficient to produce behavior change in this population without addressing a variable outside the HBM. Which variable is the evaluator most likely referring to, and what theory provides it?",
     choices: {
@@ -619,7 +619,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-026",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A school health educator asks students to complete a survey assessing where they are in relation to daily physical activity. One student writes, 'I have not been active, and I am not planning to start in the next six months.' According to the Transtheoretical Model, this student is in which stage?",
     choices: {
@@ -642,7 +642,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-027",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A student tells the school nurse, 'I know I should cut back on energy drinks, and I've been thinking about it for a while, but I'm just not ready to make any changes yet.' Based on the Transtheoretical Model, the most appropriate intervention for this student is to:",
     choices: {
@@ -665,7 +665,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-028",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "According to the Transtheoretical Model, a person in the Action stage has been consistently performing a new health behavior for how long?",
     choices: {
@@ -688,7 +688,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-029",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator is designing a smoking-cessation program for faculty at a high school. Baseline assessment shows 40% are in Precontemplation, 35% are in Contemplation, and 25% are in Preparation. A program planner suggests delivering a single motivational session to all faculty simultaneously. Why is this approach inconsistent with the Transtheoretical Model?",
     choices: {
@@ -713,7 +713,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-030",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A student who has been jogging three times a week for eight months recently stopped due to a knee injury. Now that the injury has healed, she is thinking about returning to jogging but is worried about re-injury. According to the Transtheoretical Model, she is most likely in which stage?",
     choices: {
@@ -736,7 +736,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-031",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "In the Transtheoretical Model, decisional balance refers to:",
     choices: {
@@ -759,7 +759,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-032",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator is working with a student who recently began practicing daily stress-management techniques after years of inaction. The student says, 'I'm doing well, but sometimes I still feel the urge to skip my practice when life gets busy.' According to the Transtheoretical Model, which stage is this student most likely in, and which process of change is most relevant for maintaining progress?",
     choices: {
@@ -784,7 +784,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-033",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A researcher studies a school-based nutrition intervention and finds that students who received a fully implemented TTM program improved their dietary behavior significantly more than a control group. A critic notes that the theoretical underpinning of TTM is controversial and that the model's stage construct has faced psychometric challenges. Which limitation is the critic most likely referring to?",
     choices: {
@@ -809,7 +809,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-034",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A health educator identifies a group of students who have begun packing healthier lunches this week and plan to keep doing so. They have not yet made this a consistent habit. According to the Transtheoretical Model, these students are most likely in which stage?",
     choices: {
@@ -832,7 +832,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-035",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator is designing a school-wide physical activity program using the Transtheoretical Model. She creates four separate tracks for students assessed at different stages. Which match of stage to intervention strategy is INCORRECT?",
     choices: {
@@ -857,7 +857,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-036",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "According to the Theory of Planned Behavior, behavioral intention is most directly determined by which three variables?",
     choices: {
@@ -880,7 +880,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-037",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A ninth-grader says, 'I think drinking water instead of soda at lunch is a healthy thing to do, and I want to do it, but all my friends think it's weird.' Which Theory of Planned Behavior construct is creating the gap between this student's attitude and their behavioral intention?",
     choices: {
@@ -903,7 +903,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-038",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator wants to use the Theory of Planned Behavior to increase rates of adolescent seat belt use. Survey data show that students have positive attitudes toward seat belts and believe their parents want them to buckle up, but many students still do not consistently use seat belts. Which TPB variable should be the educator's primary intervention target, and what strategy best addresses it?",
     choices: {
@@ -928,7 +928,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-039",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "In the Theory of Planned Behavior, which construct captures an individual's beliefs about whether important people in their life approve or disapprove of a behavior?",
     choices: {
@@ -951,7 +951,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-040",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator measures all three TPB constructs for condom use among high school students. Results show strong positive attitudes, weak subjective norms (peers are perceived as disapproving), and moderate perceived behavioral control. According to TPB, which outcome is most predicted by this pattern?",
     choices: {
@@ -976,7 +976,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-041",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A student says, 'I intend to join the swim team this fall, but I'm not sure I'm a strong enough swimmer to make the team.' Which Theory of Planned Behavior construct does this statement reflect?",
     choices: {
@@ -999,7 +999,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-042",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health education researcher finds that an intervention successfully improved students' attitudes and subjective norms for physical activity, and behavioral intentions increased significantly. However, actual physical activity levels did not change. Which theoretical explanation within the Theory of Planned Behavior is most consistent with this finding?",
     choices: {
@@ -1024,7 +1024,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-043",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A health educator is comparing the Theory of Planned Behavior to the Health Belief Model. One key difference is that TPB explicitly includes a construct that HBM does not have as a formal component. Which construct is this?",
     choices: {
@@ -1047,7 +1047,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-044",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A school health educator wants to increase voluntary HIV testing among 16-year-old students. Applying the Theory of Planned Behavior, the educator surveys students and finds that attitude toward testing is positive, but students report strong perceived disapproval from their friends for getting tested. The educator decides to address this barrier by having trained peer health advocates publicly endorse HIV testing at an assembly. Which TPB construct is this strategy most directly targeting, and what is the mechanism of change?",
     choices: {
@@ -1072,7 +1072,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-045",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A student says, 'Eating breakfast every morning is a good idea, and my parents want me to do it, but I'm always rushing in the morning and I never have time.' Which Theory of Planned Behavior construct most directly explains why this student does not eat breakfast despite positive attitudes and norms?",
     choices: {
@@ -1095,7 +1095,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-046",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A researcher applies both the Theory of Planned Behavior and the Transtheoretical Model to predict whether high school students will start a regular jogging routine. The researcher finds that TPB performs better for students in TTM Preparation and Action stages, but TTM performs better for students in Precontemplation and Contemplation. Which explanation best accounts for this pattern?",
     choices: {
@@ -1120,7 +1120,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-047",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A student who has been smoke-free for seven months tells the school health counselor, 'Every time I'm at a party, I get really tempted to start smoking again.' According to the Transtheoretical Model, the most appropriate intervention for this student is to:",
     choices: {
@@ -1143,7 +1143,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-048",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A high school health educator uses the Theory of Planned Behavior framework to design a program to increase fruit and vegetable consumption. For each TPB construct, she creates a specific strategy. Which of the following represents the BEST alignment between a TPB construct and a strategy?",
     choices: {
@@ -1168,7 +1168,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-049",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A student wants to start meditating daily but is not sure their friends will approve. They practice meditation privately and tell no one. Over time, the student continues meditating and eventually stops caring about peer disapproval. According to the Theory of Planned Behavior, which element shifted over time to sustain the behavior?",
     choices: {
@@ -1191,7 +1191,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-050",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator compares the Theory of Planned Behavior to Social Cognitive Theory for designing a program to increase adolescent physical activity. Which statement most accurately characterizes a key difference between the two theories that is relevant to intervention design?",
     choices: {
@@ -1216,7 +1216,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-051",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A school health educator is developing a comprehensive obesity-prevention program. The program includes individual nutrition counseling, a peer-mentorship component, a cafeteria menu change, a community garden partnership, and advocacy for a district-wide vending machine policy. Which framework best reflects the design of this program?",
     choices: {
@@ -1239,7 +1239,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-052",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "In the Social Ecological Model, an intervention that modifies school lunch menus to remove processed foods operates at which level?",
     choices: {
@@ -1262,7 +1262,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-053",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator evaluates a school-based physical activity program that successfully changed students' individual attitudes and knowledge but produced no change in actual physical activity levels. Applying the Social Ecological Model, which is the most likely explanation for this outcome?",
     choices: {
@@ -1287,7 +1287,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-054",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A health educator wants to reduce youth tobacco use and decides to work simultaneously with students (awareness curriculum), parents (home communication guides), schools (no-smoking policy enforcement), local businesses (removing tobacco ads near schools), and the city council (advocating for a youth tobacco sales ban). This approach exemplifies which principle of the Social Ecological Model?",
     choices: {
@@ -1310,7 +1310,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-055",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A district health director argues that the most sustainable improvements in student health outcomes require policy-level changes, not just individual-level interventions. Which statement from the Social Ecological Model most directly supports this position?",
     choices: {
@@ -1335,7 +1335,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-056",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "According to the Diffusion of Innovations theory, which category of adopters is characterized by being the first to adopt a new idea or technology, often taking risks and experimenting with innovations before others?",
     choices: {
@@ -1358,7 +1358,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-057",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A school district introduces a new mental health app for students. The adoption specialist notices that most teachers are waiting to see whether the app works for their colleagues before trying it themselves. According to Diffusion of Innovations theory, this group of teachers is best described as:",
     choices: {
@@ -1381,7 +1381,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-058",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A school nurse wants to introduce a new student mental health screening tool. She presents the tool as easy to administer (five minutes), compatible with existing intake procedures, and superior to the current tool in detection rates. She also allows teachers to pilot it for one month before full implementation. According to Diffusion of Innovations theory, which attributes is she emphasizing to accelerate adoption?",
     choices: {
@@ -1406,7 +1406,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-059",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "In Diffusion of Innovations theory, 'observability' refers to:",
     choices: {
@@ -1429,7 +1429,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-060",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator introduces a new dietary tracking app to high school students. Despite initial interest, adoption remains low six months later. Students report the app requires too many steps and they are confused by its interface. According to Diffusion of Innovations theory, which attribute of the innovation is most likely impeding widespread adoption?",
     choices: {
@@ -1454,7 +1454,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-061",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A school district wants to diffuse a new evidence-based conflict resolution curriculum to all its 30 schools. The adoption specialist decides to identify and work closely with a respected teacher at each school to serve as a champion for the curriculum. According to Diffusion of Innovations theory, this strategy is designed to leverage which adopter category's influence?",
     choices: {
@@ -1479,7 +1479,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-062",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A high school student who has smoked for two years tells the school nurse, 'I know smoking is bad for me, and I am thinking about quitting within the next few months, but not today.' According to the Transtheoretical Model (Stages of Change), this student is in which stage?",
     choices: {
@@ -1504,7 +1504,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-063",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A health educator wants to prompt students to get a seasonal flu shot at the school's free vaccine clinic. According to the Health Belief Model, which strategy best targets the construct of cues to action?",
     choices: {
@@ -1529,7 +1529,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-064",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A health counselor is using Motivational Interviewing with a student who is resistant to changing his diet. The student says, 'You can't make me eat salads. My food choices are my own business.' The counselor responds, 'You're absolutely right. You're the one who decides what you eat, and nobody can make that choice for you.' This counselor response best illustrates:",
     choices: {
@@ -1552,7 +1552,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-065",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator using Motivational Interviewing hears a student say, 'I've been thinking that I really need to do something about my sleep. I stay up until 2 a.m. most nights, and I'm always exhausted and can't focus in class.' According to MI principles, which response best reflects effective use of OARS?",
     choices: {
@@ -1577,7 +1577,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-066",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "The 'spirit of Motivational Interviewing' is best described by which set of principles?",
     choices: {
@@ -1600,7 +1600,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-067",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator is conducting a brief MI conversation with a student about physical activity. The student says, 'I guess I could try walking home from school instead of taking the bus.' According to MI principles, which response by the educator would be LEAST consistent with MI?",
     choices: {
@@ -1625,7 +1625,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-068",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator uses Motivational Interviewing with a student who expresses strong resistance to changing her diet. The educator says, 'It sounds like you feel pressured to change, and that doesn't feel right to you.' The student then says, 'Yeah, exactly. I just want to eat what I want without everyone judging me.' The educator replies, 'That makes sense. And I'm curious: when you imagine your health five years from now, what matters most to you?' This exchange best illustrates which MI strategy?",
     choices: {
@@ -1650,7 +1650,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-069",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A student is deciding whether to start a daily walking routine. He writes down the benefits of walking (more energy, better mood) and the costs (less free time, sore muscles). In the Transtheoretical Model, this activity best represents which construct?",
     choices: {
@@ -1675,7 +1675,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-070",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A school nurse using Motivational Interviewing asks a student, 'What are the best things about exercising for you?' This question is best described as:",
     choices: {
@@ -1700,7 +1700,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-071",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator conducting MI with a student hears: 'I probably should drink less soda, but I don't see why it's such a big deal. I only have one a day.' The educator responds, 'That's a great point. One soda a day is pretty normal, actually.' The supervisor observes this session and identifies the educator's response as a significant MI error. Why?",
     choices: {
@@ -1725,7 +1725,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-072",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "According to Diffusion of Innovations theory, which attribute of an innovation is described as 'the degree to which an innovation is perceived as consistent with the existing values, past experiences, and needs of potential adopters'?",
     choices: {
@@ -1748,7 +1748,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-073",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator introduces a new online mental health resource for high school students. Two months later, only innovators and a few early adopters have used it. The educator wants to accelerate adoption to reach the early majority. According to Diffusion of Innovations theory, which strategy would be MOST effective for achieving this?",
     choices: {
@@ -1773,7 +1773,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-074",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A health educator conducts an MI session with a student who is ambivalent about reducing screen time. Near the end of the session, the student says, 'I'm going to try turning off my phone at 9 p.m. starting tonight.' According to MI, this is an example of:",
     choices: {
@@ -1796,7 +1796,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-075",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator uses Motivational Interviewing with a tenth-grade student who wants to reduce junk food consumption but has made no progress over several sessions. The educator has consistently affirmed, reflected, and asked open-ended questions, yet the student continues to express ambivalence without moving toward action. A supervisor reviews the sessions and suggests the educator may be inadvertently avoiding a key MI strategy. Which strategy is the supervisor most likely referring to?",
     choices: {
@@ -1821,7 +1821,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-076",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "According to Lazarus and Folkman's Transactional Model of Stress and Coping, primary appraisal refers to the individual's assessment of:",
     choices: {
@@ -1844,7 +1844,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-077",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A high school student receives a failing grade on a major exam. She thinks, 'This is awful. I'm going to fail the class and lose my scholarship. I don't know how to handle this.' According to Lazarus and Folkman's Transactional Model, the student's thoughts represent:",
     choices: {
@@ -1867,7 +1867,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-078",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A student is stressed about an upcoming college entrance exam. She responds by creating a detailed study schedule, meeting with a tutor twice a week, and reducing her non-essential activities. According to Lazarus and Folkman, this student is using:",
     choices: {
@@ -1890,7 +1890,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-079",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A school counselor works with a student whose parents are going through a divorce. The student reports feeling very anxious but says he cannot do anything to stop the divorce. He begins spending more time playing basketball with friends and talking about his feelings with the school counselor. According to Lazarus and Folkman, which coping strategy is the student primarily using, and why is it appropriate?",
     choices: {
@@ -1915,7 +1915,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-080",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator teaches students that the same stressor can produce very different outcomes in different people depending on how they think about it. Which aspect of Lazarus and Folkman's Transactional Model does this principle reflect?",
     choices: {
@@ -1940,7 +1940,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-081",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A tenth-grade student appraises an upcoming class presentation as a serious threat, expects to humiliate herself, and believes she has no ability to prepare adequately. She copes by avoiding thinking about the presentation, skipping the class the day it is scheduled, and telling herself it doesn't really matter. According to Lazarus and Folkman, which characterization of this student's coping is most accurate?",
     choices: {
@@ -1965,7 +1965,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-082",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A health educator is asked to design an intervention for a population of newly diagnosed type 2 diabetic adults who need to change their diet. Which theory is MOST appropriate as the primary framework, given that these individuals are not yet ready to make dietary changes and need to first understand the seriousness of their diagnosis?",
     choices: {
@@ -1988,7 +1988,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-083",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A school physical education teacher wants to increase the number of students who participate in after-school sports. He observes that many students want to participate (positive attitudes) and that their parents support sports involvement (positive norms), but students cite lack of transportation and conflicting after-school jobs as barriers. Which theory provides the most useful framework for addressing the primary barriers identified?",
     choices: {
@@ -2011,7 +2011,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-084",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A state department of education wants to understand why a successful school-based anti-tobacco curriculum implemented in several pilot schools has not spread to the remaining 200 schools in the state. Which theory is most directly applicable to analyzing and addressing this dissemination challenge?",
     choices: {
@@ -2036,7 +2036,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-085",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A community health worker counsels a long-term smoker who has tried quitting eight times and currently smokes two packs per day. The worker wants to build the smoker's confidence and commitment to try again. Which combination of theories would provide the most useful integrated framework for this intervention?",
     choices: {
@@ -2061,7 +2061,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-086",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A health educator works with a student who is in the Precontemplation stage for physical activity. Which intervention approach is MOST consistent with the Transtheoretical Model for this student?",
     choices: {
@@ -2084,7 +2084,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-087",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A district wellness coordinator wants to address the high rate of student obesity. She argues that the most effective approach would combine individual behavior-change theory with a macro-level policy framework. Which combination of frameworks best represents the coordinator's described approach, and why is the integration advantageous?",
     choices: {
@@ -2109,7 +2109,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-088",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A middle school health educator notices that students who watch their older siblings eat breakfast every day are significantly more likely to eat breakfast themselves. Which construct from Social Cognitive Theory most directly explains this observation?",
     choices: {
@@ -2134,7 +2134,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-089",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "In Social Cognitive Theory, which construct refers to the knowledge and skills a person needs to perform a health behavior?",
     choices: {
@@ -2157,7 +2157,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-090",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator designs a multi-level intervention to improve student mental health. The program includes weekly mindfulness sessions (individual), a peer support club (interpersonal), a counselor referral pathway (organizational), community mental health resource fairs (community), and advocacy for a state mental health education mandate (policy). An evaluator assesses the program six months later and finds that the peer support club produced the greatest behavior change. Using the Social Ecological Model, which explanation best accounts for this finding?",
     choices: {
@@ -2182,7 +2182,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-091",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A health educator is teaching about the Transtheoretical Model and explains that individuals do not always progress through stages in a linear fashion. Which concept in the TTM accounts for the possibility of moving back to an earlier stage?",
     choices: {
@@ -2205,7 +2205,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-092",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator is designing an after-school program to reduce sedentary behavior in adolescents. She is trying to choose between using the Theory of Planned Behavior and the Health Belief Model as her primary framework. Which criterion should most guide her theory selection?",
     choices: {
@@ -2230,7 +2230,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-093",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A researcher finds that a school-based obesity prevention program grounded in Social Cognitive Theory significantly improved students' self-efficacy for healthy eating but did not reduce BMI. The researcher concludes that SCT is an inadequate theory for obesity prevention. Which critique of this conclusion is most valid?",
     choices: {
@@ -2255,7 +2255,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-094",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A student reports feeling constantly overwhelmed by homework and upcoming exams. She tells the school counselor, 'I think about my deadlines all the time and I feel like I'm going to fall apart. But I'm working through my assignments one at a time.' According to Lazarus and Folkman, what coping style is most evident in the second half of her statement?",
     choices: {
@@ -2278,7 +2278,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-095",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator is working with a group of high school students who have never exercised regularly and don't believe they can start. The educator designs lessons that begin with very simple, achievable movement activities (like stretching), followed by slightly more challenging tasks, and provides frequent praise and corrective feedback. This design is best explained by which SCT mechanism, and what construct is the primary target?",
     choices: {
@@ -2303,7 +2303,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-096",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A school health educator is asked to design a comprehensive sexual health program for ninth graders. She wants to address individual knowledge and attitudes, peer norms, school policies, and community resources. She also wants to meet students where they are motivationally. Which combination of theories provides the most comprehensive and internally consistent framework for this program?",
     choices: {
@@ -2328,7 +2328,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-097",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator uses Social Cognitive Theory to design a tobacco-prevention program. The educator includes class discussion of tobacco industry marketing tactics as part of the curriculum. According to SCT, which construct is this component most directly targeting?",
     choices: {
@@ -2353,7 +2353,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-098",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator compares two theoretical explanations for why a student consistently chooses unhealthy food at the school cafeteria despite knowing it is unhealthy. Explanation 1 uses the Social Ecological Model and focuses on cafeteria design, portion sizes, and price structures. Explanation 2 uses Social Cognitive Theory and focuses on the student's low self-efficacy for making healthy choices under peer observation. Which statement most accurately evaluates these two explanations?",
     choices: {
@@ -2378,7 +2378,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-099",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A district health director reviews data showing that a new evidence-based nutrition curriculum has been fully adopted by schools whose principals attended a two-day training and only partially adopted by schools whose principals did not attend. According to Diffusion of Innovations theory, which role did the principal training most likely serve?",
     choices: {
@@ -2403,7 +2403,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "HBT-100",
-    domain: "Health Behavior Theory",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator is asked to evaluate whether a school district's comprehensive wellness program is theoretically sound. The program includes: (1) individual cognitive-behavioral coaching for students with chronic stress, (2) a peer mentor program for healthy eating, (3) organizational policy changes requiring 60 minutes of daily physical activity, (4) community partnership with a local YMCA, and (5) state-level advocacy for mental health education requirements. The evaluator concludes that the program is grounded in the Social Ecological Model but lacks integration of behavioral theory at the individual level. Which recommendation would best address this gap?",
     choices: {
@@ -2428,7 +2428,7 @@ const originalQuestions: Question[] = [
   },
 {
   id: "HEP-001",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A school district health educator wants to understand why students in grades 6 through 8 are skipping breakfast at unusually high rates. She has access to attendance records and nurse visit logs, but wants richer contextual data about barriers students perceive. Which data collection method best meets this need?",
   choices: {
@@ -2451,7 +2451,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-002",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A county public health department is designing a needs assessment for a largely rural, Spanish-speaking farmworker community regarding pesticide safety. The department has limited staff and a small budget, but leaders of the farmworker advocacy organization have offered to help. Which method is most appropriate as a primary data source given these constraints?",
   choices: {
@@ -2474,7 +2474,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-003",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A university wellness coordinator is planning a needs assessment for a new mental health program. She has already analyzed student health center records and conducted a student survey. To triangulate her findings and ensure she has not missed important perspectives, her next step should be to:",
   choices: {
@@ -2497,7 +2497,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-004",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "During a community needs assessment, a health educator discovers that residents in a low-income neighborhood have several informal community gardens, a strong network of faith communities, and multiple trusted block captains. Recording and analyzing these resources is best described as:",
   choices: {
@@ -2522,7 +2522,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-005",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is preparing a needs assessment report and must choose between primary and secondary data. The community in question is a newly incorporated municipality with no prior health surveys, limited local health records, and a rapidly growing immigrant population. Which statement best guides the decision about secondary data use?",
   choices: {
@@ -2547,7 +2547,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-006",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator using the PRECEDE-PROCEED model completes Phase 1 and identifies that the priority community has high rates of type 2 diabetes and low quality of life attributed to diet and physical activity. She is now conducting Phase 2. Which of the following activities is most characteristic of Phase 2?",
   choices: {
@@ -2570,7 +2570,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-007",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "According to the PRECEDE-PROCEED model, a student's belief that physical activity is 'not for people like me' would be classified as which type of factor?",
   choices: {
@@ -2593,7 +2593,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-008",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A worksite wellness program targets employees' low fruit and vegetable consumption. Analysis reveals that employees know the dietary guidelines, report positive attitudes toward healthy eating, but say the workplace cafeteria does not stock affordable fresh produce. In the PRECEDE-PROCEED framework, the cafeteria's lack of affordable produce is classified as:",
   choices: {
@@ -2618,7 +2618,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-009",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is using PRECEDE-PROCEED to plan an adolescent sexual health program. After completing all PRECEDE phases, she moves into the PROCEED phase and begins implementing the program. Which activity marks the transition from implementation to evaluation in PROCEED?",
   choices: {
@@ -2643,7 +2643,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-010",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is designing a program using the PRECEDE-PROCEED model and has identified three levels of determinants for physical inactivity among elderly residents: lack of knowledge about safe exercise (predisposing), no accessible senior fitness center nearby (enabling), and no encouragement from family members (reinforcing). The educator has limited resources and must prioritize one factor category for intervention. Which prioritization framework best guides this decision?",
   choices: {
@@ -2668,7 +2668,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-011",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "Which of the following program objectives is written correctly according to SMART criteria?",
   choices: {
@@ -2691,7 +2691,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-012",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator reviews the following objective: 'By June 1, 80% of employees who complete the smoking cessation program will report not having smoked in the past 30 days.' The educator notes that the program only runs for six weeks and the quit rate for similar programs is typically 25 to 35 percent. Which SMART criterion does this objective most likely violate?",
   choices: {
@@ -2714,7 +2714,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-013",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A community health educator is helping a coalition write program objectives. The coalition drafts: 'We will host 12 diabetes education workshops throughout the year.' A colleague says this is a process objective, not a learning objective. Which statement best explains the distinction?",
   choices: {
@@ -2739,7 +2739,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-014",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A school health educator writes the following objective: 'By the end of the unit, students will appreciate the importance of hand hygiene.' A supervisor flags this objective as problematic. What is the primary reason?",
   choices: {
@@ -2764,7 +2764,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-015",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A program planner writes the following two objectives for a hypertension management program: (1) 'By year-end, 60% of enrolled patients will report taking antihypertensive medication as prescribed.' (2) 'By year-end, 40% of enrolled patients will have a blood pressure reading below 130/80 mmHg.' The planner's supervisor says objective 1 is a behavioral objective and objective 2 is a health status objective. A colleague disagrees, arguing both are behavioral. Who is correct, and why?",
   choices: {
@@ -2789,7 +2789,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-016",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "During a community needs assessment, a health educator facilitates a two-hour structured discussion with 30 community members who represent diverse neighborhoods, age groups, and cultural backgrounds. The discussion is open to all residents and focuses on identifying the community's top health priorities. This method is best described as a:",
   choices: {
@@ -2812,7 +2812,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-017",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is reviewing data from a needs assessment and compares the community's obesity prevalence, diabetes incidence, and cardiovascular mortality to state and national benchmarks. This activity best represents which phase of the PRECEDE-PROCEED model?",
   choices: {
@@ -2835,7 +2835,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-018",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is leading a community assessment using the PRECEDE-PROCEED model. Community members consistently say that back pain and lack of sleep are their biggest concerns, but epidemiological data shows that hypertension and prediabetes are the most prevalent and serious health conditions. How should the educator proceed?",
   choices: {
@@ -2860,7 +2860,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-019",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator conducts a systematic needs assessment and finds the following: community members report low quality of life due to diabetes complications (Phase 1); diabetes prevalence is 3x the national average (Phase 2); most diabetics lack knowledge of carbohydrate counting and have no nearby pharmacy (Phase 3). The educator decides to skip the PROCEED phases and move directly to implementation. What is the most significant risk of this decision?",
   choices: {
@@ -2885,7 +2885,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-020",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is revising a program objective and wants to ensure it is measurable. The original objective reads: 'Participants will understand the risks of unprotected sex.' Which revision best satisfies the measurability criterion?",
   choices: {
@@ -2908,7 +2908,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-021",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator differentiates between immediate, intermediate, and long-term objectives when constructing a logic model. A program addressing teen tobacco use has these three objectives: (I) 'By end of session 1, 80% of participants will identify at least two short-term health effects of smoking.' (II) 'By program completion, 60% of participants will report not smoking in the past 30 days.' (III) 'Within two years, the tobacco use rate among teens in the school will decline by 15%.' Which sequence correctly categorizes these objectives?",
   choices: {
@@ -2933,7 +2933,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-022",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator conducts in-depth, one-on-one interviews with the school principal, a parent leader, the school nurse, and a community pediatrician to gather their perspectives on barriers to students' physical activity. This method is best described as:",
   choices: {
@@ -2956,7 +2956,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-023",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A community health educator wants to assess the health needs of a neighborhood where many residents are distrustful of government agencies. She has a small budget and needs to reach residents who would not attend a public forum or complete a survey. Which combination of methods is most appropriate?",
   choices: {
@@ -2981,7 +2981,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-024",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator must write a process objective, a learning objective, and a health status objective for a worksite diabetes prevention program. Which set of objectives is correctly categorized and appropriately written?",
   choices: {
@@ -3006,7 +3006,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-025",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A community health educator is designing a needs assessment and wants to use a method that can reach a large number of community members, collect standardized data, and allow statistical comparison across demographic subgroups. Which method is most appropriate?",
   choices: {
@@ -3029,7 +3029,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-026",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is selecting an intervention strategy to reduce sugar-sweetened beverage consumption among middle school students. Research literature shows that multicomponent programs combining classroom instruction with cafeteria environment changes produce larger effects than either component alone. Selecting this multicomponent approach reflects which evidence-based planning principle?",
   choices: {
@@ -3052,7 +3052,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-027",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is tasked with adapting an evidence-based HIV prevention curriculum originally developed for African American urban young adults for use with Latinx rural farmworker youth in a different region. Which principle best guides decisions about how much adaptation is acceptable?",
   choices: {
@@ -3075,7 +3075,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-028",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A school health educator is designing an intervention for eighth graders to reduce cyberbullying. She reviews several evidence-based programs and finds that all effective ones include bystander skill-building as a core component. When she pilots the curriculum, students consistently disengage during the bystander skill module because they say it is too 'preachy.' The educator is tempted to remove the module. What should guide this decision?",
   choices: {
@@ -3100,7 +3100,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-029",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A clinic-based health educator is designing a diabetes self-management education program for older adults. She wants participants to be able to correctly perform blood glucose monitoring using a glucometer by the end of the program. Which learning domain does this outcome primarily address?",
   choices: {
@@ -3123,7 +3123,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-030",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator's lesson objective reads: 'After the session, participants will explain the relationship between sleep deprivation and obesity risk.' This objective primarily targets which learning domain?",
   choices: {
@@ -3146,7 +3146,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-031",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is designing a three-domain lesson on condom use for a community clinic's STI prevention program. Which set of objectives correctly addresses all three of Bloom's learning domains?",
   choices: {
@@ -3171,7 +3171,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-032",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator wants participants in a worksite wellness program to value healthy eating as a personal priority, not merely comply with it for a challenge contest. This outcome is best addressed by which type of affective domain learning?",
   choices: {
@@ -3196,7 +3196,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-033",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A high school health teacher is designing a lesson on medication misuse. She wants students to practice refusing when peers offer prescription stimulants. Which instructional method is best suited to developing this refusal skill?",
   choices: {
@@ -3219,7 +3219,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-034",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A community health educator is teaching a diabetes prevention class to a group of adults with limited formal education. She wants to ensure that participants understand the relationship between portion sizes and blood sugar without overwhelming them with medical jargon. Which instructional method is most appropriate?",
   choices: {
@@ -3242,7 +3242,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-035",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A worksite wellness coordinator wants to increase employees' self-efficacy for stress management. She decides to use a method that allows employees to practice relaxation techniques, observe peers successfully using the techniques, and receive immediate feedback from a facilitator. Which single instructional method best incorporates all three mechanisms?",
   choices: {
@@ -3267,7 +3267,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-036",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator wants to use peer education to address vaping prevention among high school students. Which condition is most important for ensuring that peer education is effective rather than counterproductive?",
   choices: {
@@ -3292,7 +3292,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-037",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is teaching elementary students about hand-washing using a game where students 'earn points' for identifying when hand-washing is needed and lose points for missing a scenario. This instructional approach is best described as:",
   choices: {
@@ -3315,7 +3315,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-038",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator reviews the research on lecture as an instructional method and finds that it reliably increases short-term knowledge but shows minimal effects on skill development or behavior change. A program funder pushes back and says 'just add more lecture time to improve outcomes.' How should the educator respond, and what is the reasoning?",
   choices: {
@@ -3340,7 +3340,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-039",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A nurse educator uses a simulation mannequin to teach emergency contraception counseling to new nursing staff. Nurses practice counseling sessions while the educator observes, then provides feedback. This method most directly develops which learning domain?",
   choices: {
@@ -3363,7 +3363,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-040",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is designing a lesson on recognizing the signs and symptoms of depression for a high school mental health awareness unit. She wants students not only to recall symptoms but also to feel comfortable discussing mental health without stigma. Which instructional sequence best achieves both goals?",
   choices: {
@@ -3388,7 +3388,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-041",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is selecting an evidence-based intervention for a rural community with limited access to technology and low broadband availability. Several effective programs are available: one is entirely web-based, one uses text messaging, one uses printed materials with community health worker support, and one requires weekly clinic visits. Which intervention design best matches the community context?",
   choices: {
@@ -3411,7 +3411,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-042",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is comparing two available evidence-based programs for adolescent substance use prevention: Program A has been tested in only one urban, predominantly White school district with a large RCT showing strong effects. Program B has been tested across three states in rural and suburban diverse settings with moderate effects. The educator's school is a diverse suburban district. Which selection principle applies?",
   choices: {
@@ -3436,7 +3436,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-043",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator wants to use game-based learning to teach middle school students about food labels. Which feature most distinguishes effective game-based learning from simple trivia games in a health education context?",
   choices: {
@@ -3459,7 +3459,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-044",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is planning a community-based intervention for a neighborhood with high rates of physical inactivity. She identifies two potential strategies: Strategy 1 is a walking club with volunteer peer coaches and a mapped safe route. Strategy 2 is a series of motivational speeches by a local physician. Using the evidence-based planning principle of matching strategies to behavioral determinants, which is the stronger choice if the needs assessment revealed that the primary barrier is lack of social support and safe walking routes?",
   choices: {
@@ -3484,7 +3484,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-045",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is evaluating two candidate instructional methods for teaching CPR to community members. Method A is a traditional instructor-led, mannequin-based skills session (2 hours). Method B is a 30-minute layperson compression-only video self-instruction kit with a mini-mannequin. The educator's priority setting has very limited instructor time and targets first-time adult learners with no prior CPR training. Which method should she select, and what is the best justification?",
   choices: {
@@ -3509,7 +3509,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-046",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator reviews a program plan and notes the following behavioral determinant-strategy pairings: (1) low self-efficacy for cooking healthy meals, addressed through cooking skill demonstrations with hands-on practice; (2) limited peer social norms supporting physical activity, addressed through peer health education; (3) cost of gym membership as a barrier, addressed through a community advocacy campaign for subsidized recreation passes. This alignment of strategies to determinants is an example of:",
   choices: {
@@ -3532,7 +3532,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-047",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator observes that after a diabetes education session using lecture, participants score well on a post-test but fail to correctly perform blood glucose monitoring at a follow-up visit six weeks later. This pattern most likely reflects which limitation of the instructional approach?",
   choices: {
@@ -3555,7 +3555,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-048",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is deciding between three intervention strategies for a high school alcohol prevention program: A) an assembly-style presentation by a recovered alcoholic, B) a classroom-based social influence curriculum with resistance skill practice, and C) a school-policy change prohibiting alcohol at school events. Which combination provides the most comprehensive coverage of behavioral determinants according to the social-ecological model?",
   choices: {
@@ -3580,7 +3580,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-049",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator describes the affective learning domain to a new colleague and uses the following examples: a student choosing to wear a seatbelt even when no one is watching, a participant expressing pride in a recently adopted healthy behavior, and a community member volunteering for a health advocacy campaign. These examples best illustrate which level of the affective domain?",
   choices: {
@@ -3603,7 +3603,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-050",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is designing a childhood obesity prevention program for 5-year-olds. She wants to address all three learning domains in one activity. She plans an activity where children listen to a story about fruits and vegetables (cognitive), choose their favorite healthy snack from an array of options (affective), and practice washing and preparing the snack (psychomotor). A supervisor says this activity 'over-designs' one session. What is the best response?",
   choices: {
@@ -3628,7 +3628,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-051",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is building a scope and sequence for a year-long K-12 health curriculum. The term 'scope' in curriculum planning refers to:",
   choices: {
@@ -3651,7 +3651,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-052",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator designs a 50-minute lesson on stress management for high school juniors. She plans to: (1) show a stress-related video clip, (2) present coping strategies via lecture, (3) have students practice a breathing technique, and (4) facilitate a group discussion and Q&A. A colleague reviews the plan and says the sequence is not optimal for learning. Which reordering is most appropriate?",
   choices: {
@@ -3674,7 +3674,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-053",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is designing a curriculum for a 10-session smoking cessation program. She plans to cover pharmacotherapy options, behavioral coping strategies, social support building, and relapse prevention. Using scope and sequence principles, which sequencing approach is most educationally sound?",
   choices: {
@@ -3699,7 +3699,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-054",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is completing a logic model for a school nutrition program. She places 'increased student knowledge of MyPlate guidelines' in the short-term outcomes column and 'reduced rates of childhood obesity in the district within five years' in the long-term outcomes column. A colleague says 'reduced obesity rates' should be an impact, not a long-term outcome. What is the best response?",
   choices: {
@@ -3722,7 +3722,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-055",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is presenting a logic model to a funder. The funder asks, 'What is the difference between outputs and outcomes?' Which answer is most accurate?",
   choices: {
@@ -3747,7 +3747,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-056",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator creates a Gantt chart for a six-month community hypertension program. The Gantt chart shows: curriculum development in months 1 to 2, staff training in month 2, participant recruitment in months 2 to 3, session delivery in months 3 to 5, and evaluation in months 5 to 6. A colleague notes that evaluation should start earlier. Which revision best reflects sound program planning?",
   choices: {
@@ -3770,7 +3770,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-057",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A worksite wellness coordinator develops a budget for a year-long diabetes prevention program. She allocates funds for facilitator salaries, venue rental, materials, and evaluation. A financial officer asks her to justify putting 15% of the budget toward evaluation. Which argument most effectively defends this allocation?",
   choices: {
@@ -3795,7 +3795,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-058",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is building a logic model for a community asthma management program. After listing activities and outputs, she needs to identify short-term outcomes. Which of the following is correctly classified as a short-term outcome rather than an output or long-term outcome?",
   choices: {
@@ -3820,7 +3820,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-059",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator reviews a patient education brochure for a community clinic serving Spanish-speaking adults with limited English proficiency. The brochure is written at a 12th-grade reading level in English and contains multiple medical terms without definitions. This brochure most significantly violates which health literacy principle?",
   choices: {
@@ -3843,7 +3843,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-060",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator conducting a post-visit medication review asks a patient: 'Can you show me how you would take this medication at home?' The patient demonstrates the correct dose, timing, and device technique. This educator is using which health literacy strategy?",
   choices: {
@@ -3866,7 +3866,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-061",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is reviewing health education materials created for a Southeast Asian immigrant community for a diabetes prevention program. The materials use standard American food images for portion size examples, reference jogging as the primary physical activity, and include testimonials from White American patients. A community health worker flags the materials as inappropriate. Which dimension of health literacy is primarily affected?",
   choices: {
@@ -3891,7 +3891,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-062",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A public health department creates a cancer screening campaign flyer. The flyer reads: 'Mammographic screening efficacy is maximized when initiated between the ages of 40 and 50, with biennial intervals recommended for asymptomatic populations at average risk.' A health literacy specialist recommends revising the flyer. Which revision best applies plain language principles?",
   choices: {
@@ -3916,7 +3916,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-063",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A clinic health educator suspects that a patient's difficulty following diabetes self-management instructions may be related to low health literacy rather than non-compliance. Which brief, validated instrument is most commonly used to screen for limited health literacy in clinical settings?",
   choices: {
@@ -3939,7 +3939,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-064",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A community health center adopts universal health literacy precautions instead of selectively screening patients for low literacy before simplifying materials. What is the primary rationale for this approach?",
   choices: {
@@ -3964,7 +3964,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-065",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is reviewing a logic model submitted by a community organization for grant consideration. The model lists 'hire a program coordinator' as an outcome. The educator should flag this because:",
   choices: {
@@ -3987,7 +3987,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-066",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is developing a budget for a six-month community mental health awareness program. She includes line items for: facilitator wages, venue rental, printed materials, social media promotion, participant incentives, and evaluation tools. A new staff member asks why participant incentives are a legitimate program expense. What is the best justification?",
   choices: {
@@ -4012,7 +4012,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-067",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A public health team is planning a colorectal cancer screening campaign for a community with low screening rates. They have three activities planned: social media ads targeting the whole community, a navigation program to help patients schedule colonoscopies, and a provider training on culturally sensitive counseling. Which component of the logic model do these three activities correspond to?",
   choices: {
@@ -4035,7 +4035,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-068",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator completes a logic model and Gantt chart for a 12-month community diabetes program. During the program, she notices that the navigation component is consistently underperforming: only 20% of referred patients complete the navigation step, compared to the 70% target. She must decide whether this is a program failure or an evaluation finding requiring a planning response. Which action is most appropriate?",
   choices: {
@@ -4060,7 +4060,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-069",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator selects the SMOG (Simple Measure of Gobbledygook) formula to estimate the reading level of a nutrition education brochure. The SMOG formula is used to assess which aspect of health literacy?",
   choices: {
@@ -4083,7 +4083,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-070",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is developing a patient education handout on managing chronic pain without opioids. She writes the following sentence: 'Non-pharmacological interventions, including cognitive-behavioral strategies and mindfulness-based stress reduction, can attenuate pain perception through central sensitization modulation.' Which plain language revision best preserves the full meaning of this sentence at an appropriate reading level?",
   choices: {
@@ -4108,7 +4108,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-071",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator designs a lesson plan with the following components in sequence: hook activity, learning objectives review, content presentation, guided practice, independent practice, and closure. This structure reflects which lesson planning framework?",
   choices: {
@@ -4131,7 +4131,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-072",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A school health educator is designing a unit on substance use prevention for 7th graders. She plans to start with alcohol, then move to tobacco, then vaping, then opioids. A colleague asks whether this sequencing reflects a rational curriculum logic or personal preference. Which principle best justifies the sequence?",
   choices: {
@@ -4156,7 +4156,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-073",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A school district adopts a commercially published K-12 health curriculum that is aligned to state standards and has been used in multiple states. A health educator reviews it and finds that several lessons reference family structures, food traditions, and social activities that are unfamiliar or inappropriate for the district's predominantly Indigenous student population. She recommends adaptation before implementation. Which principle most strongly supports her recommendation?",
   choices: {
@@ -4181,7 +4181,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-074",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is reviewing the budget for a community health program and sees a line item for 'indirect costs' at 20% of direct costs. A new colleague asks what indirect costs are. Which answer is most accurate?",
   choices: {
@@ -4204,7 +4204,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-075",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is preparing educational materials about folic acid supplementation for a prenatal clinic serving a diverse urban population that includes speakers of eight different languages. The most resource-efficient and health literacy-compliant approach to materials development is to:",
   choices: {
@@ -4229,7 +4229,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-076",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "The National Standards for Culturally and Linguistically Appropriate Services (CLAS Standards) require that healthcare organizations provide language access to patients with limited English proficiency. Which language access service is specifically required rather than merely recommended by the CLAS mandate?",
   choices: {
@@ -4252,7 +4252,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-077",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator leads a workshop for clinic staff on culturally competent care. She explains that cultural competence is not a fixed endpoint but an ongoing process of self-reflection, learning, and adaptation. This framing most closely aligns with which concept?",
   choices: {
@@ -4275,7 +4275,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-078",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is planning a sexual and reproductive health program for Somali refugee women recently resettled in a Midwestern city. She reads about Somali cultural values around gender, modesty, and family decision-making before designing the program. This background research is necessary because:",
   choices: {
@@ -4300,7 +4300,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-079",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A community health educator is designing a diabetes prevention program for a predominantly Black community where historical experiences with medical experimentation have created deep distrust of healthcare institutions. Which planning approach best addresses this barrier?",
   choices: {
@@ -4325,7 +4325,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-080",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "The distinction between targeting and tailoring in health communication is best described as:",
   choices: {
@@ -4348,7 +4348,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-081",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A community health organization wants to increase colorectal cancer screening rates among men aged 50 to 75 in a rural county. Data show that Black men in this age group have the lowest screening rates in the county. The organization plans a universal awareness campaign targeting all men aged 50 to 75. A health equity specialist argues the plan will widen the disparity rather than close it. What is the reasoning?",
   choices: {
@@ -4373,7 +4373,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-082",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is developing a program to reach uninsured adults in a rural county for hypertension screening. She is considering three access strategies: mobile health units, community health workers from the local population, and partnerships with faith communities. These strategies all share which characteristic relevant to reaching underserved populations?",
   choices: {
@@ -4396,7 +4396,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-083",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator at a high school notices that students from lower socioeconomic backgrounds are less likely to participate in after-school wellness programs, even when the programs are offered for free. She conducts a brief assessment and finds the primary barriers are transportation and the need to work after school. Which program modification most directly addresses these barriers?",
   choices: {
@@ -4421,7 +4421,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-084",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health department wants to design a tobacco use prevention program specifically for LGBTQ+ youth, who have higher tobacco use rates than their non-LGBTQ+ peers. The planning team debates whether to use an existing evidence-based program designed for general adolescents (with surface adaptations for LGBTQ+ content) or to design a new program from scratch. Which factor most strongly supports adaptation of the existing program rather than new development?",
   choices: {
@@ -4446,7 +4446,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-085",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator explains to a graduate student that the Community Preventive Services Task Force (CPSTF) is a resource for identifying evidence-based interventions. The CPSTF's Community Guide recommends interventions based on:",
   choices: {
@@ -4469,7 +4469,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-086",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is comparing two programs for reducing alcohol use among college students. Program A is listed on SAMHSA's National Registry of Evidence-based Programs and Practices (NREPP) with a rating based on three peer-reviewed studies. Program B was described in a single non-peer-reviewed conference presentation with no follow-up publication. The educator selects Program A. Which principle of evidence-based practice guides this decision?",
   choices: {
@@ -4494,7 +4494,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-087",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is conducting a needs assessment for a LGBTQ+ youth program at a community center. She wants to ensure the assessment itself is culturally affirming. Which of the following practices best reflects culturally competent needs assessment for this population?",
   choices: {
@@ -4517,7 +4517,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-088",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is designing a program for recently incarcerated individuals reentering the community. She finds that most evidence-based reentry health programs were tested in urban settings with predominantly Black and Latino men. Her target population is a rural setting with a substantial proportion of White women with opioid use disorder. Which evidence-based planning decision is most appropriate?",
   choices: {
@@ -4542,7 +4542,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-089",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A public health team is selecting an evidence-based nutrition intervention from three candidates. Program A has a strong RCT evidence base but was developed in 2005 and has not been updated. Program B has a moderate evidence base (multiple quasi-experimental studies) and was revised in 2022 to reflect current dietary guidelines. Program C has emerging preliminary evidence from a single pilot study conducted in 2023. Which consideration most strongly differentiates Program B as the preferred choice?",
   choices: {
@@ -4565,7 +4565,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-090",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator presents findings from a systematic review to a school board. The review shows that school-based social-emotional learning (SEL) programs reduce substance use initiation rates. A board member says, 'That may be true in the studies, but we have no evidence it will work in our school.' How should the health educator respond?",
   choices: {
@@ -4590,7 +4590,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-091",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator reads a meta-analysis showing that motivational interviewing (MI) is effective for increasing physical activity among adults with chronic disease. She decides to use MI as her primary intervention strategy for a worksite wellness program. Her supervisor notes that this application requires an additional step before implementation. What is the most likely missing step?",
   choices: {
@@ -4615,7 +4615,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-092",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is reviewing a program's cultural competence and reads the following program description: 'We translated our standard diabetes education curriculum into Spanish and distributed it to our Spanish-speaking patients.' A cultural competence expert reviews this and says it represents a limited approach. Why?",
   choices: {
@@ -4638,7 +4638,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-093",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is designing a program to reduce type 2 diabetes risk among American Indian and Alaska Native (AIAN) adults. She wants to respect the principle of tribal sovereignty in her planning process. Which action best reflects this principle?",
   choices: {
@@ -4663,7 +4663,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-094",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator reviews the hierarchy of evidence and must explain why a systematic review of multiple randomized controlled trials provides stronger evidence for an intervention's effectiveness than a single expert opinion. What is the primary reason?",
   choices: {
@@ -4686,7 +4686,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-095",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health department adopts an evidence-based HIV prevention program and assigns staff with no formal training in the model to deliver it. After six months, the program shows no effects. A consultant is brought in to assess why. The most likely explanation is:",
   choices: {
@@ -4711,7 +4711,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-096",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is presenting to a community advisory board about why the program will use CBPR (Community-Based Participatory Research) principles during the planning phase. A board member asks, 'What is the difference between consulting the community and doing CBPR?' The most accurate response is:",
   choices: {
@@ -4736,7 +4736,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-097",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator designing a school-based asthma management program wants to ensure the program reaches students who are most affected. Data show that asthma disproportionately affects students from low-income households living near the school's neighboring industrial district. The educator prioritizes these students for intensive case management. This decision reflects which principle?",
   choices: {
@@ -4759,7 +4759,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-098",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A community health educator is evaluating the cultural competence of a recently completed program. She examines not only whether staff completed cultural competence training but also whether program policies, procedures, and outcomes showed equitable service access for underserved groups. This two-level assessment reflects which framework for organizational cultural competence?",
   choices: {
@@ -4784,7 +4784,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-099",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is reviewing a food insecurity screening program at a pediatric clinic. The program uses a validated two-question screen and connects food-insecure families to a co-located food pantry. A colleague says this is a clinical service, not health education. The health educator argues it reflects an important health education planning principle. What is the most accurate framing of this program within health education planning?",
   choices: {
@@ -4809,7 +4809,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-100",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator completes a comprehensive planning process for a new school-based mental health program. She has conducted a thorough needs assessment, used PRECEDE-PROCEED to identify determinants, written SMART objectives, selected evidence-based interventions, designed culturally appropriate materials, and developed a logic model. A senior colleague reviews the plan and says: 'You have done all the right technical steps, but this plan will fail.' What is the most likely basis for this judgment?",
   choices: {
@@ -4834,7 +4834,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-001",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator administers a brief quiz at the end of each lesson in a six-session tobacco prevention unit. The primary purpose of this activity is best described as which type of evaluation?",
   choices: {
@@ -4857,7 +4857,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-002",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A county health department completes a two-year worksite wellness program and wants to determine whether participants reduced their cardiovascular disease risk factors compared with baseline. This effort is an example of which type of evaluation?",
   choices: {
@@ -4880,7 +4880,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-003",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A school health coordinator tracks attendance logs, session delivery records, and participant satisfaction surveys throughout a semester-long physical activity program. This monitoring effort primarily represents which type of evaluation?",
   choices: {
@@ -4903,7 +4903,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-004",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "After a decade-long community heart health initiative, epidemiologists document a statistically significant decline in the county's age-adjusted coronary artery disease mortality rate. This finding is most characteristic of which level of evaluation?",
   choices: {
@@ -4928,7 +4928,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-005",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator pilot-tests a new lesson on STI prevention with a focus group of students before delivering the full curriculum. The feedback is used to revise instructional materials. This activity best exemplifies which type of evaluation?",
   choices: {
@@ -4951,7 +4951,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-006",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator completes a six-week nutrition program and administers identical pre- and post-tests, finding significant knowledge gains. A supervisor asks whether the gains represent true learning or merely an artifact of repeated testing. This concern specifically addresses which threat to internal validity?",
   choices: {
@@ -4976,7 +4976,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-007",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "Researchers conducting a multi-year adolescent obesity prevention study notice that some participants naturally lose weight during puberty, independent of the intervention. This confounding influence is best classified as which internal validity threat?",
   choices: {
@@ -4999,7 +4999,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-008",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "During a year-long school violence prevention program, a nationally publicized school shooting occurs, leading to increased student anxiety and altered perceptions of school safety across the study sample. This event threatens which aspect of internal validity?",
   choices: {
@@ -5024,7 +5024,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-009",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "An evaluation finds that high-risk students self-select into an intensive school-based mental health program, while lower-risk students are assigned to a standard advisory period. At post-test, both groups show similar mental health scores. A critic argues the program may actually have been effective because the high-risk group's improvement is obscured by which threat?",
   choices: {
@@ -5049,7 +5049,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-010",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "Researchers want to generalize findings from a school-based smoking prevention program evaluated in an affluent suburban district to all U.S. middle school students. A methodologist warns that this generalization may be invalid. This concern reflects a limitation in which type of validity?",
   choices: {
@@ -5074,7 +5074,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-011",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator administers the same physical activity self-efficacy scale to a group of clinic patients two weeks apart without any intervention between administrations. The results are highly correlated. This evidence best supports which measurement property?",
   choices: {
@@ -5097,7 +5097,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-012",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "Two trained observers independently rate videotaped skill demonstrations from students completing a CPR course using the same rubric. The proportion of ratings they agree on is then calculated. This procedure is designed to establish which measurement property?",
   choices: {
@@ -5120,7 +5120,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-013",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator develops a 20-item knowledge test about diabetes self-management. A statistician computes Cronbach's alpha and finds a value of 0.87. This statistic provides evidence for which measurement property?",
   choices: {
@@ -5145,7 +5145,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-014",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A committee of subject matter experts reviews every item on a new adolescent sexual health knowledge exam to confirm that each item reflects an important and representative aspect of the content domain. This review process is designed to establish which type of validity?",
   choices: {
@@ -5170,7 +5170,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-015",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A researcher develops a new brief measure of health literacy and wants to demonstrate that it correlates strongly with a well-established full-length health literacy battery administered at the same time. This strategy establishes which type of measurement validity?",
   choices: {
@@ -5195,7 +5195,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-016",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator randomly assigns participating classrooms to either receive a mindfulness-based stress management curriculum or continue with standard health class. Outcomes are measured before and after the program. This design is best classified as which type of evaluation design?",
   choices: {
@@ -5218,7 +5218,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-017",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health department evaluates a community walking program by comparing physical activity levels before and after the program among participants, but there is no comparison group. This design is best classified as which type?",
   choices: {
@@ -5241,7 +5241,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-018",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A hospital wellness coordinator compares employee biometric screening results between a department that volunteered for the new wellness program and a similar department that did not. Employees were not randomly assigned to groups. This evaluation design is best classified as which type?",
   choices: {
@@ -5266,7 +5266,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-019",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "An epidemiologist surveys a random sample of adults in a city at one point in time to examine the association between physical activity levels and BMI. No follow-up data are collected. This study design is best classified as which type?",
   choices: {
@@ -5291,7 +5291,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-020",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A research team follows a cohort of middle school students from sixth grade through twelfth grade, measuring tobacco use attitudes and behaviors annually. Which evaluation design feature most distinguishes this study from a repeated cross-sectional design?",
   choices: {
@@ -5316,7 +5316,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-021",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A public health researcher wants to evaluate whether a new community diabetes prevention program caused a reduction in HbA1c levels. Which evaluation design would provide the strongest evidence for a causal claim?",
   choices: {
@@ -5339,7 +5339,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-022",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A school system cannot randomly assign students to a new health curriculum due to administrative constraints. Instead, evaluators compare outcomes between the school that implements the curriculum and a demographically similar school that does not. They collect pre-test data and verify baseline equivalence. Which design strategy best describes this approach?",
   choices: {
@@ -5364,7 +5364,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-023",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "Which of the following best describes the primary distinction between summative and formative evaluation?",
   choices: {
@@ -5387,7 +5387,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-024",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator wants to know how many students attended each session of a school-based physical activity program, whether sessions were delivered as planned, and how satisfied participants were with the content. These questions fall within which evaluation type?",
   choices: {
@@ -5410,7 +5410,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-025",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A logic model for a worksite stress reduction program includes inputs, activities, outputs, short-term outcomes, and long-term outcomes. A health educator uses the model to select evaluation measures. Which component of the logic model most directly guides process evaluation planning?",
   choices: {
@@ -5435,7 +5435,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-026",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A community health program recruits participants by posting flyers at a single fitness center. The evaluator wants to determine whether participants are representative of the broader community. The greatest sampling concern in this situation is which of the following?",
   choices: {
@@ -5460,7 +5460,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-027",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A school district health program developer wants to ensure that every student in the district has an equal chance of being included in the program evaluation sample. Which sampling method should be used?",
   choices: {
@@ -5483,7 +5483,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-028",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "An evaluator is designing a study of health behaviors among a rare population of people with a specific chronic condition. Because the population is hard to locate, the evaluator begins with a few known patients who then refer others with the same condition. This approach is best described as which sampling method?",
   choices: {
@@ -5508,7 +5508,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-029",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator wants to evaluate a substance use prevention program across all high schools in a large urban district. Rather than surveying every student, the evaluator randomly selects 10 schools from the district's 40 high schools and surveys all students within those schools. This design uses which sampling strategy?",
   choices: {
@@ -5533,7 +5533,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-030",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator administers a written survey about dietary habits to students after a nutrition lesson. A colleague suggests that the survey may not accurately capture what students actually eat because students report healthier behaviors than they practice. This concern describes which limitation of self-report survey data?",
   choices: {
@@ -5556,7 +5556,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-031",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator wants to assess whether students are correctly demonstrating hand-washing technique after a hygiene lesson. Which data collection method would provide the most direct and objective measurement of this skill?",
   choices: {
@@ -5581,7 +5581,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-032",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "An evaluator wants to measure changes in students' blood pressure as part of a school-based cardiovascular health program. Blood pressure measurement is best classified as which type of data collection instrument?",
   choices: {
@@ -5604,7 +5604,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-033",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator evaluating a school obesity prevention program uses students' existing electronic health records to identify BMI measurements from annual physicals. The use of pre-existing data in this way is best classified as which data collection method?",
   choices: {
@@ -5629,7 +5629,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-034",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator uses a Likert-scale questionnaire to measure participants' attitudes toward physical activity before and after a program. Attitude scales are most appropriate for measuring which type of program outcome?",
   choices: {
@@ -5652,7 +5652,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-035",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "Researchers conducting qualitative interviews with adolescents about vaping behavior want to ensure that their interpretation of themes is accurate. They return a summary of the identified themes to participants and ask them to verify whether the themes reflect their experiences. This procedure is called what?",
   choices: {
@@ -5677,7 +5677,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-036",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A qualitative researcher analyzing focus group transcripts notices that the same themes about barriers to healthy eating emerge consistently across different age groups, income levels, and geographic settings within the dataset. The researcher concludes that findings appear credible because they are consistent across multiple subgroups. This cross-validation strategy is best described as which technique?",
   choices: {
@@ -5700,7 +5700,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-037",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A research team independently codes qualitative interview data about patient barriers to medication adherence. After initial individual coding, they compare code lists, discuss disagreements, and refine a shared codebook. This collaborative process best reflects which aspect of qualitative data analysis?",
   choices: {
@@ -5725,7 +5725,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-038",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator evaluating a diabetes education program wants to understand why some participants did not change their dietary behaviors despite completing all sessions. The evaluator decides to collect both quantitative behavioral data and qualitative interview data to obtain a fuller picture. Using both data types in this way is an application of which research approach?",
   choices: {
@@ -5750,7 +5750,7 @@ const originalQuestions: Question[] = [
 },
 {
     id: "AE-039",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "intermediate",
     stem: "A health educator wants to determine whether each student in a class has mastered the skill of correctly reading a Nutrition Facts label. The educator designs a brief assessment in which each student must locate and interpret serving size, calories, and percent daily value on a sample label. Which type of assessment best describes this approach?",
     choices: {
@@ -5775,7 +5775,7 @@ const originalQuestions: Question[] = [
   },
 {
   id: "AE-040",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "An evaluator reports that a school nutrition education program produced a statistically significant increase in fruit and vegetable consumption (p = 0.03), with students adding an average of 0.1 servings per day. A school board member questions whether the program is worth its cost. The evaluator should explain that the p-value alone does not address which consideration?",
   choices: {
@@ -5800,7 +5800,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-041",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator calculates the mean, median, and mode of pre-test knowledge scores for a group of 30 students before a unit on sexually transmitted infections. These three measures collectively describe which characteristic of the data distribution?",
   choices: {
@@ -5823,7 +5823,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-042",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator finds that post-test scores in a health literacy program are strongly skewed because a few participants scored near zero. Which measure of central tendency would best represent the typical score for this group?",
   choices: {
@@ -5846,7 +5846,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-043",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator evaluating a worksite wellness program reports that the group's average diastolic blood pressure changed from 84 mmHg to 82 mmHg after a 12-week program, and this change was statistically significant (p < 0.05). A cardiologist reviewing the report notes that a 2 mmHg reduction is unlikely to change patient care decisions. This illustrates which evaluation concept?",
   choices: {
@@ -5871,7 +5871,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-044",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A school district evaluates two versions of a sex education curriculum in separate schools. School A shows a statistically significant reduction in unprotected sex (p = 0.02), while School B shows no significant change (p = 0.18). A health educator concludes that Curriculum A is definitively more effective. Which critical thinking error is most evident in this conclusion?",
   choices: {
@@ -5896,7 +5896,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-045",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator conducting a program evaluation determines that a sample of 200 participants is large enough for the desired statistical power (0.80), a medium effect size, and an alpha of 0.05. Which factor was NOT a direct determinant of this sample size calculation?",
   choices: {
@@ -5919,7 +5919,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-046",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "An evaluator wants to test whether the mean blood glucose level of participants in a diabetes self-management program differs significantly from the national average. With only one group and one continuous outcome variable compared to a known population value, which statistical test is most appropriate?",
   choices: {
@@ -5944,7 +5944,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-047",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator surveys students about whether they wear seatbelts (yes/no) and whether they have received driver safety education (yes/no). Which statistical test is most appropriate to assess whether seat belt use is associated with safety education participation?",
   choices: {
@@ -5967,7 +5967,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-048",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator wants to evaluate a program's reach, effectiveness, adoption, implementation, and maintenance using a comprehensive evaluation framework. Which framework is most specifically designed to assess these five dimensions?",
   choices: {
@@ -5992,7 +5992,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-049",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "The CDC Framework for Program Evaluation outlines six steps for conducting a rigorous and useful evaluation. Which of the following correctly identifies the first step in this framework?",
   choices: {
@@ -6017,7 +6017,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-050",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A logic model for a school-based mental health program shows that providing weekly counseling sessions (activity) leads to reduced student anxiety scores (short-term outcome), which in turn leads to improved academic performance (long-term outcome). The arrows between components in a logic model represent which concept?",
   choices: {
@@ -6040,7 +6040,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-051",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "An evaluator reviewing a community health program's logic model notices that the activities listed do not logically connect to the stated long-term outcomes. This problem is best described as which flaw in the logic model?",
   choices: {
@@ -6063,7 +6063,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-052",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is planning an evaluation of a new community walking program for older adults and wants to assess the degree to which the target population is actually participating. In RE-AIM terminology, this dimension is called what?",
   choices: {
@@ -6088,7 +6088,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-053",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health department implements a diabetes prevention program at three community health centers. After the grant funding ends, only one center continues offering the program. In RE-AIM terms, the failure of two centers to continue the program represents a problem with which dimension?",
   choices: {
@@ -6113,7 +6113,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-054",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator completes a needs assessment and uses the findings to define a priority problem, identify contributing factors, and plan intervention strategies. This process of systematically linking needs data to program design is most directly facilitated by which planning tool?",
   choices: {
@@ -6136,7 +6136,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-055",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A researcher studying adolescent mental health randomly selects 50 students from an entire school district's enrollment list. This is an example of which sampling method?",
   choices: {
@@ -6159,7 +6159,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-056",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "An evaluator divides a school's student body into four grade levels and then randomly selects 25 students from each grade to participate in an evaluation survey. This approach is an example of which sampling method?",
   choices: {
@@ -6184,7 +6184,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-057",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "An evaluator of a school tobacco use survey finds that 40% of the 8th-grade sample reported having tried cigarettes. The evaluator wants to report how much individual responses varied around this percentage. Which descriptive statistic should be reported?",
   choices: {
@@ -6207,7 +6207,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-058",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator reports that a nutrition program improved dietary quality scores by an average of 8 points (SD = 12) on a 100-point scale, with a 95% confidence interval of 4.2 to 11.8 points. A stakeholder asks what the confidence interval means. The educator's best explanation is which of the following?",
   choices: {
@@ -6232,7 +6232,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-059",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator evaluating a community stress reduction program correctly rejects the null hypothesis when the null hypothesis is in fact true. This error is most accurately described as which type of error?",
   choices: {
@@ -6257,7 +6257,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-060",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A researcher finds no statistically significant difference between a new school wellness program and a control condition (p = 0.22) but later learns the study was severely underpowered. The most likely reason that a real effect was missed is which type of error?",
   choices: {
@@ -6282,7 +6282,7 @@ const originalQuestions: Question[] = [
 },
 {
     id: "AE-061",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "intermediate",
     stem: "A health educator writes the following objective for a nutrition lesson: 'Students will understand portion control.' Which revision makes this objective most measurable and appropriate for assessment?",
     choices: {
@@ -6307,7 +6307,7 @@ const originalQuestions: Question[] = [
   },
 {
   id: "AE-062",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator analyzes qualitative interview data about patient experiences with a worksite wellness program. She first reads all transcripts to gain familiarity, then assigns labels to meaningful segments of text, groups similar labels together, and develops overarching patterns. This multi-step process describes which qualitative analysis procedure?",
   choices: {
@@ -6332,7 +6332,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-063",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator designing a knowledge test for a high school tobacco prevention program wants to make sure the test covers all major content areas taught in the unit: health effects, social influences, refusal skills, and cessation resources. Reviewing the test against the curriculum objectives to check coverage is a process of establishing which measurement property?",
   choices: {
@@ -6355,7 +6355,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-064",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator uses a 20-item knowledge pretest and a parallel 20-item posttest with equivalent but different questions to assess learning in a diabetes education program. Using parallel forms rather than the same test is primarily intended to reduce which validity threat?",
   choices: {
@@ -6380,7 +6380,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-065",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator wants to measure students' confidence in their ability to refuse alcohol in social situations. Which type of measurement instrument is most appropriate for this purpose?",
   choices: {
@@ -6403,7 +6403,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-066",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator evaluating a CPR skills training program for high school students has students demonstrate CPR on a mannequin while a trained evaluator uses a 15-item standardized rubric to score each step. This assessment approach measures which type of outcome?",
   choices: {
@@ -6428,7 +6428,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-067",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "An evaluator planning an assessment of a school-based mental health program wants to compare students' depression scores before and after the program. She selects the PHQ-9, a widely validated and normed depression screening tool. Choosing an instrument with established validity and reliability data from previous studies provides which primary advantage over developing a new tool?",
   choices: {
@@ -6453,7 +6453,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-068",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A school health educator is choosing between a five-item brief health behavior survey and a 40-item comprehensive health behavior inventory for a program evaluation. The brief survey is completed in two minutes; the comprehensive inventory takes 20 minutes. For a process evaluation monitoring student session completion rates, which instrument characteristic is most important?",
   choices: {
@@ -6476,7 +6476,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-069",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health department evaluator interviews community members about their experiences with a diabetes prevention program and records observations of clinic waiting room interactions. Using both interview data and observational field notes to cross-validate emerging findings is an example of which qualitative rigor strategy?",
   choices: {
@@ -6499,7 +6499,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-070",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator evaluating a school-based physical activity program uses accelerometer data (objective activity measurement), self-report physical activity surveys, and fitness test scores to measure the same outcome. Combining these three measures of physical activity is best described as which methodological strategy?",
   choices: {
@@ -6524,7 +6524,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-071",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "An evaluator is assessing the attrition threat to internal validity in a clinical weight management program. At baseline, 120 participants enrolled; at follow-up, 90 completed all measures. Differential attrition would most seriously threaten validity if which pattern is observed?",
   choices: {
@@ -6549,7 +6549,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-072",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator designs a pre-experimental evaluation in which all students in a single classroom receive a mental health unit and are tested before and after. The educator wants to rule out the possibility that students naturally became more knowledgeable about mental health over the semester regardless of the program. Adding which element to the design would most directly address this concern?",
   choices: {
@@ -6574,7 +6574,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-073",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "Two health education programs are each evaluated with a one-group pretest-posttest design. Both report statistically significant improvements. A reviewer notes that both evaluations have low internal validity. What is the primary reason for this assessment?",
   choices: {
@@ -6597,7 +6597,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-074",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator evaluating a worksite walking program reports that 78% of enrolled employees completed all 12 sessions. This figure represents which component of a program evaluation?",
   choices: {
@@ -6620,7 +6620,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-075",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A researcher conducts a school-based randomized controlled trial of a social-emotional learning program. At three-year follow-up, the treatment group shows significantly better mental health outcomes. However, the researcher is concerned that the treatment schools modified the curriculum and the control schools inadvertently adopted some program elements. These implementation variations most directly threaten which aspect of the evaluation?",
   choices: {
@@ -6645,7 +6645,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-076",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator conducting a program evaluation wants participants to complete a survey about sensitive health behaviors, including drug use and sexual activity. To protect participants' confidentiality, the educator should take which primary action?",
   choices: {
@@ -6668,7 +6668,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-077",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator at a school is planning an evaluation study involving students under 18 years old. Before data collection begins, which ethical requirement must be met?",
   choices: {
@@ -6693,7 +6693,7 @@ const originalQuestions: Question[] = [
 },
 {
     id: "AE-078",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "intermediate",
     stem: "A health educator wants to assess students' ability to use refusal skills in peer-pressure situations related to substance use. Which assessment method provides the most direct measure of this skill?",
     choices: {
@@ -6718,7 +6718,7 @@ const originalQuestions: Question[] = [
   },
 {
   id: "AE-079",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator designing a program evaluation obtains written permission from participants before collecting their health data, explains the study's purpose, describes potential risks and benefits, explains the right to withdraw without penalty, and ensures understanding. This process fulfills which ethical requirement?",
   choices: {
@@ -6743,7 +6743,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-080",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator completes an evaluation of a youth pregnancy prevention program and finds that the program was ineffective. A school administrator asks the educator to revise the report to emphasize positive findings and omit the null results. The educator should respond by doing which of the following?",
   choices: {
@@ -6768,7 +6768,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-081",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A community health evaluator collects names, addresses, and health behavior data from a program evaluation. Later, when publishing findings, the evaluator reports only aggregate percentages and group means without any individual-level data. This practice protects participant rights through which mechanism?",
   choices: {
@@ -6793,7 +6793,7 @@ const originalQuestions: Question[] = [
 },
 {
     id: "AE-082",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "intermediate",
     stem: "A health educator develops a rubric to score students' demonstration of the decision-making skill during a health scenario activity. To help ensure consistent scoring, two teachers independently score the same set of student demonstrations. This practice is best described as establishing:",
     choices: {
@@ -6818,7 +6818,7 @@ const originalQuestions: Question[] = [
   },
 {
   id: "AE-083",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "After completing a program evaluation, a health educator prepares a written report. The evaluator includes a section describing the evaluation's limitations, including the absence of a control group and potential social desirability bias in self-reported outcomes. Including this section reflects which professional practice?",
   choices: {
@@ -6843,7 +6843,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-084",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A school district evaluates two different versions of a health curriculum. The evaluator finds that one curriculum produces larger effect sizes (d = 0.55) but the other achieves broader reach among underserved students. A district administrator asks which curriculum to adopt. The evaluator recommends using the RE-AIM framework to guide the decision. What is the primary reason for this recommendation?",
   choices: {
@@ -6868,7 +6868,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-085",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator compiles student performance data from a skills demonstration assessment of inhaler use technique. The educator needs to determine what percentage of students met a predetermined mastery standard of 90% correct technique. Which type of score interpretation is the educator using?",
   choices: {
@@ -6891,7 +6891,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-086",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A community health organization wants to share evaluation data about a program serving low-income families. The organization plans to present findings at a public meeting and post the report online. To ensure participant privacy, the organization should first take which step?",
   choices: {
@@ -6916,7 +6916,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-087",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator evaluating a school program wants to use school nurse records to determine how many students visited the health office for asthma-related issues before and after an asthma management program. Using these pre-existing records does not require new data collection. However, the educator must still address which ethical requirement?",
   choices: {
@@ -6939,7 +6939,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-088",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A researcher evaluates a culturally tailored HIV prevention program for a Native American community. After completing the evaluation, the researcher wants to publish the findings. The tribal community council objects to publication because the data reveal health disparities they did not want publicly disclosed. The researcher should take which action?",
   choices: {
@@ -6964,7 +6964,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-089",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "During a program evaluation, a health educator discovers that a participant has shared information suggesting they may be at risk of self-harm. The evaluation protocol promised confidentiality. The educator should take which action?",
   choices: {
@@ -6987,7 +6987,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-090",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator evaluating a worksite tobacco cessation program wants to know whether the program was implemented as designed: whether all eight sessions were delivered, whether facilitators followed the protocol, and whether materials were used as intended. The evaluator is assessing program what?",
   choices: {
@@ -7012,7 +7012,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-091",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator conducting a needs assessment before designing a program surveys a sample of students. If the survey responses systematically overestimate health knowledge because only the most engaged students returned their surveys, this problem is best described as which type of bias?",
   choices: {
@@ -7035,7 +7035,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-092",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is comparing two approaches: (1) administering a behavioral frequency survey asking students how many times per week they exercise, and (2) using accelerometer data collected over a week. Both are intended to measure the same construct. The accelerometer data are considered the criterion measure. The correlation between the survey and accelerometer data would provide evidence for which type of validity?",
   choices: {
@@ -7060,7 +7060,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-093",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator constructs a 30-item knowledge test for a STI prevention program. After administering the test, she analyzes each item's difficulty index and discrimination index to determine which items are performing well. This analysis process is best described as which technique?",
   choices: {
@@ -7083,7 +7083,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-094",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator evaluating a school-based nutrition program reports that students showed a statistically significant improvement in healthy eating self-efficacy (p = 0.03) but no significant change in actual dietary behavior (p = 0.41). Which conclusion is best supported by this pattern of results?",
   choices: {
@@ -7108,7 +7108,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-095",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator presents evaluation findings to a school board by showing that the program produced meaningful improvements for students with the highest baseline risk but negligible changes for low-risk students. A board member asks why the program should continue if it does not help all students. The educator's best professional response is which of the following?",
   choices: {
@@ -7133,7 +7133,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-096",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A researcher designs a study to test whether a new sun safety curriculum reduces skin cancer risk behaviors in elementary school students. After three years of data collection, the researcher finds that the treatment group shows significantly less sunscreen use than baseline (p < 0.001). The researcher is confused because the program intended to increase sunscreen use. Which explanation should the evaluator consider first?",
   choices: {
@@ -7158,7 +7158,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-097",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator wants to assess whether high school students can correctly identify the steps for seeking help during a mental health crisis. Which data collection method would best measure this cognitive outcome?",
   choices: {
@@ -7181,7 +7181,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-098",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator evaluating a worksite stress management program notices that 35% of participants dropped out before post-test, and nearly all dropouts reported the highest baseline stress scores. The evaluator is concerned about how this affects interpretation of post-test results. This specific pattern most likely causes which type of bias in the post-test data?",
   choices: {
@@ -7206,7 +7206,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-099",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator conducts a program evaluation and then presents findings at a community forum. An attendee asks why the program used a convenience sample of volunteers rather than a random sample. The educator explains that random sampling was not feasible but acknowledges a key implication. Which implication should the educator communicate?",
   choices: {
@@ -7231,7 +7231,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AE-100",
-  domain: "Assessment and Evaluation",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is hired to evaluate a community-based opioid prevention program. The educator discovers that the program's theory of change is not supported by the current evidence base, the data collection tools lack validity evidence, the design has no comparison group, and the budget is limited. Which step in the CDC Framework for Program Evaluation is most critical for the educator to address first?",
   choices: {
@@ -7256,7 +7256,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-001",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is designing a tobacco prevention campaign for rural high school students. According to Berlo's SMCR model, which component is most directly addressed by training peer leaders to deliver the anti-tobacco message?",
   choices: {
@@ -7279,7 +7279,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-002",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A school nurse creates a flyer about hand-washing that emphasizes 'You could get seriously ill if you don't wash your hands.' A colleague suggests rewriting it to say 'Washing your hands keeps you healthy and in school.' Which principle of message framing best explains the colleague's recommendation?",
   choices: {
@@ -7302,7 +7302,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-003",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A community health educator needs to reach elderly residents about fall prevention. The target audience has low smartphone ownership and limited internet access. Which channel selection principle is most relevant to this situation?",
   choices: {
@@ -7325,7 +7325,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-004",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator reviews a pamphlet about diabetes management written at a 14th-grade reading level for a clinic serving patients with a 6th-grade average literacy. Which health literacy principle is most violated?",
   choices: {
@@ -7348,7 +7348,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-005",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "During a local outbreak of foodborne illness, a health department spokesperson tells the media: 'We are still investigating the exact source, but we believe it involves a local restaurant. We will have more information within 48 hours.' This statement is an example of which risk communication principle?",
   choices: {
@@ -7373,7 +7373,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-006",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is preparing testimony for a school board meeting about adding a comprehensive sex education curriculum. Which action would most strengthen the testimony's persuasive impact?",
   choices: {
@@ -7396,7 +7396,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-007",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator working with a coalition to reduce childhood obesity notices that member organizations frequently disagree on priorities, which is slowing progress. Which coalition-building strategy would best address this challenge?",
   choices: {
@@ -7421,7 +7421,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-008",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A worksite wellness coordinator applies social marketing to increase participation in a company walking program. Which element of the social marketing mix is addressed by offering a free fitness tracker to employees who join?",
   choices: {
@@ -7444,7 +7444,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-009",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator drafts a press release about a new school-based mental health program. Which element is most critical to include in the first paragraph?",
   choices: {
@@ -7469,7 +7469,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-010",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator posts accurate nutrition information on the school's Instagram account but notices the content gets very few views. Which digital health communication principle should guide the next step?",
   choices: {
@@ -7492,7 +7492,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-011",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "During a health counseling session, a patient begins explaining a concern about their medication side effects. The health educator responds by nodding, maintaining eye contact, and saying 'It sounds like you are worried that the medication is causing more problems than it is solving.' This response demonstrates which interpersonal communication skill?",
   choices: {
@@ -7515,7 +7515,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-012",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A community health organization is designing a sexual health campaign for Somali immigrant women. The campaign team includes only non-Somali health professionals. Which action is most essential before finalizing the campaign messages?",
   choices: {
@@ -7540,7 +7540,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-013",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "Which of the following best describes the concept of 'noise' in Berlo's SMCR communication model?",
   choices: {
@@ -7563,7 +7563,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-014",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator segments a campaign audience by age, health status, and readiness to change. This approach primarily reflects which communication principle?",
   choices: {
@@ -7586,7 +7586,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-015",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A school health educator evaluates a student's report that was written using an online health website. The website has no listed author, was last updated four years ago, and ends in '.com'. Which criterion most clearly signals that this source may be unreliable for health information?",
   choices: {
@@ -7611,7 +7611,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-016",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A state health department is launching a campaign to increase colorectal cancer screening rates among adults aged 45 to 75. The team debates whether to use gain-frame or loss-frame messages. Research on detection behaviors suggests which framing approach is more effective, and why?",
   choices: {
@@ -7636,7 +7636,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-017",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is conducting a community needs assessment meeting. One participant frequently interrupts others and dismisses opposing viewpoints. Which conflict resolution technique is most appropriate for the educator to use in this moment?",
   choices: {
@@ -7659,7 +7659,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-018",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is creating written materials for a low-literacy adult population. Which of the following changes would have the greatest impact on improving readability?",
   choices: {
@@ -7684,7 +7684,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-019",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator at a community health center wants to use social marketing to promote HIV testing. Which step should come first in the social marketing planning process?",
   choices: {
@@ -7707,7 +7707,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-020",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is asked to give a media interview about a recent study showing that a popular energy drink increases heart rate. During the interview, the journalist asks: 'Is it safe to say this energy drink can cause heart attacks?' Which response strategy is most appropriate?",
   choices: {
@@ -7732,7 +7732,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-021",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A school health educator teaches students to identify credible online health information. Which of the following criteria is MOST important when evaluating a health website?",
   choices: {
@@ -7755,7 +7755,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-022",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is developing a community organizing strategy in a neighborhood with high rates of asthma related to industrial pollution. Which principle of grassroots community organizing is BEST illustrated by identifying and training local residents to lead advocacy efforts?",
   choices: {
@@ -7780,7 +7780,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-023",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A hospital communications team sends a press release about a new free diabetes screening program. A reporter asks for a quote from a patient who benefited from the program. Providing this quote would primarily serve which purpose in health communication?",
   choices: {
@@ -7803,7 +7803,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-024",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is evaluating two community outreach strategies. Strategy A uses a community health worker from the neighborhood who speaks Spanish and shares the culture of the target population. Strategy B uses a bilingual registered nurse from outside the community. Both deliver the same evidence-based diabetes education curriculum. For increasing engagement among recently immigrated Latino adults, which strategy is likely to be more effective, and why?",
   choices: {
@@ -7828,7 +7828,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-025",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A policy brief prepared by a school health coalition recommends mandatory HPV vaccination for school enrollment. Which section of the policy brief provides the strongest rationale for legislators unfamiliar with the issue?",
   choices: {
@@ -7853,7 +7853,7 @@ const originalQuestions: Question[] = [
 // Sub-constructs: Social marketing, Risk communication, Advocacy, Community organizing, Digital health, Cultural considerations
 {
   id: "AC-026",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is writing a policy brief recommending increased funding for school-based mental health counselors. The brief should use which type of evidence to be most persuasive to a state legislature focused on return on investment?",
   choices: {
@@ -7878,7 +7878,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-027",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "Which of the following best distinguishes a social marketing campaign from a traditional health education campaign?",
   choices: {
@@ -7901,7 +7901,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-028",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "During a community meeting about lead contamination in a neighborhood water supply, residents are angry and frightened. A health department communicator starts the meeting by reading a prepared risk communication script and projecting graphs of safe exposure levels. The meeting quickly deteriorates. Which risk communication principle was most violated?",
   choices: {
@@ -7926,7 +7926,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-029",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health education nonprofit wants to use social media to share information about childhood vaccination schedules. Which approach best aligns with evidence-based digital health communication?",
   choices: {
@@ -7949,7 +7949,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-030",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is conducting motivational interviewing with a patient who is resistant to making dietary changes. The patient says: 'I know I should eat better, but honestly, changing my diet won't make a difference at my age.' Which motivational interviewing response is most appropriate?",
   choices: {
@@ -7974,7 +7974,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-031",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is preparing a fear-appeal message to encourage young adults to get tested for sexually transmitted infections. According to the Extended Parallel Process Model (EPPM), for the fear appeal to motivate protective action rather than defensive avoidance, it must include which combination of elements?",
   choices: {
@@ -7997,7 +7997,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-032",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A county health department wants to increase physical activity among low-income Latino families. Using social marketing's Place element, which strategy is most appropriate?",
   choices: {
@@ -8020,7 +8020,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-033",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is helping a grassroots coalition prepare for a city council vote on a soda tax. The coalition wants to demonstrate broad community support. Which advocacy strategy would most directly influence the council's vote?",
   choices: {
@@ -8045,7 +8045,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-034",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator reviews a health app that claims to help users manage their blood pressure. The app has no citations, no professional review, and was created by an anonymous developer. Which of the following frameworks is most appropriate for evaluating this app's credibility?",
   choices: {
@@ -8068,7 +8068,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-035",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is designing a campaign to reduce binge drinking among college students. Focus groups reveal that students believe binge drinking is the norm on campus. The educator plans to use a social norms message. Which message is most consistent with a social norms approach?",
   choices: {
@@ -8093,7 +8093,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-036",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator conducts a post-campaign evaluation and finds that target audience members correctly recalled the main message but did not change their behavior. This gap is most likely explained by which communication concept?",
   choices: {
@@ -8116,7 +8116,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-037",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is preparing a grant-funded campaign to promote fruit and vegetable consumption in a low-income urban neighborhood. The campaign planning team is debating whether to focus on individual behavior change messages or structural advocacy for a new community grocery store. Which consideration should guide this decision?",
   choices: {
@@ -8141,7 +8141,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-038",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator notices that a colleague consistently uses the phrase 'those people' when referring to clients from a different cultural background. This language pattern is best categorized as an example of which communication concept?",
   choices: {
@@ -8164,7 +8164,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-039",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A public health team is preparing a risk communication campaign about radon exposure in homes. A team member argues for including graphic images of lung cancer patients to increase urgency. Based on risk communication and fear appeal theory, what is the most significant potential problem with this approach?",
   choices: {
@@ -8189,7 +8189,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-040",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A school health educator is asked to describe the difference between interpersonal and mass communication channels. Which comparison is most accurate?",
   choices: {
@@ -8212,7 +8212,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-041",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator develops a campaign targeting African American women for breast cancer screening. To ensure the campaign is culturally tailored, the team plans to use the strategy of 'deep structure' cultural adaptation. Which approach reflects deep structure adaptation?",
   choices: {
@@ -8237,7 +8237,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-042",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator at a community clinic is helping a low-literacy patient understand their new diabetes medication regimen. After explaining, the educator asks the patient: 'Can you tell me, in your own words, how you plan to take this medication?' This technique is called:",
   choices: {
@@ -8260,7 +8260,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-043",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is evaluating two anti-smoking campaigns. Campaign A uses images of diseased lungs with statistics on smoking-related deaths. Campaign B shows healthy, active former smokers explaining how quitting changed their lives. A focus group reveals that the teen audience responds more positively to Campaign B. According to communication theory, which factor most likely explains this finding?",
   choices: {
@@ -8285,7 +8285,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-044",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A community coalition is struggling to recruit low-income residents to its neighborhood health improvement planning committee. Which outreach strategy is most likely to improve participation among this population?",
   choices: {
@@ -8308,7 +8308,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-045",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A school district health educator is asked to communicate results of a student mental health survey to parents. The survey found that 28% of high school students reported symptoms of depression. The educator plans to present this number at a PTA meeting. Which framing strategy would most effectively motivate parental engagement without causing panic?",
   choices: {
@@ -8333,7 +8333,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-046",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is teaching a group of community members to recognize health misinformation online. Which characteristic is MOST reliably associated with health misinformation on social media?",
   choices: {
@@ -8356,7 +8356,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-047",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is running a worksite wellness program and wants to use social marketing to increase participation in biometric screenings. The behavioral objective is: 'Among employees at XYZ Company, participation in the annual biometric screening will increase from 40% to 60% by December 31.' What is the primary value of a behavioral objective stated in this format for social marketing planning?",
   choices: {
@@ -8381,7 +8381,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-048",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health communication researcher analyzes why a well-funded, evidence-based HIV prevention campaign among Black men who have sex with men (MSM) produced no significant behavior change. The campaign used mass media channels and individualistic messages about personal risk reduction. Which analysis most accurately identifies the campaign's fundamental flaw?",
   choices: {
@@ -8406,7 +8406,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-049",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is developing a message about the importance of sleep for a campaign targeting adolescents. Which message is most consistent with principles of effective health communication for this age group?",
   choices: {
@@ -8429,7 +8429,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-050",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is helping a coalition write a policy brief to advocate for paid sick leave legislation. The brief must acknowledge a counterargument from small business owners who claim the policy would harm their bottom line. Which strategy for handling the counterargument is most effective in a policy brief?",
   choices: {
@@ -8454,7 +8454,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-051",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator designs a brochure about hypertension for a primary care clinic. To apply the Fry Readability Formula, what does the educator need to measure?",
   choices: {
@@ -8477,7 +8477,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-052",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health department spokesperson is being interviewed live on local news after a severe E. coli outbreak at a local restaurant. The reporter asks: 'How many people might still get sick?' The spokesperson honestly does not yet know. Which response best demonstrates effective risk communication?",
   choices: {
@@ -8502,7 +8502,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-053",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator teaches community members how to advocate for a local park renovation that will add walking trails. Which action best exemplifies the concept of constituency building?",
   choices: {
@@ -8525,7 +8525,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-054",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A social marketing team is designing an anti-drug campaign for rural middle school students. During audience research, they discover that many students receive most of their health information from trusted adults at their church rather than from school or media. This finding should most directly inform which element of the campaign?",
   choices: {
@@ -8550,7 +8550,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-055",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator reviews a study that found a fear-appeal campaign about skin cancer caused significant attitude change among people with low prior risk but produced defensive avoidance among people with high prior risk. Which communication theory best explains this differential effect?",
   choices: {
@@ -8575,7 +8575,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-056",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator wants to evaluate the quality of a health promotion website before recommending it to patients. Which combination of criteria best reflects evidence-based standards for online health information quality?",
   choices: {
@@ -8598,7 +8598,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-057",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is explaining the social marketing concept of 'competition' to a community health worker. Which example best illustrates this concept in a physical activity promotion campaign?",
   choices: {
@@ -8621,7 +8621,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-058",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A school health educator wants to use interpersonal channels to reach parents of elementary students about childhood obesity prevention. Which approach demonstrates the most effective use of interpersonal communication in this context?",
   choices: {
@@ -8646,7 +8646,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-059",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator reviews a draft campaign targeting South Asian immigrant women for cervical cancer screening. The campaign shows images of South Asian women and uses translated text, but the messaging emphasizes individual autonomy and personal health decisions. Focus groups reveal that the messages do not resonate. What is the most likely explanation?",
   choices: {
@@ -8671,7 +8671,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-060",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is planning a campaign to reduce prescription opioid misuse among adults aged 30 to 50 in a rural community. Which channel combination most effectively reaches this audience?",
   choices: {
@@ -8694,7 +8694,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-061",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A community health educator is facilitating a meeting between a health department and a neighborhood group that has historically distrusted the health system. Halfway through the meeting, a community member says: 'All these programs come and go. Nothing ever changes. Why should we trust you this time?' Which facilitation response is most appropriate?",
   choices: {
@@ -8719,7 +8719,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-062",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is planning a social media strategy for a public health agency. Which practice best supports ethical and effective use of social media for health communication?",
   choices: {
@@ -8742,7 +8742,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-063",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is helping a coalition develop a community health needs assessment (CHNA) to support an advocacy campaign for increased mental health funding. The coalition wants to present the CHNA findings to county commissioners. Which presentation element would most effectively move commissioners from awareness to action?",
   choices: {
@@ -8767,7 +8767,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-064",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "Which of the following best describes the concept of 'encoding' in health communication?",
   choices: {
@@ -8790,7 +8790,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-065",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health department distributes a pandemic public service announcement stating: 'Wear a mask to protect yourself.' Two weeks later, messaging is updated to: 'Wear a mask to protect your family and neighbors.' The change in messaging is best described as a shift from:",
   choices: {
@@ -8815,7 +8815,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-066",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is training community health workers (CHWs) to conduct motivational interviewing (MI) for tobacco cessation. One CHW reports: 'I tried MI but when the client said they weren't ready to quit, I reminded them of all the reasons they should.' Which principle of MI does this represent a violation of?",
   choices: {
@@ -8840,7 +8840,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-067",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is developing a written consent form for a research study. The form is currently written at a 12th-grade reading level for participants who have, on average, an 8th-grade literacy level. To apply plain language principles, which revision should be made first?",
   choices: {
@@ -8863,7 +8863,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-068",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is designing a campaign encouraging employees to participate in a workplace mental health screening program. The product element of the social marketing mix in this context refers to:",
   choices: {
@@ -8888,7 +8888,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-069",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator reviews a community needs assessment showing that Spanish-speaking residents are significantly less likely to attend public health meetings than English-speaking residents. Which structural barrier does this finding most directly suggest needs to be addressed?",
   choices: {
@@ -8911,7 +8911,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-070",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator analyzing the failure of a school-based media literacy program finds that students could correctly identify misleading health claims in assigned exercises but still shared misinformation on social media in their personal lives. This gap most likely reflects which concept?",
   choices: {
@@ -8936,7 +8936,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-071",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A school health educator is developing a parent communication strategy for a new school wellness policy. Which approach best applies the principle of audience segmentation to this communication effort?",
   choices: {
@@ -8959,7 +8959,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-072",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is helping a coalition plan a community forum about a proposed hospital closure. The forum will include community members, hospital administrators, and elected officials. Which facilitation strategy is most important for ensuring the forum produces actionable outcomes?",
   choices: {
@@ -8984,7 +8984,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-073",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is designing a campaign to increase mammography screening rates. The behavioral objective states: 'Forty percent of women aged 40 to 74 in Riverside County who have not had a mammogram in the past two years will schedule a screening appointment within six months of campaign launch.' What is the primary function of including the phrase 'who have not had a mammogram in the past two years'?",
   choices: {
@@ -9007,7 +9007,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-074",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is reviewing the results of a focus group that tested two versions of a sun safety message for outdoor construction workers. Message 1 used the phrase 'skin cancer can kill you' and Message 2 used 'protect your skin so you can stay on the job and provide for your family.' Workers responded much more positively to Message 2. Which principle explains this finding?",
   choices: {
@@ -9032,7 +9032,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-075",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A state health department wants to use social media to counter a viral piece of misinformation claiming that a local water supply is contaminated with cancer-causing chemicals. The misinformation has been shared thousands of times. Which communication strategy is most consistent with the inoculation theory approach to countering health misinformation?",
   choices: {
@@ -9057,7 +9057,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-076",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is planning to deliver a physical activity promotion campaign using multiple media channels. Which principle should guide the decision about how many channels to use?",
   choices: {
@@ -9080,7 +9080,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-077",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health department is launching a communication campaign about childhood lead exposure in an older urban neighborhood. During community engagement, parents express that they feel blamed by messages that focus on household cleaning and maintenance behaviors. Which communication principle should guide the revision of these messages?",
   choices: {
@@ -9105,7 +9105,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-078",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is designing a campaign for adults with type 2 diabetes. Which of the following is an example of message tailoring as distinct from audience segmentation?",
   choices: {
@@ -9128,7 +9128,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-079",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is planning a lung cancer awareness campaign for Appalachian adults, a population with elevated smoking rates and significant cultural mistrust of outside organizations. To maximize campaign credibility and reach, which communication strategy is most appropriate?",
   choices: {
@@ -9153,7 +9153,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-080",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A community health worker is conducting a door-to-door outreach campaign to promote colorectal cancer screening. At one home, a man says: 'I am not interested, thanks.' Which response by the health worker best demonstrates motivational communication principles?",
   choices: {
@@ -9176,7 +9176,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-081",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is conducting a needs assessment to plan a health communication campaign. The team has completed a secondary data review but now needs primary data about the audience's communication preferences. Which data collection method is best suited for this purpose?",
   choices: {
@@ -9201,7 +9201,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-082",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator analyzes data showing that a worksite wellness program using text message reminders increased biometric screening participation by 35% compared to a control group using only email reminders. The educator concludes that text messaging is more effective than email. Which limitation of this conclusion should the educator consider?",
   choices: {
@@ -9226,7 +9226,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-083",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health education organization is creating a video testimonial campaign for smoking cessation featuring real former smokers. According to social cognitive theory, which feature of the video model will most increase its effectiveness for current smokers considering quitting?",
   choices: {
@@ -9249,7 +9249,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-084",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator working with a low-income urban community wants to apply the community organizing principle of 'starting where the people are.' Which action most clearly demonstrates this principle?",
   choices: {
@@ -9274,7 +9274,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-085",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A school health educator conducts a session on evaluating online health information and teaches students the SIFT method. What does the 'I' in SIFT stand for, and which corresponding skill does it develop?",
   choices: {
@@ -9297,7 +9297,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-086",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is planning a planning a physical activity social marketing campaign. The team completes a competitive analysis and finds that most adults cite 'lack of time' as the primary barrier to exercise. According to the social marketing framework, which strategy directly addresses this finding?",
   choices: {
@@ -9322,7 +9322,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-087",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator develops a fact sheet about vaccine safety for a general public audience. Which writing approach best reflects plain language principles?",
   choices: {
@@ -9345,7 +9345,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-088",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health education program uses a community-based participatory research (CBPR) approach for a sexual health campaign. The community advisory board is composed primarily of older community leaders who are uncomfortable discussing sexual topics in public. The health educator is concerned this will result in watered-down messaging that fails to address young adults' actual needs. What is the most appropriate response to this situation?",
   choices: {
@@ -9370,7 +9370,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-089",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A public health agency wants to communicate a new policy requiring mandatory reporting of dog bites by healthcare providers. The primary audience is emergency room physicians. Which communication strategy is most appropriate for this audience?",
   choices: {
@@ -9393,7 +9393,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-090",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is co-facilitating a community coalition meeting with a community partner. During the meeting, the educator notices that the community partner repeatedly speaks over the community members and redirects every agenda item back to the partner's organizational priorities. Which professional action is most appropriate?",
   choices: {
@@ -9418,7 +9418,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-091",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator evaluates a health promotion pamphlet and finds that it uses jargon, long paragraphs, and no visuals. According to the National Action Plan to Improve Health Literacy, which principle does this pamphlet most clearly violate?",
   choices: {
@@ -9441,7 +9441,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-092",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is designing a comprehensive school health communication plan. The plan calls for using different messages for students, parents, teachers, and community members. This approach reflects which communication principle?",
   choices: {
@@ -9466,7 +9466,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-093",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is helping a community advocacy group respond to a city council member who has publicly opposed a smoke-free park ordinance. The council member argues that the ordinance infringes on individual freedoms. Which advocacy strategy most effectively addresses this argument while maintaining policy momentum?",
   choices: {
@@ -9491,7 +9491,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-094",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is reviewing a news story that describes a study finding that coffee drinkers have lower rates of Parkinson's disease. The story headline reads: 'Coffee Proven to Prevent Parkinson's Disease.' Which media literacy skill is most needed to evaluate this headline critically?",
   choices: {
@@ -9514,7 +9514,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-095",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is planning to use a town hall format to engage a Latino community about a proposed neighborhood clinic. The majority of attendees will be monolingual Spanish speakers. Which preparation step is most essential to ensure meaningful participation?",
   choices: {
@@ -9539,7 +9539,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-096",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is evaluating a completed social marketing campaign that increased sunscreen use by 18% in the target population. The original behavioral objective called for a 25% increase. Which conclusion is most appropriate?",
   choices: {
@@ -9564,7 +9564,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-097",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A community health educator is teaching a group of high school students about advocacy. A student asks: 'What is the difference between lobbying and advocacy?' Which response is most accurate?",
   choices: {
@@ -9587,7 +9587,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-098",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is planning a campaign about type 2 diabetes prevention for adults aged 50 to 65 in a diverse urban community. The campaign team is debating whether to use universal messages or culturally tailored messages for different ethnic subgroups. Which argument best supports the use of culturally tailored messages?",
   choices: {
@@ -9612,7 +9612,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-099",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is meeting with a state legislator to advocate for school-based mental health funding. The legislator says: 'Mental health services are a family responsibility, not a government one. Parents should handle this.' Which advocacy response most effectively addresses this objection?",
   choices: {
@@ -9637,7 +9637,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AC-100",
-  domain: "Advocacy and Communication",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is designing a community-level health communication intervention for a neighborhood with high rates of vaccine hesitancy. The community has a history of being the subject of research studies without receiving tangible benefits. The health educator is considering three approaches: (1) a social media campaign with infographics, (2) partnering with trusted local barbershops and salons to train owners as vaccine ambassadors, and (3) a town hall with public health officials presenting vaccine safety data. Which approach is most likely to be effective, and what principle best explains the choice?",
   choices: {
@@ -9662,7 +9662,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-001",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is developing a one-year school wellness program. She plots each major activity, its start date, its end date, and the staff member responsible on a horizontal bar chart. Which project management tool is she using?",
   choices: {
@@ -9685,7 +9685,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-002",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A school-based health education coordinator needs to ensure that a newly funded tobacco prevention program is ready for classroom delivery by September 1. Working backward from that date, she identifies every prerequisite task, assigns a responsible party, and sets completion deadlines. This approach to scheduling is best described as:",
   choices: {
@@ -9708,7 +9708,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-003",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "During the first quarterly review of a community health program, the coordinator discovers that staff recruitment, which was scheduled to be complete by week four, is still only 40% finished in week seven. On a Gantt chart, which term best describes week four in this context?",
   choices: {
@@ -9731,7 +9731,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-004",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is managing a 12-month worksite wellness program. By month six, she has spent 65% of the annual budget. Which action should she take first?",
   choices: {
@@ -9756,7 +9756,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-005",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A grant budget lists the project director's salary at 50% FTE, fringe benefits at 30% of salary, office supplies, and travel costs. The indirect cost rate of 15% is applied to direct personnel costs only. Which category do the office supplies fall under?",
   choices: {
@@ -9779,7 +9779,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-006",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A nonprofit health organization receives a federal grant that allows an indirect cost rate of 20%. The project's total direct costs are $200,000. A community partner offers to contribute $15,000 in office space as a non-cash resource. How should the health educator treat this contribution in the grant budget?",
   choices: {
@@ -9804,7 +9804,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-007",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator submits a budget justification for a school health grant requesting $8,000 for a part-time health educator at 0.4 FTE. The grants officer returns the budget noting that the justification is insufficient. Which revision would best strengthen this line item?",
   choices: {
@@ -9829,7 +9829,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-008",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A district health coordinator reviews two after-school nutrition programs serving the same number of students. Program A costs $120 per student and achieves a 30% improvement in dietary behavior scores. Program B costs $80 per student and achieves a 20% improvement. A funder asks which program is more cost-effective. Which response is most accurate?",
   choices: {
@@ -9852,7 +9852,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-009",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A project coordinator realizes midway through the grant period that a planned curriculum purchase will cost $3,000 more than budgeted, but travel costs are $3,000 under budget. Before reallocating these funds, the coordinator should:",
   choices: {
@@ -9877,7 +9877,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-010",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A school health program director is preparing the annual budget request. She includes the cost of printing health education materials, teacher training stipends, and program evaluation software. She also allocates a share of the building's utility and administrative support costs to the program. The utility and administrative support costs are best classified as:",
   choices: {
@@ -9900,7 +9900,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-011",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator at a community clinic is asked to justify a request for $500 in program budget for incentives (gift cards) to improve participant retention in a diabetes prevention class. The finance director questions whether incentives are an allowable cost. What is the health educator's strongest justification?",
   choices: {
@@ -9925,7 +9925,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-012",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health program planner creates a document that defines the program's long-term goals, describes the population to be served, outlines the program theory, identifies measurable short- and long-term outcomes, and lists the resources and activities needed to achieve those outcomes. This document is best described as a:",
   choices: {
@@ -9948,7 +9948,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-013",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A school district's health coordinator builds a logic model for a new mental health awareness program. She lists 'teacher training workshops' under activities and '80% of students report awareness of school counseling services' under outcomes. A program officer reviewing the model notes a missing component. What is most likely absent?",
   choices: {
@@ -9973,7 +9973,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-014",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator managing a federally funded school nutrition program discovers that the program is consistently meeting its output targets (meals served) but not its outcome targets (improvements in student dietary behavior). Which planning cycle action is most appropriate?",
   choices: {
@@ -9998,7 +9998,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-015",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is asked to develop a six-month implementation timeline for a worksite wellness program. The program must be delivered by a full-time health educator hired specifically for this role. To ensure the timeline is realistic, the first task the educator should complete is:",
   choices: {
@@ -10021,7 +10021,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-016",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A school health program director notices that after each academic year, program knowledge and activities tend to fade because they depend on a single grant-funded health educator position. To address this structural vulnerability, the most appropriate long-term strategy is to:",
   choices: {
@@ -10046,7 +10046,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-017",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A nonprofit health organization uses the PDSA cycle to improve its diabetes self-management education program. After completing a small-scale test of a new session format, the team reviews participant feedback and attendance data. Which phase of the PDSA cycle does this review represent?",
   choices: {
@@ -10069,7 +10069,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-018",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A community health center uses continuous quality improvement (CQI) to address low rates of follow-up appointments among hypertension patients. After three PDSA cycles testing different reminder strategies, telephone reminders show the strongest effect. The team decides to expand telephone reminders to all hypertension patients. This decision corresponds to which PDSA phase?",
   choices: {
@@ -10094,7 +10094,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-019",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A school health coordinator wants to assess whether the district's asthma management program is meeting its service delivery standards. She reviews documentation of completed asthma action plans, nurse visit logs, and inhaler storage compliance rates. This review is an example of:",
   choices: {
@@ -10117,7 +10117,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-020",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A worksite wellness program director receives pressure from senior management to show that the program reduces healthcare costs. The most defensible approach to demonstrating cost impact is to:",
   choices: {
@@ -10142,7 +10142,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-021",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health education program manager notices that several staff members consistently complete tasks late, miss check-in meetings, and express confusion about their responsibilities. The most likely root cause of this pattern is:",
   choices: {
@@ -10165,7 +10165,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-022",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A community health organization is hiring a bilingual health educator for a Latino outreach program. During the interview process, the hiring committee asks only bilingual candidates to complete an additional written language assessment. A colleague raises concerns about this practice. The concern is most likely based on:",
   choices: {
@@ -10190,7 +10190,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-023",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A program director conducts annual performance reviews for her health education staff. She notices that she consistently rates her longest-tenured staff member more favorably than newer staff with objectively similar performance data. This evaluation error is best described as:",
   choices: {
@@ -10213,7 +10213,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-024",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator supervises three community outreach workers. One worker is new, one is experienced but recently returned from leave, and one is a top performer who functions independently. To be most effective, the supervisor should:",
   choices: {
@@ -10238,7 +10238,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-025",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A nonprofit health organization's board is considering eliminating the staff development budget to reduce costs during a funding shortfall. The program director objects. Which argument is most likely to persuade the board to maintain the investment?",
   choices: {
@@ -10263,7 +10263,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-026",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator reviews a Request for Proposals (RFP) from a state health department. The RFP requires a project abstract, a needs statement with supporting data, a program description linked to a logic model, an evaluation plan with measurable objectives, a budget with narrative, and an organizational capacity statement. Which section establishes that the applying organization can successfully manage the project?",
   choices: {
@@ -10286,7 +10286,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-027",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is writing a grant proposal for a school-based stress management program. The needs section states that 42% of students at the target school report high stress levels, but the program officer asks for additional evidence. What type of data would most strengthen the needs statement?",
   choices: {
@@ -10311,7 +10311,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-028",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A grant application's logic model shows community health workers (inputs) conducting door-to-door outreach visits (activities) leading to increased cancer screening rates in the target neighborhood (long-term outcome). A reviewer notes that the model is missing the link between short-term outcomes and the long-term outcome. Which short-term outcome best completes this logic model?",
   choices: {
@@ -10336,7 +10336,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-029",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health education coalition receives a three-year federal grant. The funder requires a sustainability plan as part of the application. The written plan identifies three funding sources the coalition will pursue after the grant ends: a county health department allocation, a local foundation grant, and a hospital community benefit contribution. A reviewer rates the sustainability plan as weak. The most likely reason is:",
   choices: {
@@ -10361,7 +10361,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-030",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A community health organization submits a grant application to a private foundation. The funder responds that the application does not meet their funding priorities and declines to review it further. The health educator should have avoided this outcome by:",
   choices: {
@@ -10384,7 +10384,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-031",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health program manager is recruiting volunteers for a community asthma education campaign. To ensure a sufficient volunteer pool, the first step in the recruitment process should be:",
   choices: {
@@ -10407,7 +10407,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-032",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator coordinates 25 volunteers for a weekend health fair. After the event, only 8 of the 25 volunteers express willingness to participate in future events. Which factor most commonly explains low volunteer retention after a single event?",
   choices: {
@@ -10432,7 +10432,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-033",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health education program manager wants to recognize volunteers in ways that are meaningful and motivating without using a financial budget. Which strategy is most likely to be effective for most volunteers?",
   choices: {
@@ -10455,7 +10455,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-034",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A long-term volunteer for a community health program begins showing signs of burnout: declining attendance, shorter interactions with participants, and expressions of frustration. The volunteer coordinator's most appropriate first response is to:",
   choices: {
@@ -10480,7 +10480,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-035",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is developing an orientation program for new volunteers at a community health center. The most essential component to include is:",
   choices: {
@@ -10503,7 +10503,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-036",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health education coalition is experiencing conflict between two member organizations over the allocation of program responsibilities. One organization believes it should lead all community outreach activities because it has more staff capacity. The other believes responsibilities should be equally shared regardless of capacity. The coalition coordinator's most appropriate action is to:",
   choices: {
@@ -10528,7 +10528,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-037",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A school district and a local hospital are formalizing their partnership to deliver a school-based vision screening program. The document they are preparing specifies the roles of each organization, the resources each will contribute, data sharing agreements, and procedures for resolving disputes. This document is best described as a:",
   choices: {
@@ -10551,7 +10551,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-038",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is forming a new community coalition to address childhood obesity. She has representatives from the school district, the parks and recreation department, a pediatric clinic, a grocery store chain, and a faith-based organization. During the first meeting, she should prioritize:",
   choices: {
@@ -10576,7 +10576,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-039",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A coalition member organization consistently fails to complete assigned tasks and misses coalition meetings. The coalition coordinator has spoken informally with the organization's representative twice without improvement. The most appropriate next step is to:",
   choices: {
@@ -10599,7 +10599,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-040",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is helping a community coalition evaluate its internal functioning. She uses a tool that assesses shared mission, communication quality, decision-making processes, and member engagement. This type of evaluation is best described as:",
   choices: {
@@ -10624,7 +10624,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-041",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A government-funded school health program must comply with federal reporting requirements, follow state health department guidelines, and operate within the school district's administrative structure. This program most likely operates under which organizational structure?",
   choices: {
@@ -10647,7 +10647,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-042",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A community health educator works for a 501(c)(3) nonprofit organization that delivers diabetes prevention programs. Compared to a government-run program, a key operational difference is that the nonprofit:",
   choices: {
@@ -10672,7 +10672,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-043",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A school district employs a certified health educator to coordinate the Coordinated School Health (CSH) model across eight schools. This position is housed within the district's central office rather than at individual schools. What is the primary advantage of this organizational placement?",
   choices: {
@@ -10695,7 +10695,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-044",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health program that has relied on a single foundation grant for five years learns that the funder is shifting its priorities. To diversify funding sources, the most strategic first step is to:",
   choices: {
@@ -10720,7 +10720,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-045",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A school health coordinator wants to institutionalize the district's physical activity promotion program so it survives staff and administrative turnover. Which combination of strategies best achieves institutionalization?",
   choices: {
@@ -10745,7 +10745,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-046",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is planning a community health fair in a public park. To protect the organization against liability if a participant is injured during a blood pressure screening, she should:",
   choices: {
@@ -10768,7 +10768,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-047",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A school health program director is developing a crisis response plan for the school. The plan should include all of the following EXCEPT:",
   choices: {
@@ -10793,7 +10793,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-048",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator at a community clinic receives a call from a researcher asking for the names and contact information of patients enrolled in a diabetes prevention program. The researcher says the data are needed for a study that will benefit the community. The health educator should:",
   choices: {
@@ -10816,7 +10816,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-049",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A school nurse notices that a 14-year-old student has unexplained bruising on her arms and appears withdrawn. During a private conversation, the student tells the nurse that her stepfather hurts her. Under which legal obligation must the nurse act?",
   choices: {
@@ -10841,7 +10841,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-050",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator working at a high school wants to share a student's HIV status with the student's classroom teacher so the teacher can be sensitive to absences and fatigue. The student has not provided consent for this disclosure. The educator should:",
   choices: {
@@ -10866,7 +10866,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-051",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health education department head is preparing to transition the department from paper-based record-keeping to an electronic health information system. Several long-tenured staff members express resistance to the change. According to Lewin's Change Management Model, the first phase the leader must address is:",
   choices: {
@@ -10889,7 +10889,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-052",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health program director consistently makes all major decisions without input from staff, sets performance expectations without discussion, and corrects errors through written reprimands. According to leadership theory, this style is best described as:",
   choices: {
@@ -10914,7 +10914,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-053",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health education team is demoralized after losing a major grant. The program director responds by holding a team meeting to reaffirm the program's mission, acknowledge the team's contributions, articulate a compelling vision for the program's future, and outline a concrete plan for diversifying funding. This leadership approach is most consistent with:",
   choices: {
@@ -10939,7 +10939,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-054",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is promoted to supervise a team of four experienced colleagues, all of whom know the programs better than she does. She is worried about establishing authority while maintaining collegial relationships. Which supervisory approach is most appropriate for this situation?",
   choices: {
@@ -10964,7 +10964,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-055",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health program manager notices that one of her staff members, a strong performer, has recently become disengaged: completing tasks adequately but showing no initiative and declining optional team activities. According to Herzberg's Two-Factor Theory, the most likely explanation is:",
   choices: {
@@ -10987,7 +10987,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-056",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health program director is planning a major reorganization of program delivery that will require staff to take on new responsibilities and learn new skills. To minimize resistance and maximize successful adoption, the director should:",
   choices: {
@@ -11012,7 +11012,7 @@ const originalQuestions: Question[] = [
 },
 {
     id: "AM-057",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "intermediate",
     stem: "A school health coordinator implements a new mental health and wellness curriculum across several classrooms. To determine whether the curriculum is being delivered as designed (for example, required lessons taught and key skills practiced), the coordinator should prioritize which type of monitoring?",
     choices: {
@@ -11037,7 +11037,7 @@ const originalQuestions: Question[] = [
   },
 {
   id: "AM-058",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator managing a federally funded obesity prevention program must document that the program meets federal performance standards for quality and accountability. Which of the following actions best demonstrates commitment to quality assurance?",
   choices: {
@@ -11062,7 +11062,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-059",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health clinic's CQI team identifies a gap: only 55% of patients with hypertension are receiving follow-up calls within 48 hours of a high blood pressure reading. The team decides to test a new reminder protocol. According to the PDSA framework, what should be done before any test of change?",
   choices: {
@@ -11085,7 +11085,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-060",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A school-based health center implements a new patient intake process and evaluates it using three successive PDSA cycles. Each cycle produces modest improvement, but the overall follow-up rate remains below the 80% target after all three cycles. The quality improvement team's most appropriate next step is to:",
   choices: {
@@ -11110,7 +11110,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-061",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health program experiences a rapid and unexpected loss of 40% of its funding. The program director must manage the organization through the crisis. The first action she should take is:",
   choices: {
@@ -11133,7 +11133,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-062",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A community health organization implements a new electronic health record system. Two months into implementation, frontline staff report that the system is slowing patient intake and causing data entry errors. The program director's most appropriate response is to:",
   choices: {
@@ -11158,7 +11158,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-063",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A nonprofit health organization's executive director learns that a major funder has decided not to renew the organization's largest grant. The executive director has six months before the grant ends. The most important sustainability action to take during this period is:",
   choices: {
@@ -11181,7 +11181,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-064",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A school health coordinator is building community partnerships to support a new teen mental health initiative. A local mental health clinic offers to provide free counseling referrals to students, but only if the school shares a monthly list of students who receive mental health services from the school nurse. The coordinator should:",
   choices: {
@@ -11206,7 +11206,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-065",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A student at a public high school reports to the school health educator that she is experiencing sexual harassment from a coach. The educator's first obligation is to:",
   choices: {
@@ -11229,7 +11229,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-066",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator at a public school discovers that a colleague is sharing students' mental health service records with parents of other students, citing 'community concern.' The health educator's most appropriate response is to:",
   choices: {
@@ -11254,7 +11254,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-067",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator at a community clinic wants to send appointment reminders by text message to patients enrolled in a chronic disease management program. Before implementing this practice, the most important step is to:",
   choices: {
@@ -11277,7 +11277,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-068",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A worksite wellness coordinator proposes offering employees financial incentives (up to $500 off their insurance premium) for completing a health risk appraisal that includes biometric screening. A legal colleague raises a concern. The concern most likely relates to:",
   choices: {
@@ -11302,7 +11302,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-069",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health education nonprofit is expanding its after-school program by hiring two part-time program assistants. Both positions will work 18 hours per week. The hiring manager learns that the organization has not completed background checks for any staff in the past three years. Before placing any new hires in direct contact with minors, the organization must:",
   choices: {
@@ -11325,7 +11325,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-070",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A school district is updating its coordinated school health program policies. A health educator advocates for including a policy that requires all schools to designate a staff member responsible for coordinating health services. This type of policy is best described as an example of:",
   choices: {
@@ -11350,7 +11350,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-071",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health program director is concerned that the organization's HIV testing program may be exposing the clinic to liability if clients' positive results are inadvertently disclosed. The most comprehensive risk management approach is to:",
   choices: {
@@ -11375,7 +11375,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-072",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A community health center is reviewing its incident reporting system. The coordinator finds that near-miss events (situations where harm almost occurred but was prevented) are rarely reported. The most likely reason is:",
   choices: {
@@ -11398,7 +11398,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-073",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is asked to compare two supervision models for a new community health worker program. In Model 1, all supervisory functions are performed by one designated supervisor. In Model 2, supervisory functions are shared between a clinical supervisor (for technical skills) and an administrative supervisor (for administrative compliance). Which statement most accurately describes Model 2?",
   choices: {
@@ -11423,7 +11423,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-074",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health program receives an anonymous complaint through the organization's complaint hotline alleging that a staff member is inappropriately accessing client records without a legitimate program need. The first step the program director should take is:",
   choices: {
@@ -11446,7 +11446,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-075",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health program director is reviewing job descriptions for annual updates. She realizes that the current community health worker job description has not been updated in five years and no longer reflects the actual duties the position performs. The most significant risk of maintaining an outdated job description is:",
   choices: {
@@ -11471,7 +11471,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-076",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator manages a team that includes both enthusiastic new hires and experienced staff members who feel overlooked for advancement opportunities. Which leadership approach best addresses both groups simultaneously?",
   choices: {
@@ -11494,7 +11494,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-077",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A program evaluation finds that a community health center's diabetes self-management education program has high participant satisfaction (92%) but low completion rates (38%). The quality improvement team should treat this finding as:",
   choices: {
@@ -11519,7 +11519,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-078",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health program director asks her staff to complete a formal self-evaluation before their annual performance review. The primary purpose of having staff complete a self-evaluation is to:",
   choices: {
@@ -11542,7 +11542,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-079",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is the sole staff member managing a youth tobacco prevention program. She is leaving the organization in six weeks. Her supervisor asks her to create a transition plan. Which elements are most critical to include?",
   choices: {
@@ -11567,7 +11567,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-080",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A state health department conducts a site visit of a community health center that receives state funding for a maternal health program. The site visitor reviews program documentation, observes service delivery, and interviews staff and clients. This type of oversight is best described as:",
   choices: {
@@ -11592,7 +11592,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-081",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health program manager distinguishes between process objectives and outcome objectives when writing a grant proposal. Which statement correctly describes the difference?",
   choices: {
@@ -11615,7 +11615,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-082",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is completing a grant final report for a two-year physical activity program. The program delivered all planned activities and met all output targets, but the primary outcome (30-minute increase in weekly moderate physical activity) was not achieved. In the final report, the educator should:",
   choices: {
@@ -11640,7 +11640,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-083",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator reviews a job posting for a 'Program Manager, School Health Services.' The posting requires a master's degree, three years of program management experience, and certification in health education. The posting also asks for skills in 'budget management, stakeholder communication, and continuous quality improvement.' These skill requirements primarily reflect which competency area?",
   choices: {
@@ -11663,7 +11663,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-084",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator's organization is losing a key partnership with a hospital system that provided free meeting space, supplies, and physician referrals. The partnership ends because the hospital has merged with a larger system and is restructuring its community benefit programs. The most strategic response is to:",
   choices: {
@@ -11688,7 +11688,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-085",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is facilitating a strategic planning process for a community health center. The planning team has completed a SWOT analysis. The next step in the strategic planning process is to:",
   choices: {
@@ -11711,7 +11711,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-086",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health program coordinator is preparing a comprehensive annual program report for the organization's board of directors. In addition to accomplishments and outcome data, the most important element to include for governance purposes is:",
   choices: {
@@ -11736,7 +11736,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-087",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator at a federally qualified health center (FQHC) wants to understand whether her asthma education program is reaching patients equitably across demographic groups. The most appropriate tool for this analysis is:",
   choices: {
@@ -11759,7 +11759,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-088",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A community health nonprofit has been operating for eight years using the same organizational chart. A new executive director joins and identifies that several staff members regularly perform functions not reflected in their official job titles or lines of authority. The most appropriate administrative response is to:",
   choices: {
@@ -11784,7 +11784,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-089",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A school district receives a federal Safe Schools/Healthy Students grant. The grant officer informs the coordinator that the district may not use grant funds for activities that are part of the district's 'regular and customary' operations, since those must be funded with local resources. This restriction is best described as:",
   choices: {
@@ -11809,7 +11809,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-090",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator wants to compare a coalition-based approach to a single-organization approach for delivering a community diabetes prevention program. The primary advantage of the coalition approach is:",
   choices: {
@@ -11832,7 +11832,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-091",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is the chair of a community coalition that includes representatives from twelve organizations. Over the past year, the coalition has expanded its scope, added new members, and increased its budget. The chair is concerned about maintaining clear governance. The most important governance adaptation for a growing coalition is to:",
   choices: {
@@ -11857,7 +11857,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-092",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A public health program coordinator is asked to create a two-year program implementation timeline. She identifies the following tasks: hire staff (8 weeks), train staff (4 weeks), recruit participants (6 weeks), deliver program (ongoing), and evaluate outcomes (final quarter). Which task cannot begin until another task is fully complete?",
   choices: {
@@ -11880,7 +11880,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-093",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator facilitating a new employee orientation wants to ensure new hires understand the organization's commitment to cultural humility. Beyond distributing a policy statement, the most effective orientation approach is to:",
   choices: {
@@ -11905,7 +11905,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-094",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health program serves a population that includes undocumented immigrants. A local law enforcement agency contacts the program coordinator and requests a list of program participants and their addresses. The coordinator should:",
   choices: {
@@ -11930,7 +11930,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-095",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health educator is developing a program budget for a school-based oral health program. She includes the cost of two part-time dental hygienists (personnel), dental supplies (materials), and mileage reimbursements for site visits (travel). She also adds 15% of direct personnel costs for organizational overhead. Which line item represents the indirect cost rate?",
   choices: {
@@ -11953,7 +11953,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-096",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health education program director is comparing two staff training approaches. Approach A uses a one-time, full-day training workshop. Approach B uses four shorter monthly training sessions with practice exercises and supervisor feedback between sessions. For developing complex skills such as motivational interviewing, Approach B is preferred primarily because:",
   choices: {
@@ -11978,7 +11978,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-097",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator discovers that a co-worker is billing grant funds for work the co-worker did not perform. The health educator is unsure how to proceed because she respects the co-worker and does not want to damage the relationship. The most appropriate course of action is to:",
   choices: {
@@ -12003,7 +12003,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-098",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health program director wants to strengthen the program's financial sustainability without increasing dependence on grants. Which revenue strategy is most consistent with a nonprofit health education organization's mission and legal status?",
   choices: {
@@ -12028,7 +12028,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-099",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "intermediate",
   stem: "A health program coordinator receives a formal complaint from a program participant alleging that a staff member behaved rudely and discouraged the participant from asking questions during a diabetes class. The coordinator's first step should be to:",
   choices: {
@@ -12051,7 +12051,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "AM-100",
-  domain: "Administration and Management",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator serves on the steering committee of a community coalition addressing youth vaping. At a meeting, a coalition member from a local vape shop offers to fund the coalition's next community event in exchange for logo placement on all materials. The health educator should advocate for:",
   choices: {
@@ -12076,7 +12076,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-001",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A county health department reviews census data showing that 38% of residents live below the federal poverty level, 22% lack access to reliable transportation, and the nearest full-service grocery store is 14 miles away. A health educator uses this information to design a chronic disease prevention program. Which framework most directly guides the health educator's use of this type of data?",
   choices: {
@@ -12099,7 +12099,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-002",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A school health educator notices that students from low-income households are significantly more likely to miss school due to untreated dental pain than their higher-income peers. The educator advocates for an on-site dental clinic. Which social determinant of health is most directly being addressed by this intervention?",
   choices: {
@@ -12122,7 +12122,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-003",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is designing a program to reduce childhood asthma rates in an urban neighborhood. Data show elevated rates of asthma near a highway corridor, with the highest rates among children in the lowest-income census tracts. The educator wants to address the root cause of the disparity rather than only its symptoms. Which action is most aligned with this goal?",
   choices: {
@@ -12147,7 +12147,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-004",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator explains to a community coalition that health disparities differ from health inequities. Which statement best captures this distinction?",
   choices: {
@@ -12170,7 +12170,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-005",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A state health agency distributes diabetes prevention program slots equally across all counties, giving each county the same number of slots regardless of diabetes prevalence or population size. A health educator argues this approach promotes equality but not equity. What change would shift the distribution toward equity?",
   choices: {
@@ -12195,7 +12195,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-006",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "During a community health fair, a health educator explains the difference between incidence and prevalence to a group of concerned residents. Which scenario correctly illustrates prevalence?",
   choices: {
@@ -12218,7 +12218,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-007",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A county reports that the prevalence of hypertension among adults aged 40 to 59 increased from 28% to 34% over a 10-year period. A health analyst notes that incidence rates for new hypertension diagnoses actually declined slightly during the same period. Which explanation is most consistent with both findings?",
   choices: {
@@ -12243,7 +12243,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-008",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A local health department calculates that the mortality rate from cardiovascular disease in its county is 187 per 100,000 population per year. A neighboring county reports 143 per 100,000. A health educator wants to make a valid comparison between the two counties. Which factor must be accounted for before concluding that the local county has a higher true risk?",
   choices: {
@@ -12266,7 +12266,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-009",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator reviews data showing that the relative risk of developing lung cancer for smokers compared to non-smokers is 20.0, while the relative risk of developing heart disease for smokers compared to non-smokers is 2.0. A policy maker argues that lung cancer should be the primary target for tobacco control efforts because the relative risk is much higher. Which counterargument is most epidemiologically sound?",
   choices: {
@@ -12291,7 +12291,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-010",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "Which term describes the proportion of a population at risk that develops a disease over a specified time period?",
   choices: {
@@ -12314,7 +12314,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-011",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator working at a community clinic notices that patients with less than a high school education are three times more likely to be readmitted to the hospital within 30 days of discharge for a chronic condition than patients with a college degree. Which upstream intervention would most directly target the social determinant driving this disparity?",
   choices: {
@@ -12339,7 +12339,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-012",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is presenting community data showing that the neighborhood with the highest rate of diet-related disease also has the fewest supermarkets and the highest concentration of fast-food outlets. Which concept best describes this structural feature of the community?",
   choices: {
@@ -12362,7 +12362,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-013",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health equity researcher presents data showing that Black women in the United States experience maternal mortality rates approximately three times higher than white women, even after controlling for income, education, and insurance status. A health educator is asked to explain what this finding suggests. Which interpretation is most accurate?",
   choices: {
@@ -12387,7 +12387,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-014",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A school health educator wants to assess whether students who walk to school are less likely to be overweight than students who are driven. The educator collects data on transportation mode and BMI for all students at one point in time. Which type of epidemiological study design is this?",
   choices: {
@@ -12410,7 +12410,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-015",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "Researchers want to determine whether exposure to secondhand smoke in early childhood causes asthma by age 10. They enroll 2,000 newborns, document household smoking status at enrollment, and follow the children for 10 years. Which study design is this, and what is its key advantage over a case-control study for this research question?",
   choices: {
@@ -12435,7 +12435,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-016",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is reviewing a case-control study that found an odds ratio of 3.4 (95% CI: 1.8, 6.2) for the association between consuming unpasteurized dairy products and developing a foodborne illness. Which statement is the most accurate interpretation of this finding?",
   choices: {
@@ -12460,7 +12460,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-017",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A researcher uses county-level data to show that counties with higher rates of fast-food restaurant density have higher rates of obesity. She concludes that eating at fast-food restaurants causes obesity. A health educator reviewing the study identifies a critical flaw. What is it?",
   choices: {
@@ -12485,7 +12485,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-018",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is explaining morbidity to a community group. Which example best illustrates morbidity rather than mortality?",
   choices: {
@@ -12508,7 +12508,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-019",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A school nurse reports that 45 out of 600 students developed influenza-like illness during a one-week period in January. The school health educator is asked to calculate the attack rate for the outbreak. What is the attack rate?",
   choices: {
@@ -12533,7 +12533,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-020",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A community health educator wants to understand what proportion of households in a zip code currently lack safe, stable housing. Which type of measure is most appropriate for this purpose?",
   choices: {
@@ -12556,7 +12556,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-021",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator presenting at a community meeting explains that rates of childhood obesity differ substantially by neighborhood. She shows a map where obesity rates are highest in neighborhoods with lower median incomes, limited park access, and greater food swamp density. Which concept most comprehensively explains this geographic pattern?",
   choices: {
@@ -12581,7 +12581,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-022",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator explains to a city council that transportation barriers are associated with worse health outcomes for low-income residents. Which mechanism most directly links lack of transportation to poor health outcomes?",
   choices: {
@@ -12604,7 +12604,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-023",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health equity analyst finds that a city's predominantly Latino neighborhood has a 40% higher rate of emergency department visits for uncontrolled asthma compared to a predominantly white neighborhood with similar income levels. A health educator is asked to propose the most likely explanation and a targeted intervention. Which response demonstrates the best professional judgment?",
   choices: {
@@ -12629,7 +12629,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-024",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator compares two neighborhoods. Neighborhood A has a high rate of violent crime, while Neighborhood B has low rates. Residents of Neighborhood A report significantly lower rates of outdoor physical activity. Which social determinant does this scenario illustrate?",
   choices: {
@@ -12652,7 +12652,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-025",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator reviewing county data finds that the county with the highest median household income also has the lowest life expectancy among the state's counties. Which explanation is most likely consistent with this finding?",
   choices: {
@@ -12677,7 +12677,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-026",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A state health department wants to identify the best study design for investigating whether long-term exposure to ambient air pollution increases the risk of developing lung cancer over a 20-year period. The department has access to a large occupational cohort with detailed exposure records. Which study design is most appropriate?",
   choices: {
@@ -12700,7 +12700,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-027",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A case-control study is conducted to evaluate risk factors for a rare neurological disease affecting 2 per 100,000 people annually. The study finds that 60% of cases reported regular pesticide use, compared to 30% of controls, producing an odds ratio of 3.5. A health educator is asked why a cohort study was not used. Which answer is most accurate?",
   choices: {
@@ -12725,7 +12725,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-028",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "The Youth Risk Behavior Surveillance System (YRBSS) is a key tool used by health educators and public health agencies. Which statement best describes the primary purpose of the YRBSS?",
   choices: {
@@ -12748,7 +12748,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-029",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is using Behavioral Risk Factor Surveillance System (BRFSS) data to estimate the prevalence of physical inactivity in her state. A colleague warns that the BRFSS data may not accurately reflect the true prevalence. Which is the most significant limitation of BRFSS data for this purpose?",
   choices: {
@@ -12773,7 +12773,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-030",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A local health department epidemiologist notes that the BRFSS and the YRBSS both provide data on tobacco use, but the findings cannot be directly compared. Which factor most limits direct comparison between these two data sets?",
   choices: {
@@ -12798,7 +12798,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-031",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "Vital statistics data, collected by state health departments and compiled nationally by CDC, are a fundamental source for public health surveillance. Which data are included in vital statistics?",
   choices: {
@@ -12821,7 +12821,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-032",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator wants to identify the leading causes of death in her county and compare them to state and national benchmarks over the past five years. Which data source is most appropriate for this analysis?",
   choices: {
@@ -12846,7 +12846,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-033",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "Which of the following best describes the role of local health departments in the United States public health infrastructure?",
   choices: {
@@ -12869,7 +12869,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-034",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is reviewing the Ten Essential Public Health Services framework. The department has recently strengthened its community health assessment process and updated its community health improvement plan. Which essential service does this activity best reflect?",
   choices: {
@@ -12894,7 +12894,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-035",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is explaining the difference between the roles of the CDC and a state health department. Which statement most accurately characterizes this division of responsibility?",
   choices: {
@@ -12917,7 +12917,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-036",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A county health department is struggling with limited resources and competing priorities. The health officer asks the health education team to identify which essential public health service, if underfunded, would most severely undermine the entire public health system's capacity. Which essential service most directly supports all other services?",
   choices: {
@@ -12942,7 +12942,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-037",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "The Mobilizing for Action through Planning and Partnerships (MAPP) framework is used by communities to improve population health. Which of the following correctly identifies the four MAPP assessments?",
   choices: {
@@ -12965,7 +12965,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-038",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A community coalition has completed a MAPP process and produced a Community Health Improvement Plan (CHIP). Six months later, a new grant opportunity becomes available. The health educator recommends using the CHIP to guide the grant application. What is the primary reason this is best practice?",
   choices: {
@@ -12990,7 +12990,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-039",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "The Affordable Care Act requires nonprofit hospitals to conduct a Community Health Needs Assessment (CHNA) every three years. A health educator is asked to distinguish the CHNA from the MAPP process. Which distinction is most accurate?",
   choices: {
@@ -13013,7 +13013,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-040",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is conducting a community health assessment and wants to ensure the process captures the perspectives of community members who are most affected by health disparities, not just agency staff and health system representatives. Which approach best achieves this goal?",
   choices: {
@@ -13038,7 +13038,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-041",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is describing the built environment's effect on health to a neighborhood planning committee. Which example best illustrates how the built environment directly affects health outcomes?",
   choices: {
@@ -13061,7 +13061,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-042",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "Environmental justice holds that all people have the right to a clean, safe environment regardless of race, income, or national origin. A health educator finds that a low-income Latino community is located adjacent to three industrial facilities, a major freight corridor, and a sewage treatment plant. Residents report high rates of respiratory illness. Which concept does this situation most directly illustrate?",
   choices: {
@@ -13086,7 +13086,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-043",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A state agency is conducting an exposure assessment to determine whether residents living near a contaminated industrial site face elevated health risks. Which step should occur first in this process?",
   choices: {
@@ -13111,7 +13111,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-044",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A school nurse reports an unusual cluster of gastrointestinal illness among students who ate in the cafeteria over a two-day period. The principal asks the school health educator what the first step in investigating this potential outbreak should be. What is the correct answer?",
   choices: {
@@ -13134,7 +13134,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-045",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "During an outbreak investigation at a school, the health team creates an epidemic curve (epi curve) showing a sharp peak of cases over 12 to 24 hours followed by a rapid decline. Which type of outbreak does this epi curve pattern most suggest?",
   choices: {
@@ -13159,7 +13159,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-046",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is explaining the chain of infection to a community group during a respiratory illness season. She emphasizes that the most efficient way to break the chain and prevent transmission is not always the same step for every pathogen. For a disease with a long infectious period and asymptomatic transmission, which link in the chain is most important to target?",
   choices: {
@@ -13184,7 +13184,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-047",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "During contact tracing for a confirmed tuberculosis case, a health department worker identifies 14 individuals who had prolonged close contact with the index case. What is the primary purpose of contact tracing in this situation?",
   choices: {
@@ -13207,7 +13207,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-048",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A school district reports three confirmed cases of whooping cough (pertussis) among students in one elementary school. The health educator is asked to advise on school-based response. Which action reflects the most appropriate immediate public health response?",
   choices: {
@@ -13232,7 +13232,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-049",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator reviews the six links in the chain of infection. She explains to nursing students that the 'reservoir' in the chain refers to which of the following?",
   choices: {
@@ -13255,7 +13255,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-050",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A city health department investigates a cluster of Legionnaires' disease cases near a large hotel complex. Fifteen cases are identified over three weeks, all with onset dates within a narrow time frame. The epidemiologist wants to determine the most likely source. Which investigation step would most directly identify the environmental source?",
   choices: {
@@ -13280,7 +13280,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-051",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A worksite health promotion coordinator wants to reduce new cases of type 2 diabetes among employees who are currently at high risk due to prediabetes and obesity. The coordinator implements a structured lifestyle change program based on the Diabetes Prevention Program. Which level of prevention does this program represent?",
   choices: {
@@ -13303,7 +13303,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-052",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A community health educator provides mammography screening referrals to uninsured women aged 50 to 74 at a health fair. Which level of prevention does this activity represent?",
   choices: {
@@ -13326,7 +13326,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-053",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A hospital-based cardiac rehabilitation program enrolls patients who have recently had a myocardial infarction. The program provides supervised exercise, dietary counseling, and medication management to reduce the risk of another cardiac event. Which level of prevention does this program exemplify?",
   choices: {
@@ -13351,7 +13351,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-054",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is advising a community on prioritizing cancer screening programs. The community has limited funding and must choose between two programs. Program A screens for a cancer with a 95% five-year survival rate when detected early versus 15% when detected late. Program B screens for a cancer with a 72% five-year survival rate when detected early versus 68% when detected late. Which screening program should be prioritized, and why?",
   choices: {
@@ -13376,7 +13376,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-055",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator explains that colorectal cancer screening guidelines recommend colonoscopy starting at age 45 for average-risk individuals. A patient asks why they need to be screened if they feel perfectly healthy. Which explanation best reflects the purpose of secondary prevention?",
   choices: {
@@ -13399,7 +13399,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-056",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator evaluates two community programs aimed at reducing hypertension-related stroke. Program 1 provides free blood pressure screenings and refers detected cases to a physician. Program 2 teaches community members how to reduce sodium intake and increase physical activity. Which levels of prevention do Programs 1 and 2 represent, respectively?",
   choices: {
@@ -13424,7 +13424,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-057",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "The Healthy People framework is released by which federal entity, and approximately how often is a new edition published?",
   choices: {
@@ -13447,7 +13447,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-058",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "Healthy People 2030 establishes two types of objectives: core objectives and developmental/research objectives. A health educator is explaining the difference to a state planning committee. Which statement accurately describes a developmental objective?",
   choices: {
@@ -13472,7 +13472,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-059",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is reviewing Healthy People 2030's leading health indicators (LHIs). She notes that the LHIs represent a small subset of all Healthy People 2030 objectives. What criteria determine which objectives become leading health indicators?",
   choices: {
@@ -13497,7 +13497,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-060",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator working at a state health department is asked to identify a Healthy People 2030 objective most relevant to addressing cardiovascular disease disparities in a rural county with limited health care access. Which objective would be most appropriate to anchor the health educator's program planning?",
   choices: {
@@ -13522,7 +13522,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-061",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "Which Healthy People 2030 leading health indicator addresses the health risks associated with poverty and economic instability?",
   choices: {
@@ -13545,7 +13545,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-062",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A community health team is reviewing Healthy People 2030 objectives to set local targets. The team notes that Healthy People 2030 uses a data-driven benchmark approach to set targets. Which method does Healthy People 2030 use to establish baseline targets?",
   choices: {
@@ -13568,7 +13568,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-063",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator employed by a local emergency management agency is preparing a community resilience plan for a region prone to flooding. Which role is most appropriate for the health educator in this emergency preparedness context?",
   choices: {
@@ -13593,7 +13593,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-064",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A county health department is creating a public health emergency preparedness plan. The planning team asks the health educator to identify which population groups require special consideration in the plan. Which principle guides this identification?",
   choices: {
@@ -13618,7 +13618,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-065",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "Following a hurricane, a health educator is deployed to a community shelter housing 400 displaced residents. Many residents are experiencing acute stress reactions, and several have run out of medications for chronic conditions. The health educator must triage her immediate responsibilities. Which action should be her first priority?",
   choices: {
@@ -13643,7 +13643,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-066",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "Community resilience is a key concept in public health emergency preparedness. Which definition best captures community resilience in this context?",
   choices: {
@@ -13666,7 +13666,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-067",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is asked to evaluate whether a lead screening program for children in a neighborhood with older housing stock is justified. She calculates that the prevalence of elevated blood lead levels (BLL) in the target population is 2.1%. A physician colleague argues that a 2.1% prevalence is low and screening is unnecessary. Which epidemiological argument best supports conducting the screening program?",
   choices: {
@@ -13691,7 +13691,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-068",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A state health department wants to monitor trends in adult cigarette smoking over time and across all 50 states using a standardized methodology. Which surveillance system is most appropriate for this purpose?",
   choices: {
@@ -13714,7 +13714,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-069",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator reviewing BRFSS data notes that the survey uses a complex sampling design and provides weighted estimates. A colleague suggests simply using the raw unweighted response counts for analysis. Why would using unweighted data be problematic?",
   choices: {
@@ -13739,7 +13739,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-070",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator reviews a study showing that a new worksite wellness program reduced the mean systolic blood pressure of participating employees by 4 mmHg. The result was statistically significant (p = 0.02). The health educator must decide whether to advocate for implementing this program across the company. Which consideration is most important for this decision?",
   choices: {
@@ -13764,7 +13764,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-071",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A community health educator is working with a coalition to reduce childhood obesity. The coalition wants to understand the total proportion of the population that currently has obesity. Which epidemiological measure is most relevant?",
   choices: {
@@ -13787,7 +13787,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-072",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A state health department finds that Black adults in the state have a hypertension prevalence of 54%, compared to 46% for white adults and 43% for Hispanic adults. A health educator presents these data to a community advisory board. Board members ask whether this disparity is a health inequity. Which response demonstrates the most accurate application of public health concepts?",
   choices: {
@@ -13812,7 +13812,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-073",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is teaching about upstream versus downstream public health interventions. She asks students to identify which intervention is most upstream for reducing type 2 diabetes rates in a low-income urban community. Which option is most upstream?",
   choices: {
@@ -13837,7 +13837,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-074",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A researcher uses an ecological study design to examine the relationship between state-level soda tax rates and obesity prevalence across all 50 states. She finds a strong negative correlation: states with higher soda taxes have lower obesity rates. Which conclusion is most appropriate given this study design?",
   choices: {
@@ -13860,7 +13860,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-075",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is reviewing surveillance data showing that the incidence of Lyme disease in her state has tripled over the past 20 years. She must distinguish between true increase in disease occurrence and apparent increase due to surveillance artifact. Which factor would best explain an apparent increase that does not reflect true change in disease occurrence?",
   choices: {
@@ -13885,7 +13885,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-076",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is hired by a manufacturing company to design a worksite health program after the company's health insurance claims data revealed that musculoskeletal injuries and cardiovascular disease account for 78% of total health care costs. The health educator recommends a comprehensive, multi-level program. Which program component best exemplifies a population-level structural approach rather than an individual-level behavioral approach?",
   choices: {
@@ -13910,7 +13910,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-077",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A public health agency wants to track new cases of hepatitis C infection and identify outbreaks quickly. Which type of public health surveillance would be most appropriate?",
   choices: {
@@ -13933,7 +13933,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-078",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A local health department reports that the incidence of pertussis in the county has increased significantly over the past three years, despite high reported vaccination rates. A health educator is tasked with explaining possible reasons for this trend. Which explanation is most epidemiologically plausible?",
   choices: {
@@ -13958,7 +13958,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-079",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is designing a sun safety program for elementary school students to reduce skin cancer risk. The program aims to reduce UV exposure by teaching students to seek shade between 10 a.m. and 4 p.m., wear protective clothing, and apply sunscreen. Which level of prevention does this program represent?",
   choices: {
@@ -13981,7 +13981,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-080",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A hospital system is conducting its triennial Community Health Needs Assessment (CHNA). The assessment team collects both primary and secondary data. Which of the following is an example of primary data collection for the CHNA?",
   choices: {
@@ -14006,7 +14006,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-081",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is reviewing a community health assessment that identifies five major health priority areas. The coalition must select two priorities for the community health improvement plan due to resource constraints. Which criteria should guide the prioritization process?",
   choices: {
@@ -14031,7 +14031,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-082",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator working with a rural community coalition explains the importance of using both quantitative and qualitative data in community health assessments. Which example best illustrates qualitative data collected during a community assessment?",
   choices: {
@@ -14054,7 +14054,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-083",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is evaluating the built environment of a high-poverty urban neighborhood to understand its effect on physical activity. She uses a validated walkability assessment tool. Which environmental features would most directly improve the walkability score of the neighborhood?",
   choices: {
@@ -14079,7 +14079,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-084",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "Which federal agency is primarily responsible for coordinating the national public health response to emerging infectious disease outbreaks and biological threats?",
   choices: {
@@ -14102,7 +14102,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-085",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A state health officer invokes emergency health powers during a rapidly spreading meningococcal meningitis outbreak to mandate prophylactic treatment for exposed individuals. A health educator is asked to communicate this decision to the public. Which principle most justifies this public health authority?",
   choices: {
@@ -14127,7 +14127,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-086",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is asked to evaluate a community-based diabetes prevention program using a pre-post design without a control group. The program shows a mean reduction in HbA1c of 0.8% among participants after six months. A funder asks whether this reduction is attributable to the program. Which threat to internal validity is most relevant to this evaluation design?",
   choices: {
@@ -14152,7 +14152,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-087",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A community health team finds that the infant mortality rate in its county is 8.2 per 1,000 live births, compared to the national rate of 5.4 per 1,000. The health educator is asked to identify the most effective evidence-based strategy for reducing infant mortality. Which approach has the strongest evidence base?",
   choices: {
@@ -14177,7 +14177,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-088",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is teaching about herd immunity to a parent group concerned about vaccine-preventable diseases. Which statement most accurately explains herd immunity?",
   choices: {
@@ -14200,7 +14200,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-089",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator notes that measles outbreaks have occurred in communities with vaccination rates above 90%, which exceeds the commonly cited herd immunity threshold for measles in many references. Which explanation best accounts for outbreaks occurring above the estimated threshold?",
   choices: {
@@ -14225,7 +14225,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-090",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is reviewing data from the National Health and Nutrition Examination Survey (NHANES). She notes that NHANES is different from the BRFSS and YRBSS. What is the primary methodological distinction that makes NHANES unique among health surveillance systems?",
   choices: {
@@ -14250,7 +14250,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-091",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A school health educator identifies that her school has a high rate of student absences due to asthma. She wants to reduce asthma-related absences using an evidence-based approach. Which combination of strategies best reflects a comprehensive school-based asthma management program?",
   choices: {
@@ -14273,7 +14273,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-092",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is analyzing data showing that the county's five-year cancer mortality rate is 172 per 100,000 population. The state average is 158 per 100,000. Before concluding the county has a higher cancer death risk, which analytical step is most critical?",
   choices: {
@@ -14298,7 +14298,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-093",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A state emergency management agency is updating its pandemic influenza preparedness plan. The health education team is asked to develop a risk communication strategy for the public. Which risk communication principle is most important to apply?",
   choices: {
@@ -14323,7 +14323,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-094",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "During a community assessment, a health educator discovers that 32% of elderly residents in a rural county live alone and have no reliable transportation, internet access, or family nearby. In the context of emergency preparedness, these residents represent which type of population?",
   choices: {
@@ -14346,7 +14346,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-095",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is reviewing data showing that the smoking rate among adults with less than a high school education is 27%, compared to 7% among college graduates. The educator wants to address this disparity at the policy level. Which policy intervention has the strongest evidence for reducing tobacco use disparities across socioeconomic status groups?",
   choices: {
@@ -14371,7 +14371,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-096",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is reviewing the results of a cross-sectional survey showing that individuals who report more hours of daily television viewing have higher rates of type 2 diabetes. The educator is tempted to conclude that television viewing causes diabetes. Which two limitations most directly challenge a causal interpretation of this finding?",
   choices: {
@@ -14396,7 +14396,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-097",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator preparing a grant proposal must select an evidence-based intervention from the Community Preventive Services Task Force (CPSTF) recommendations. What distinguishes a CPSTF 'recommended' intervention from one that lacks sufficient evidence?",
   choices: {
@@ -14421,7 +14421,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-098",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "intermediate",
   stem: "A health educator is facilitating a community health coalition meeting to prioritize action on opioid overdose deaths. The coalition asks whether naloxone distribution to community members without a prescription is legal. The health educator explains that many states have adopted standing orders or pharmacy access laws. Which public health framework most directly supports this policy approach?",
   choices: {
@@ -14444,7 +14444,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-099",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is comparing two neighborhoods in her city. Neighborhood A has a high density of tobacco retailers within 500 feet of schools; Neighborhood B has zoning restrictions limiting tobacco retail near schools. A health educator argues that the retail environment is a social determinant of tobacco use. Which evidence best supports this argument?",
   choices: {
@@ -14469,7 +14469,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-100",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is asked by a county health officer to evaluate whether a proposed community intervention meets the criteria for a health equity-focused program. The intervention is a mobile mammography unit deployed exclusively to low-income neighborhoods with historically low screening rates. Which statement most accurately reflects whether this intervention is equity-focused?",
   choices: {
@@ -14494,7 +14494,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-001",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A certified health education specialist (CHES) is reviewing the NCHEC Code of Ethics before designing a workplace wellness program. Which ethical principle most directly obligates the specialist to avoid causing harm to program participants?",
   choices: {
@@ -14517,7 +14517,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-002",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator working at a community health center learns that a colleague has been copying copyrighted curriculum materials without permission for years. The colleague argues that the community cannot afford licensed materials. What is the most professionally defensible initial action for the health educator?",
   choices: {
@@ -14540,7 +14540,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-003",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "The principle of autonomy in health education ethics requires that participants:",
   choices: {
@@ -14563,7 +14563,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-004",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A school health educator who also holds a social work license has developed a strong therapeutic relationship with a student she has been seeing for health counseling sessions. The student's teacher requests that the educator use the relationship to gather information about the student's home environment for a separate disciplinary investigation. What is the primary ethical concern raised by this request?",
   choices: {
@@ -14588,7 +14588,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-005",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A community health educator is designing a program for a predominantly Spanish-speaking neighborhood. She speaks conversational Spanish but is not fluent. She wants to honor the community's language but is concerned about miscommunicating health information. The most culturally and ethically sound approach is to:",
   choices: {
@@ -14611,7 +14611,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-006",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "Under HIPAA, a health educator at a community clinic may share a participant's protected health information without explicit authorization in which of the following situations?",
   choices: {
@@ -14634,7 +14634,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-007",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator facilitating a substance use prevention program for high school students discovers during a group session that one student appears to be describing active suicidal ideation through metaphorical language. The student has not directly stated intent to harm herself. Waiting until after the session to consult would delay action. What should the health educator do?",
   choices: {
@@ -14659,7 +14659,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-008",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "The Belmont Report establishes three foundational principles for ethical research involving human subjects. Which set correctly identifies all three principles?",
   choices: {
@@ -14682,7 +14682,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-009",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A worksite health educator is asked by her supervisor to omit from the annual program report data showing that participation rates in the wellness program are significantly lower among warehouse workers compared to office staff. The supervisor believes this disparity would reflect poorly on the program during budget review. What is the most appropriate action?",
   choices: {
@@ -14705,7 +14705,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-010",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is delivering a program on HIV prevention at a community center serving predominantly Black men who have sex with men (MSM). He notices that the curriculum he was given relies heavily on statistics that frame HIV primarily as an individual behavioral problem with little acknowledgment of structural drivers such as healthcare access barriers and criminalization. What is the most professionally and ethically sound response?",
   choices: {
@@ -14730,7 +14730,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-011",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "Which element is required for informed consent to be legally and ethically valid?",
   choices: {
@@ -14753,7 +14753,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-012",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator at a federally qualified health center is asked to enroll low-literacy adults in a research study. The consent form was written at a 12th-grade reading level. The investigator argues that the form was approved by the IRB and therefore meets requirements. The health educator's most appropriate response is to:",
   choices: {
@@ -14778,7 +14778,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-013",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "The CHES credential requires that certified health education specialists accumulate continuing education contact hours every five years. This requirement most directly serves which professional purpose?",
   choices: {
@@ -14801,7 +14801,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-014",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator advocates publicly for a policy restricting the marketing of high-sugar beverages near schools. She is simultaneously consulting paid for a nonprofit that receives major funding from a beverage company. She plans to disclose this relationship only if directly asked. What ethical principle does this plan most clearly violate?",
   choices: {
@@ -14826,7 +14826,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-015",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "Under FERPA, a school health educator may share a student's education record without parental consent in which of the following circumstances?",
   choices: {
@@ -14849,7 +14849,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-016",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator conducting a needs assessment in a rural community discovers that a small group of influential community leaders consistently dominates focus group discussions, while residents with fewer social resources remain silent. She is concerned that her data will reflect the leaders' preferences rather than the broader community's needs. Her current funder expects results within two weeks. The most ethical response is to:",
   choices: {
@@ -14874,7 +14874,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-017",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator in a clinical setting is working with a patient who has limited English proficiency. The patient's adult son is present and offers to interpret. What is the most appropriate action?",
   choices: {
@@ -14897,7 +14897,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-018",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is facilitating a community advisory board for a federally funded program. One influential board member is also the owner of the local pharmacy, which sells several products featured in the program's approved resource list. The board member advocates strongly for keeping these products on the list and recently donated equipment to the organization. This situation most clearly represents:",
   choices: {
@@ -14922,7 +14922,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-019",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "The distinction between assent and consent in pediatric health research most accurately refers to:",
   choices: {
@@ -14945,7 +14945,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-020",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator at a school notices that a seventh-grade student frequently wears long sleeves even on warm days, has become increasingly withdrawn, and flinches when touched accidentally. The health educator has no direct evidence of abuse but has a persistent concern. What is the most appropriate action?",
   choices: {
@@ -14970,7 +14970,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-021",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "Cultural humility differs from cultural competence primarily in that cultural humility:",
   choices: {
@@ -14993,7 +14993,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-022",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is hired to deliver a standardized, evidence-based program. During implementation, she realizes the program's normative messaging ('most teens do not use alcohol') is factually inaccurate for this specific community, where survey data show majority alcohol use among the target age group. Delivering the inaccurate messaging could harm participants by reducing their perception of risk. She should:",
   choices: {
@@ -15018,7 +15018,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-023",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A CHES works in a community health role and is approached by a participant who asks for a recommendation for a specific herbal supplement to treat her hypertension. The health educator believes the supplement may be helpful based on what she has read. The most appropriate response is to:",
   choices: {
@@ -15041,7 +15041,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-024",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator discovers that her organization has been submitting grant reports claiming program delivery in three schools that have, in fact, received no services for the past two program cycles. The discrepancy appears to be intentional. Her direct supervisor is aware. Which action is most consistent with professional ethical obligations, even though it carries personal and professional risk?",
   choices: {
@@ -15066,7 +15066,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-025",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "The justice principle in health education ethics most directly requires that health educators:",
   choices: {
@@ -15089,7 +15089,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-026",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is leading a participatory action research project with a community affected by environmental health hazards. A university IRB reviewer asks her to remove a section of the protocol in which community members are co-investigators with authority to shape research questions. The reviewer argues that traditional human subjects protections assume participants are distinct from researchers. The health educator's most defensible response is to:",
   choices: {
@@ -15114,7 +15114,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-027",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A school-based health educator is facilitating a sexual health lesson when a student asks a detailed question about a specific sexual practice. The educator believes the question is genuine and health-relevant. Her district's curriculum does not address this topic. The most appropriate response is to:",
   choices: {
@@ -15137,7 +15137,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-028",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator employed by a state health department is assigned to a community-based obesity prevention program. Her supervisor directs her to use program data to produce talking points for a press release that overstates participant weight-loss outcomes by combining pre-program and post-program data in a statistically misleading way. The supervisor explains that the exaggerated results are needed to secure continued funding. The health educator believes the actual outcomes are still meaningful. What should she do?",
   choices: {
@@ -15162,7 +15162,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-029",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "Reflective practice as a component of professional development in health education primarily involves:",
   choices: {
@@ -15185,7 +15185,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-030",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator working with a faith-based community learns that the community's religious leaders have significant influence over health decisions. Leaders have asked that program content on contraception be removed from a sexual health curriculum. The educator believes the content is important for reducing teen pregnancy. Which approach best balances community autonomy with professional ethical obligations?",
   choices: {
@@ -15210,7 +15210,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-031",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is reviewing a colleague's program evaluation data before publication. She notices that the colleague has excluded a subset of participants from the outcome analysis without explaining the exclusion criteria in the methods section. The omission makes the results appear more favorable. The most appropriate first step is to:",
   choices: {
@@ -15235,7 +15235,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-032",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "Implicit bias in health education practice is best described as:",
   choices: {
@@ -15258,7 +15258,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-033",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is evaluating a community health program that targets undocumented immigrants. Her evaluation findings will be presented to a city council that has a mixed record on immigrant rights. She is concerned that detailed utilization data (including neighborhoods served) could be used to identify and target participants for immigration enforcement. Which principle most clearly governs her ethical obligations in this situation?",
   choices: {
@@ -15283,7 +15283,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-034",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "Which of the following actions most clearly demonstrates a health educator operating within the boundaries of her scope of practice?",
   choices: {
@@ -15306,7 +15306,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-035",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is beginning a new position at a clinic serving a refugee population. She has never worked with this population before. Which initial action best reflects the principles of cultural humility?",
   choices: {
@@ -15331,7 +15331,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-036",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "In conducting research with a vulnerable population, the Belmont Report principle of respect for persons requires which of the following protections?",
   choices: {
@@ -15354,7 +15354,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-037",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator is developing a tobacco cessation program for construction workers. She assumes most participants will be male based on industry demographics and designs all materials with male-coded language and imagery. This design decision is most likely to be influenced by:",
   choices: {
@@ -15377,7 +15377,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-038",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator at a county health department is working on a social media campaign about mental health. Her supervisor wants to use emotionally intense imagery of individuals in crisis to 'make it real' for the audience. The health educator knows that research on safe messaging guidelines recommends against this approach because it can increase contagion risk for vulnerable individuals. The supervisor argues that 'shock value' generates engagement. What is the most professionally sound action?",
   choices: {
@@ -15402,7 +15402,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-039",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator conducting focus groups for a needs assessment obtains written consent from each participant. Two weeks later, she realizes she wants to use the focus group audio recordings for a presentation at a professional conference. Which action is required?",
   choices: {
@@ -15425,7 +15425,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-040",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator working with a community coalition notices that her organization's executive director consistently uses the language of 'at-risk communities' and 'underserved populations' in ways that implicitly frame community members as problems to be solved rather than assets to be partnered with. When designing a new outreach campaign, the director asks the health educator to use the same framing. The most professionally appropriate response is to:",
   choices: {
@@ -15450,7 +15450,7 @@ const originalQuestions: Question[] = [
 },
 {
     id: "PE-041",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A school health educator learns from a student that a classmate is being physically harmed at home. Under professional and legal ethical standards, the educator's primary responsibility is to:",
     choices: {
@@ -15475,7 +15475,7 @@ const originalQuestions: Question[] = [
   },
 {
   id: "PE-042",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A CHES provides health education at a weight management clinic. A participant discloses that she is purging after meals but asks the health educator to keep it confidential because she is 'not ready to talk to a doctor.' The health educator knows that purging behavior can be medically serious. The participant is an adult with no apparent cognitive impairment. The most appropriate action is to:",
   choices: {
@@ -15500,7 +15500,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-043",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator is preparing a grant report and realizes that the program did not achieve two of its five stated objectives due to a funding gap midway through the year. The funder requires reporting on all objectives. The most appropriate approach is to:",
   choices: {
@@ -15523,7 +15523,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-044",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is contracted by a large employer to deliver a workplace stress management program. During the program, several employees mention that the stress they experience is primarily due to workload, inadequate staffing, and punitive management practices. The employer wants the health educator to focus exclusively on individual coping skills. The ethical tension in this scenario is best described as:",
   choices: {
@@ -15548,7 +15548,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-045",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "Which of the following best describes the ethical concept of fidelity as applied to health education practice?",
   choices: {
@@ -15571,7 +15571,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-046",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator employed by a nonprofit is asked by the organization's development director to include in a grant application a claim that the program has been replicated in 12 communities, when in fact it has been replicated in only 4, with the other 8 being communities where the program was proposed but not implemented. The development director argues that 'proposed' and 'replicated' both show community interest. The health educator is the named program contact on the application. What is the most appropriate action?",
   choices: {
@@ -15596,7 +15596,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-047",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "An anti-oppressive approach to health education practice most centrally requires health educators to:",
   choices: {
@@ -15619,7 +15619,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-048",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator running a school-based mental health program learns through informal conversation that a colleague, who is a licensed counselor at the same school, is maintaining a private therapeutic relationship with a student outside of school hours at the counselor's home. The colleague presents it as mentorship. What ethical concern does this most clearly illustrate?",
   choices: {
@@ -15644,7 +15644,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-049",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "Which of the following scenarios represents a justice concern rather than a beneficence concern in health education program planning?",
   choices: {
@@ -15667,7 +15667,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-050",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is conducting a program evaluation at a federally funded clinic. She collects focus group data from patients. After analysis, she realizes that three of the focus group participants can be indirectly identified from the combination of demographic characteristics listed in the report (age, diagnosis, and neighborhood). She is preparing to submit the report to the funder. The most appropriate action is to:",
   choices: {
@@ -15692,7 +15692,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-051",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator developing a community garden program in a low-income neighborhood consistently makes design decisions based on research literature without consulting neighborhood residents about their actual preferences, time constraints, or cultural food practices. This approach most clearly reflects a failure of:",
   choices: {
@@ -15715,7 +15715,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-052",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is facilitating a community-based program for domestic violence survivors. A participant discloses during a group session that she has been experiencing abuse and names her abuser, who is a prominent community figure. She explicitly asks the group to keep this confidential and says she is not ready to report. Other group members appear distressed. The health educator must balance multiple competing obligations. Which action is most appropriate?",
   choices: {
@@ -15740,7 +15740,7 @@ const originalQuestions: Question[] = [
 },
 {
     id: "PE-053",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A school health educator is approached by a student who describes persistent feelings of hopelessness and mentions thoughts of self-harm. The educator's most appropriate first action, consistent with professional ethics and scope of practice, is to:",
     choices: {
@@ -15765,7 +15765,7 @@ const originalQuestions: Question[] = [
   },
 {
   id: "PE-054",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A CHES working in a rural community health setting recognizes that the nearest specialist for diabetes management is over two hours away. Many of her clients with diabetes are not receiving adequate specialist care. She considers providing more detailed clinical guidance on insulin adjustment because she has read extensively on the topic and clients are suffering. The most appropriate professional response to this gap in care is to:",
   choices: {
@@ -15790,7 +15790,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-055",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "The concept of 'equity' in health education practice differs from 'equality' primarily in that equity:",
   choices: {
@@ -15813,7 +15813,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-056",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is working with a team that includes a nurse practitioner, a social worker, and a physician. During a case conference, she notices that her assessment of a client's health literacy and engagement barriers is consistently dismissed by the physician, who redirects discussion to biomedical factors. She believes her observations are clinically important for the client's outcomes. The most professionally appropriate action is to:",
   choices: {
@@ -15838,7 +15838,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-057",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is a member of a state-level policy committee tasked with recommending physical education standards for public schools. She has been paid to consult for a commercial fitness equipment company that manufactures products she believes may be recommended in the new standards. She disclosed this relationship when she joined the committee. During a vote on equipment standards, she believes her opinion is legitimate and not influenced by the financial relationship. What is the most ethically defensible action regarding the vote?",
   choices: {
@@ -15863,7 +15863,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-058",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator overhears a colleague making a derogatory comment about a participant's weight in the break room. The comment was not made to or in front of the participant. The most appropriate initial action is to:",
   choices: {
@@ -15886,7 +15886,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-059",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is designing a community health fair for an older adult population. She plans to include a table with free blood pressure screenings. She is aware that some participants may receive readings that suggest hypertension and become anxious, but she does not plan to have a follow-up referral protocol in place because 'most people know to call their doctor.' The ethical principle most clearly violated by this design choice is:",
   choices: {
@@ -15911,7 +15911,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-060",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "Which of the following best describes the purpose of the NCHEC Code of Ethics for health education specialists?",
   choices: {
@@ -15934,7 +15934,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-061",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator employed by a health insurance company is assigned to deliver a wellness program to enrollees. She is told by her employer that she should recommend that participants use a specific mobile health application because the company has a financial arrangement with the developer, not because it is the most evidence-supported option for this population. She knows of a more effective, freely available alternative. This situation most clearly creates a tension between:",
   choices: {
@@ -15959,7 +15959,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-062",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A school health educator learns that a student has disclosed to her best friend (also a student) that she is considering suicide. The friend tells the health educator directly. Which action is required under mandatory reporting obligations?",
   choices: {
@@ -15982,7 +15982,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-063",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is asked to present program outcomes to a local health coalition. She knows the program produced modest positive results but not the dramatic outcomes the coalition expected when it funded the initiative. She feels pressure to present the data in the most favorable light possible. The most ethical approach is to:",
   choices: {
@@ -16007,7 +16007,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-064",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator is conducting a program evaluation and plans to interview participants. She is uncertain whether the activity qualifies as human subjects research requiring IRB review. The most appropriate action is to:",
   choices: {
@@ -16030,7 +16030,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-065",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator working with Indigenous community members on a diabetes prevention program learns that community members prefer to attribute health to relational and spiritual balance rather than to behavioral and biomedical factors alone. The evidence-based curriculum she is using does not address these dimensions. She is uncertain whether adapting the curriculum to include Indigenous wellness frameworks would compromise program fidelity. Which approach is most consistent with professional and ethical standards?",
   choices: {
@@ -16055,7 +16055,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-066",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator routinely reviews current public health literature, reflects on how new evidence applies to her practice, and adjusts her programs accordingly. This pattern of behavior is best described as:",
   choices: {
@@ -16078,7 +16078,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-067",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator discovers that a program she helped implement three years ago used a theory of behavior change that is now considered to have significant limitations in its application to populations experiencing chronic poverty. She is preparing a presentation on the program for a professional conference. What is the most professionally appropriate way to handle this in her presentation?",
   choices: {
@@ -16103,7 +16103,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-068",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "Which of the following scenarios best illustrates the ethical principle of beneficence in health education?",
   choices: {
@@ -16126,7 +16126,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-069",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator at a university student health center is approached by a faculty member who wants to know whether a specific student has been using the center for mental health services. The faculty member says he is 'genuinely concerned' about the student after observing concerning behavior in class. What is the most appropriate response?",
   choices: {
@@ -16151,7 +16151,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-070",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is hired to implement a nutrition program at a middle school. Before starting, she reviews the food environment and finds that the school's cafeteria frequently serves highly processed foods, the vending machines are stocked with sugary drinks, and the school receives significant revenue from exclusive beverage contracts. She believes the environmental factors will undermine any behavioral nutrition education she delivers. The most professionally defensible approach is to:",
   choices: {
@@ -16176,7 +16176,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-071",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "The process of obtaining assent from a minor participant in a health education research study is important because:",
   choices: {
@@ -16199,7 +16199,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-072",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A CHES working at a community health center serves a primarily Latinx patient population. A colleague suggests that the health educator should review resources on 'Hispanic health beliefs' to better serve these patients. The health educator is concerned that this recommendation may reinforce stereotyping. Her most appropriate response is to:",
   choices: {
@@ -16224,7 +16224,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-073",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator is developing promotional materials for a new community health program. She wants to use quotes and photographs from community members who participated in a pilot program. What is the minimum ethical requirement before using this content?",
   choices: {
@@ -16247,7 +16247,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-074",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is facilitating a workplace wellness program. A participant confides that she has been experiencing discrimination based on her race from her direct supervisor and that the discrimination is affecting her mental health. The participant asks the health educator to help her process this experience during their one-on-one wellness coaching session. The health educator believes the concern is legitimate. What is the most appropriate response?",
   choices: {
@@ -16272,7 +16272,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-075",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "The principle of voluntary participation in research ethics most directly means that:",
   choices: {
@@ -16295,7 +16295,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-076",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator who works with low-income families in a public housing community is asked by a city housing authority official to share the names and contact information of program participants who are behind on rent, so the housing authority can prioritize outreach. The official argues this is a benevolent effort to help families avoid eviction. The most appropriate response is to:",
   choices: {
@@ -16320,7 +16320,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-077",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator notices that her program consistently reaches young adult women but rarely attracts men, older adults, or participants with lower educational attainment from the same community. This pattern most directly raises a concern under which ethical principle?",
   choices: {
@@ -16343,7 +16343,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-078",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is working with a group of older adults in a senior center. One participant consistently disagrees with the health recommendations presented and shares alternative health information she read online. Other participants appear to be influenced by her comments. The health educator's most appropriate response is to:",
   choices: {
@@ -16368,7 +16368,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-079",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health education researcher submits findings showing that a widely used school-based substance use prevention program produced no significant outcomes in her randomized controlled trial. A major professional organization that endorses the program contacts her to request that she delay publication until their annual conference has passed, arguing that early publication could damage the program's reputation and the organization's advocacy work. What should she do?",
   choices: {
@@ -16393,7 +16393,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-080",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator is asked to design a health education intervention targeting a community he has never worked with before. He realizes he has assumptions about the community based on media representations. The first step that best reflects cultural humility and professional ethical standards is to:",
   choices: {
@@ -16416,7 +16416,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-081",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is co-authoring a community health assessment report with two colleagues. When the draft is complete, one colleague insists on listing a local official as a co-author because of her political support for the project, even though she did not contribute to the data collection, analysis, or writing. This practice is best described as:",
   choices: {
@@ -16441,7 +16441,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-082",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator who previously worked as a school nurse has accepted a position as a health education specialist. During a classroom lesson, a student complains of severe stomach pain. The health educator has nursing training and believes she can assess the situation clinically. In her new role, she should:",
   choices: {
@@ -16464,7 +16464,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-083",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator coordinates a program serving adults experiencing homelessness. She learns that a program funder wants to add a requirement that participants provide their Social Security numbers in order to receive services. The funder argues this is needed for de-duplication of records. The health educator is aware that many participants fear government databases and that this requirement may significantly reduce program uptake among the most vulnerable. What is the most professionally defensible action?",
   choices: {
@@ -16489,7 +16489,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-084",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "Which of the following scenarios represents an appropriate application of the referral process in health education practice?",
   choices: {
@@ -16512,7 +16512,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-085",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator receives a complaint from a participant who alleges that a colleague used demeaning language during a program session. The health educator witnessed the interaction but did not intervene at the time. The most professionally appropriate response now is to:",
   choices: {
@@ -16537,7 +16537,7 @@ const originalQuestions: Question[] = [
 },
 {
     id: "PE-086",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "intermediate",
     stem: "A high school student asks the school health educator for advice about managing a chronic medical condition and requests that the educator adjust the student's prescribed medication schedule. The most appropriate response, reflecting professional scope of practice, is to:",
     choices: {
@@ -16562,7 +16562,7 @@ const originalQuestions: Question[] = [
   },
 {
   id: "PE-087",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is employed by a county health department to implement a community diabetes prevention program. Her supervisor, who does not have a health education background, instructs her to use a program design that emphasizes individual willpower and personal responsibility as the primary drivers of diabetes prevention. The health educator knows the evidence strongly supports a social-ecological approach that addresses structural determinants. She is required to follow agency directives. What is the most professionally sound approach?",
   choices: {
@@ -16587,7 +16587,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-088",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator is planning a focus group with adolescent participants. Which of the following is the correct informed consent and assent protocol?",
   choices: {
@@ -16610,7 +16610,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-089",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is preparing an educational pamphlet about reproductive health for a community clinic. She is aware that a significant proportion of the clinic's patients hold strong religious beliefs that are inconsistent with several of the recommendations she plans to include. A colleague suggests she omit the information that conflicts with religious beliefs to avoid offending patients. Which response is most consistent with professional ethical standards?",
   choices: {
@@ -16635,7 +16635,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-090",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "Which of the following actions by a health educator most directly demonstrates accountability in professional practice?",
   choices: {
@@ -16658,7 +16658,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-091",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A community health educator is implementing a program designed to reduce health disparities in a neighborhood with high rates of poverty and chronic illness. She notices that her program design focuses almost entirely on changing individual health behaviors (diet, exercise, smoking). A review of the literature she conducts suggests that the most significant determinants of health in this community are housing instability, unemployment, and food insecurity. Her supervisor dismisses these structural concerns as 'outside the scope of health education.' What is the most professionally defensible position?",
   choices: {
@@ -16683,7 +16683,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-092",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator works with a cancer survivor support group. A member shares that she is considering forgoing a recommended follow-up chemotherapy regimen because she is focused on quality of life. She has made this decision after consulting her oncologist and family. The health educator disagrees with the decision based on her knowledge of cancer recurrence statistics. The most ethical response is to:",
   choices: {
@@ -16706,7 +16706,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-093",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is designing a social media health campaign for a county health department. Her supervisor wants to include a testimonial from a community member who experienced a dramatic health improvement and attributes it entirely to the program. The health educator knows the improvement was likely influenced by multiple factors, including another clinic program. The testimonial as written implies the improvement was solely attributable to this program. What is the most appropriate action?",
   choices: {
@@ -16731,7 +16731,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-094",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "A health educator learns through a professional development workshop that the behavior change theory she has been using for years has been critiqued for assuming individualistic decision-making in ways that do not apply to collectivist cultures. This information is most relevant to which professional competency area?",
   choices: {
@@ -16754,7 +16754,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-095",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator at a nonprofit is asked to provide a letter of support for a colleague's grant application. After reading the draft application, she realizes the colleague has significantly exaggerated her own qualifications and the organization's capacity. The health educator knows providing the letter as requested would lend false credibility to the inflated claims. What should she do?",
   choices: {
@@ -16779,7 +16779,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-096",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator who is a person of color is conducting a series of health education workshops at an organization where she has noticed systemic racial inequities in staff hiring, promotion, and client services. She feels a professional and personal obligation to address these inequities but is aware that her position is grant-funded and she has limited organizational influence. The most professionally sound approach is to:",
   choices: {
@@ -16804,7 +16804,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-097",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "intermediate",
   stem: "The MCHES credential (Master Certified Health Education Specialist) differs from the CHES credential primarily in that the MCHES:",
   choices: {
@@ -16827,7 +16827,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-098",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator working at a school is approached by the local police department, which is conducting an investigation into drug activity. An officer asks the health educator to provide information about which students have disclosed drug use during classroom health education sessions, stating it is for the students' own protection. The health educator knows that students shared this information in a context where they had an expectation of educational, not investigative, confidentiality. What is the most appropriate response?",
   choices: {
@@ -16852,7 +16852,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-099",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is serving on a panel reviewing funding proposals for community health programs. She notices that most of the highest-rated proposals are from large, well-established organizations in wealthier areas, while smaller community-based organizations in underserved communities receive lower scores, partly because they do not have professional grant writers. This pattern is a concern under which ethical principle?",
   choices: {
@@ -16877,7 +16877,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "PE-100",
-  domain: "Professionalism and Ethics",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator has been working with a community over several years and has developed deep trust with its members. She is leaving her position to take a new job. A community member she has worked closely with asks her to continue their relationship informally outside the professional context because she trusts the health educator personally more than any professional she could be referred to. The health educator genuinely cares about the participant's health and believes she could help. What is the most ethically defensible response?",
   choices: {
@@ -16902,7 +16902,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-101",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is designing a smoking cessation program for a rural Appalachian community where multiple generations of a family typically make health decisions together. The educator plans to use the Theory of Planned Behavior, focusing primarily on individual attitudes and intentions. A senior colleague reviews the plan and expresses concern. Which limitation of the Theory of Planned Behavior is MOST relevant to this critique?",
   choices: {
@@ -16927,7 +16927,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-102",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "An evaluator reviews a diabetes self-management program and finds that participants who completed the program show high self-efficacy scores but have not increased blood glucose monitoring behavior six months post-program. According to Social Cognitive Theory, which explanation BEST accounts for this discrepancy?",
   choices: {
@@ -16952,7 +16952,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-103",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A school health educator is working with a group of 14-year-olds on sexual health. The educator uses the Health Belief Model as the primary framework. A program reviewer notes that adolescents' developmental stage creates a specific construct-level challenge for this model. Which construct of the Health Belief Model is MOST likely to be underperforming for this age group?",
   choices: {
@@ -16977,7 +16977,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-104",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A public health department implements a city ordinance banning smoking in all indoor public spaces. A health educator is asked to explain which level of the Social Ecological Model this intervention primarily targets and why other levels still require attention. Which analysis is MOST accurate?",
   choices: {
@@ -17002,7 +17002,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-105",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A community health educator is designing a nutrition program for recent Hmong immigrants with low English literacy. The educator wants to use Bandura's Social Cognitive Theory and specifically leverage observational learning. Which adaptation is MOST critical to maximize the effectiveness of observational learning with this population?",
   choices: {
@@ -17027,7 +17027,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-106",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator applies the Transtheoretical Model to a group of adults with type 2 diabetes and classifies a participant as being in the Preparation stage for increasing physical activity. The educator later discovers the participant has been walking 20 minutes daily for the past three months. The educator should reclassify the participant as being in which stage, and what does this error reveal about TTM assessment?",
   choices: {
@@ -17052,7 +17052,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-107",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is preparing a presentation comparing the Precaution Adoption Process Model (PAPM) with the Transtheoretical Model (TTM) for a professional development seminar. Which statement MOST accurately distinguishes the PAPM from the TTM?",
   choices: {
@@ -17077,7 +17077,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-108",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator working with low-literacy adults in a rural county is asked to measure perceived self-efficacy for fruit and vegetable consumption as part of a program evaluation. Which measurement approach is MOST appropriate for this population?",
   choices: {
@@ -17102,7 +17102,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-109",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "Protection Motivation Theory (PMT) proposes that health behavior results from two parallel appraisal processes. A health educator designing a hurricane preparedness campaign for an elderly rural population wants to apply PMT. Which intervention strategy MOST directly addresses the coping appraisal component of PMT?",
   choices: {
@@ -17127,7 +17127,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-110",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is reviewing a colleague's program plan for improving medication adherence among older adults with hypertension. The colleague has based the entire intervention on increasing perceived severity of untreated hypertension. After reviewing the literature, the health educator advises the colleague to revise the plan. Which evidence-based concern BEST justifies this recommendation?",
   choices: {
@@ -17152,7 +17152,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-111",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is applying the COM-B model to design a physical activity intervention for adults with mobility limitations. The educator identifies that participants report wanting to be active (motivation) and knowing how to exercise safely (capability) but consistently fail to act. According to the COM-B model, which component is the MOST likely primary barrier, and which intervention lever should be prioritized?",
   choices: {
@@ -17177,7 +17177,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-112",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is tasked with selecting a theoretical framework to guide a statewide campaign encouraging adults to complete colorectal cancer screening. Most adults in the target population have never thought about colorectal cancer screening before. Which model is MOST appropriate as the primary framework, and why?",
   choices: {
@@ -17202,7 +17202,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-113",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is working with Somali refugee women in a resettlement community to promote breast cancer screening. When the educator presents mammography information using an individual-level framework emphasizing personal risk and personal benefit, attendance drops and community leaders express discomfort. The MOST likely explanation, grounded in health behavior theory, is:",
   choices: {
@@ -17227,7 +17227,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-114",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator applies Diffusion of Innovations theory to a school district implementing a new student mental health screening program. The educator identifies a group of teachers who adopt the program immediately and enthusiastically without waiting for evidence from colleagues. Which adopter category do these teachers represent, and what is their MOST important function in the diffusion process?",
   choices: {
@@ -17252,7 +17252,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-115",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator conducting a Motivational Interviewing session with a client who is ambivalent about quitting alcohol use hears the client say, 'I know drinking is causing problems at home, but I just don't see myself as someone who can really change.' Which MI response BEST demonstrates rolling with resistance and staying within the MI spirit?",
   choices: {
@@ -17277,7 +17277,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-116",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A program evaluator notes that a health promotion intervention showed strong short-term behavior change (3 months) but essentially no maintained change at 12 months. The program was grounded in the Health Belief Model. Which theoretical explanation BEST accounts for this pattern, and which complementary theory would most strengthen the maintenance component?",
   choices: {
@@ -17302,7 +17302,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-117",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A state health department is designing a multi-component campaign to reduce teen vaping. The team debates whether to use the Social Ecological Model as an organizing framework. A team member argues that SEM is a framework rather than a theory and therefore cannot generate testable hypotheses or guide specific intervention strategies. Which response MOST accurately addresses this critique?",
   choices: {
@@ -17327,7 +17327,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-118",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is reviewing a proposal where a colleague applied the Transtheoretical Model to a community food security intervention, categorizing families experiencing food insecurity as being in Precontemplation for healthy eating because they do not regularly buy fresh produce. A senior educator identifies a fundamental misapplication. What is MOST wrong with this application of TTM?",
   choices: {
@@ -17352,7 +17352,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-119",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A state legislature is considering a mandatory HPV vaccination policy for school enrollment. A health educator is asked to provide testimony on which behavior change principles support population-level mandates over voluntary campaigns. Which theoretical principle MOST directly supports the policy mandate approach?",
   choices: {
@@ -17377,7 +17377,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-120",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is designing a worksite wellness program and consults with a behavioral economist, who recommends 'nudge' strategies such as placing fruit at eye level in the cafeteria and making healthy options the default on the menu. From a health behavior theory perspective, which level of the Social Ecological Model do nudge strategies primarily operate at, and which theoretical construct do they most directly address?",
   choices: {
@@ -17402,7 +17402,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-121",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator uses the SCT construct of reciprocal determinism to explain a client's failure to maintain an exercise regimen despite genuine motivation. The educator identifies that the client's neighborhood lacks safe walking spaces and that the client's family members consistently discourage exercise as 'selfish.' Which SCT principle does this analysis BEST illustrate?",
   choices: {
@@ -17427,7 +17427,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-122",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A public health agency wants to increase colorectal cancer screening rates among low-income adults by partnering with primary care clinics to implement a patient navigation program. A health educator is asked to identify which Diffusion of Innovations attribute would MOST predict whether physicians in these clinics will adopt the navigation program into their clinical workflows.",
   choices: {
@@ -17452,7 +17452,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-123",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is facilitating a stress management workshop for hospital nurses. During the session, a nurse describes a demanding work situation and says she keeps all her emotions inside because 'getting upset at work will make things worse.' Which type of coping, according to Lazarus and Folkman's Transactional Model of Stress and Coping, does this BEST exemplify, and what does the theory say about its long-term effectiveness?",
   choices: {
@@ -17477,7 +17477,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-124",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is comparing Theory of Planned Behavior (TPB) and Social Cognitive Theory (SCT) for application in a program designed to increase condom use among college-aged men. The educator notes that both theories include a construct related to perceived control or confidence. Which statement MOST accurately describes the conceptual difference between perceived behavioral control (TPB) and self-efficacy (SCT)?",
   choices: {
@@ -17502,7 +17502,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-125",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is designing a program using Motivational Interviewing to address alcohol use in a college setting. The educator uses the OARS technique. A colleague who observed a session reports that the educator frequently uses open-ended questions but rarely uses affirmations, reflections, or summaries. Which problem does this represent in MI practice?",
   choices: {
@@ -17527,7 +17527,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-126",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator at a federally qualified health center has a very limited budget and three months to reduce missed prenatal appointments among low-income pregnant patients. The educator is deciding between an intensive Motivational Interviewing program and a simple text message reminder system. A colleague argues that theoretically, the reminder system would be more effective in this timeframe. Which theoretical construct MOST supports the colleague's argument?",
   choices: {
@@ -17552,7 +17552,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-127",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is explaining Social Cognitive Theory's concept of behavioral capability to a class of student health educators. A student asks: 'Isn't behavioral capability just the same as self-efficacy? If someone knows how to do something, they're confident they can do it.' Which response MOST accurately corrects this misconception?",
   choices: {
@@ -17577,7 +17577,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-128",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is asked to evaluate why a smoking cessation program based solely on Motivational Interviewing produced high short-term quit rates (at 3 months) but very poor maintenance at 12 months. Which theoretical limitation of MI as a standalone intervention BEST explains this pattern?",
   choices: {
@@ -17602,7 +17602,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-129",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator reviewing a grant proposal notes that the proposed intervention plan includes both increasing perceived threat (from the Health Belief Model) and building self-efficacy (from Social Cognitive Theory) as simultaneous strategies. A reviewer questions whether combining constructs from different theories is theoretically defensible. Which response MOST accurately addresses this concern?",
   choices: {
@@ -17627,7 +17627,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-130",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator notices that a client who recently quit smoking after 14 months of abstinence has resumed smoking following a major job loss. The educator uses the Transtheoretical Model to guide the response. Which statement MOST accurately applies TTM's understanding of this event?",
   choices: {
@@ -17652,7 +17652,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-131",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is working with a remote Native Alaskan community to design a traditional food-based nutrition program. The educator wants to apply the Social Ecological Model but is concerned that Western health behavior theories may not capture the community's relationship with land, subsistence practices, and collective identity. Which adaptation to the SEM framework is MOST appropriate for this context?",
   choices: {
@@ -17677,7 +17677,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-132",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A program evaluator wants to measure the construct of decisional balance in a TTM-based physical activity intervention with middle school students. The evaluator constructs a survey with items asking students to list the pros and cons of exercise. A methodologist reviewing the survey flags a concern. Which measurement issue is MOST problematic?",
   choices: {
@@ -17702,7 +17702,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-133",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is working with a community coalition to address high rates of obesity among elderly residents in a predominantly Mexican-American neighborhood. The coalition proposes using Social Cognitive Theory with an emphasis on social reinforcement from family members. A researcher advises caution about an SCT construct that may operate differently in this cultural context. Which concern is MOST theoretically grounded?",
   choices: {
@@ -17727,7 +17727,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-134",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "An experienced health educator is planning a program to increase physical activity among sedentary adults using the TTM and wants to measure processes of change to confirm that stage-matched activities are engaged. For participants currently in Contemplation, which processes of change should be the PRIMARY focus, and which would be PREMATURE?",
   choices: {
@@ -17752,7 +17752,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-135",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is designing a fall prevention program for elderly adults in an assisted living facility. The educator considers applying the PRIME Theory of motivation. A colleague who is unfamiliar with PRIME asks how it differs from simpler motivation constructs in other theories. Which description of PRIME Theory's distinctive contribution is MOST accurate?",
   choices: {
@@ -17777,7 +17777,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-136",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is developing a program to increase HIV testing among Black men who have sex with men (MSM) in an urban area. After reviewing community needs assessment data, the educator notes that many participants distrust the healthcare system due to historical mistreatment and structural racism. Which theoretical consideration is MOST important for adapting the Health Belief Model to this context?",
   choices: {
@@ -17802,7 +17802,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-137",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is conducting a program planning meeting and a colleague proposes using Diffusion of Innovations to design a hospital-wide hand hygiene improvement initiative, targeting hospital administrators as the primary audience. Another team member argues that Diffusion of Innovations is an inappropriate framework choice because the target audience is an organization rather than individual adopters. Which response BEST evaluates this concern?",
   choices: {
@@ -17827,7 +17827,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-138",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is designing a community-based intervention for adults with serious mental illness to improve medication adherence. The educator considers the COM-B model and the Behavior Change Wheel. When mapping the intervention to the Behavior Change Wheel, which intervention function would be MOST appropriate to address a psychological capability deficit identified in the needs assessment (specifically, difficulty remembering multi-step medication regimens)?",
   choices: {
@@ -17852,7 +17852,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-139",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is explaining the Secondary Appraisal process from Lazarus and Folkman's Transactional Model of Stress and Coping to a group of patient educators. One participant asks: 'If a cancer patient sees chemotherapy as very threatening, does that mean they will cope poorly?' Which response MOST accurately applies the model?",
   choices: {
@@ -17877,7 +17877,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-140",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is reviewing a colleague's program logic model and notices that the only theory driving the program is the Theory of Planned Behavior. The program targets increasing colorectal cancer screening rates among adults over 65 who have never been screened and report never having heard their doctor mention the test. The senior educator recommends adding a cue-to-action component from the Health Belief Model. Which gap in TPB MOST justifies this recommendation?",
   choices: {
@@ -17902,7 +17902,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-141",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health educator is training a group of community health workers (CHWs) in motivational interviewing and wants to assess whether the CHWs are maintaining MI fidelity in the field. The CHWs conduct brief 10-minute sessions with clients. Which measurement approach is MOST consistent with best practices for assessing MI fidelity?",
   choices: {
@@ -17927,7 +17927,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-142",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "advanced",
   stem: "A health educator is working in a setting with extremely limited resources: a one-time 45-minute session with a group of high school students about sun protection behavior. The educator must choose a single theory to guide the session. Which theory provides the BEST fit for this constraint, and why?",
   choices: {
@@ -17952,7 +17952,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HBT-143",
-  domain: "Health Behavior Theory",
+  domain: "Health Education as a Discipline",
   difficulty: "challenge",
   stem: "A health education program uses the Social Ecological Model to design a multi-level obesity prevention initiative in a low-income urban neighborhood. At the evaluation phase, the evaluator finds that the interpersonal-level intervention (social support groups) showed strong effects, but the organizational-level intervention (school cafeteria nutrition standards) showed no measurable effect on student dietary behavior. Which explanation is MOST theoretically consistent with the SEM framework?",
   choices: {
@@ -17977,7 +17977,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-101",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator conducting a community needs assessment finds that a telephone survey of 800 residents shows 68% support for a new diabetes prevention program, while three focus groups with community members express skepticism about program trustworthiness and cite past negative experiences with health agencies. Which is the most appropriate next step?",
   choices: {
@@ -18002,7 +18002,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-102",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health department is planning a nutrition program for a rural county. Secondary data from the state vital statistics office shows the county has average obesity rates, but community members consistently report food insecurity at public forums. A health educator must explain this apparent discrepancy to program funders. Which explanation is most analytically sound?",
   choices: {
@@ -18027,7 +18027,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-103",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator must choose between conducting key informant interviews and distributing a community survey to assess mental health needs in a small urban neighborhood. Which factor should most strongly drive the decision toward key informant interviews?",
   choices: {
@@ -18052,7 +18052,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-104",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "During a needs assessment for a school-based sexual health program, a health educator collects data from three sources: a student survey (n=412) indicating high rates of unprotected sex, teacher interviews expressing concern about parental backlash, and a school board policy requiring abstinence-only content. The data point in three different directions. Which action best reflects sound needs assessment practice?",
   choices: {
@@ -18077,7 +18077,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-105",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator applying the PRECEDE-PROCEED model to a worksite wellness program identifies that employees lack time during the workday to use the on-site gym (an enabling factor). Management supports the program verbally but has not changed shift schedules to allow gym access (a reinforcing factor). Which phase of the model is being addressed in this analysis?",
   choices: {
@@ -18102,7 +18102,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-106",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator completing Phase 4 (administrative and policy assessment) of the PRECEDE-PROCEED model for a community smoking cessation program identifies that the local health department lacks trained cessation counselors and that the state Medicaid plan does not cover nicotine replacement therapy. Which planning action is most directly indicated by these findings?",
   choices: {
@@ -18127,7 +18127,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-107",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator using PRECEDE-PROCEED to plan a childhood obesity prevention program in a low-income urban neighborhood identifies the following: parents want healthier food options (predisposing), no full-service grocery stores exist within walking distance (enabling), and fast food marketing targets children in the neighborhood heavily (reinforcing at the environmental level). Which statement best reflects a multi-level ecological diagnosis based on these findings?",
   choices: {
@@ -18152,7 +18152,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-108",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "In the PROCEED portion of PRECEDE-PROCEED, which activity is performed first after the program plan is complete?",
   choices: {
@@ -18177,7 +18177,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-109",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is reviewing learning objectives for a graduate-level tobacco prevention training for community health workers. One objective reads: 'Participants will understand the health effects of secondhand smoke.' Which revision best elevates this objective to Bloom's analysis level?",
   choices: {
@@ -18202,7 +18202,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-110",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator writes the following objective for a diabetes self-management program: 'By the end of session 4, participants will be able to design a personalized weekly meal plan that incorporates evidence-based carbohydrate targets, accounts for their cultural food preferences, and justifies each food substitution with a nutritional rationale.' At which level of Bloom's revised taxonomy does this objective primarily operate?",
   choices: {
@@ -18227,7 +18227,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-111",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is critiquing a set of learning objectives for a workplace stress management workshop. One objective reads: 'Participants will appreciate the importance of work-life balance.' Which is the most significant technical flaw in this objective?",
   choices: {
@@ -18252,7 +18252,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-112",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is writing evaluation-level objectives for a critical health literacy course for nursing students. Which stem best generates an authentic Bloom's evaluation-level (Level 5) objective?",
   choices: {
@@ -18277,7 +18277,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-113",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is adapting an evidence-based HIV prevention program originally developed for Black heterosexual women in urban Atlanta for use with Latina immigrant women in rural Texas. Which adaptation decision is most consistent with established cultural adaptation frameworks?",
   choices: {
@@ -18302,7 +18302,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-114",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A state health department wants to implement a validated suicide prevention gatekeeper training program in rural agricultural communities where mental health stigma is high and 'asking for help' is culturally framed as weakness. The program's evidence base was established entirely in suburban college populations. Which adaptation step should occur first?",
   choices: {
@@ -18327,7 +18327,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-115",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is adapting a dietary behavior change program for adults with low health literacy. The original program relies heavily on dense written handouts and group discussions about abstract nutritional concepts. Which adaptation strategy is most appropriate?",
   choices: {
@@ -18352,7 +18352,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-116",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is reviewing a culturally adapted version of a validated stress reduction program for Southeast Asian refugee women. The adaptation team replaced the original mindfulness meditation component with prayer and spiritual practice because community members reported strong religious identity. A fidelity review later identifies this as a problematic change. Why might this adaptation be considered a threat to program fidelity?",
   choices: {
@@ -18377,7 +18377,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-117",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is designing an asynchronous e-learning module on blood pressure self-monitoring for adults aged 55 to 70. Which instructional design principle is most important to apply when structuring the module's content?",
   choices: {
@@ -18402,7 +18402,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-118",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health department is designing a hybrid (partially in-person, partially online) diabetes prevention program. The planning team debates which program components should be delivered in-person versus online. Which allocation decision is most pedagogically sound?",
   choices: {
@@ -18427,7 +18427,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-119",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is designing a mobile health (mHealth) app-based intervention to support medication adherence in adults with hypertension. Which feature is most strongly supported by behavior change theory as a driver of sustained adherence?",
   choices: {
@@ -18452,7 +18452,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-120",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A public health organization wants to use a social media campaign to promote colorectal cancer screening among adults aged 45 to 75. The planning team is debating between a Facebook-based campaign and a TikTok-based campaign. Which planning criterion should most heavily inform this decision?",
   choices: {
@@ -18477,7 +18477,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-121",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is building a 6-session curriculum on cardiovascular disease prevention for a community health center. The scope-and-sequence plan places the session on medication adherence before the session on understanding cholesterol and blood pressure. A curriculum review committee flags this ordering. Why is the committee's concern justified?",
   choices: {
@@ -18502,7 +18502,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-122",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is mapping a 10-week youth sexual health curriculum to ensure horizontal alignment. Which best describes what horizontal alignment means in this context?",
   choices: {
@@ -18527,7 +18527,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-123",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator reviewing a multi-session tobacco prevention curriculum for middle school students finds that lung cancer physiology is taught in session 2, social refusal skills are taught in session 7, and peer pressure dynamics are taught in session 9. A curriculum expert recommends reversing the order of sessions 7 and 9. What is the most likely rationale for this recommendation?",
   choices: {
@@ -18552,7 +18552,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-124",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A school district health coordinator is conducting curriculum mapping for K-12 health education and discovers that sexually transmitted infection prevention is taught in grade 6, grade 9, and grade 11, with nearly identical content at each level. Which curriculum design principle is most clearly violated?",
   choices: {
@@ -18577,7 +18577,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-125",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is establishing a community advisory board (CAB) to guide the planning of a new maternal health program for a predominantly Somali immigrant community. Which action is most important in the initial CAB formation phase?",
   choices: {
@@ -18602,7 +18602,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-126",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "During participatory planning meetings for a community mental health program, a health educator notices that an influential community leader consistently dominates discussion, and other participants -- particularly women and younger adults -- rarely speak. Which action most directly addresses the power dynamic?",
   choices: {
@@ -18627,7 +18627,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-127",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator has completed a participatory planning process for a new physical activity program and has developed a program plan with strong community input. A senior administrator at the funding agency reviews the plan and requests several substantive changes that would shift the program's focus away from community-identified priorities toward priorities the agency prefers. Which response best reflects the health educator's professional and ethical responsibility?",
   choices: {
@@ -18652,7 +18652,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-128",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is planning a diabetes prevention program for a low-income Latino community and must identify key stakeholders beyond the immediate participant group. Which stakeholder mapping approach best ensures that all relevant parties are identified?",
   choices: {
@@ -18677,7 +18677,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-129",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator has developed a new fact sheet on hypertension management for a community health center serving primarily elderly African American patients. Before finalizing the materials, the educator conducts cognitive interviewing with eight target audience members. What is the primary purpose of this formative technique?",
   choices: {
@@ -18702,7 +18702,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-130",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator conducts a pilot test of a new 4-session cervical cancer prevention program with 15 participants before full implementation. The pilot reveals that session 3 consistently runs 40 minutes over the allotted time, participants find the session 2 group activity confusing, and facilitators report uncertainty about how to handle emotional disclosures during session 4. Which use of the pilot test findings is most appropriate?",
   choices: {
@@ -18727,7 +18727,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-131",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator conducting formative research for a new asthma self-management program uses focus groups to pre-test a proposed curriculum outline. Participants consistently express that the proposed session on 'triggers and avoidance' addresses knowledge they already have, but that they want content on communicating with physicians about treatment adjustments. Which planning action is most appropriate?",
   choices: {
@@ -18752,7 +18752,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-132",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator pre-tests a revised diabetes prevention brochure using both a readability formula (Flesch-Kincaid Grade Level = 7.2) and cognitive interviewing with target audience members. Despite the acceptable readability score, five of eight cognitive interview participants misinterpret the phrase 'managing blood sugar' as referring exclusively to reducing high blood sugar rather than keeping it within a range. What should the health educator conclude from these findings?",
   choices: {
@@ -18777,7 +18777,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-133",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator reviews a logic model for a community physical activity promotion program and notices that 'number of participants who attend at least 3 program sessions' is listed under 'Outcomes.' A program evaluator flags this as a logic model error. Why is the evaluator correct?",
   choices: {
@@ -18802,7 +18802,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-134",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A logic model for a school-based mental health promotion program lists the following in the outcomes column: (1) students demonstrate reduced depression symptoms, (2) school counselors feel more confident in mental health referrals, (3) district adopts a mental health policy. A program director asks the health educator to add 'reduced suicide rates in the district' to the outcomes column. Why should the health educator caution against this change?",
   choices: {
@@ -18827,7 +18827,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-135",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is developing a logic model for a new employee wellness program and must populate the 'inputs' column. Which items belong in the inputs column?",
   choices: {
@@ -18852,7 +18852,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-136",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator reviews a logic model for a community-based tobacco cessation program and identifies that the model lacks a clear pathway from short-term outcomes to long-term outcomes. Short-term outcomes include 'participants increase knowledge of nicotine addiction' and 'participants increase confidence in ability to quit.' Long-term outcomes include 'reduction in county-level smoking prevalence.' What critical element is missing from the model?",
   choices: {
@@ -18877,7 +18877,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-137",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is designing a new chronic disease self-management program and wants to build sustainability into the program from the planning phase, rather than addressing it only at the end of the grant period. Which sustainability strategy should be incorporated into the initial program design?",
   choices: {
@@ -18902,7 +18902,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-138",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is completing a sustainability assessment during the planning phase of a new school-based nutrition program. The assessment tool asks about 'program champion' presence in the school. Why is the presence of a program champion considered a sustainability factor?",
   choices: {
@@ -18927,7 +18927,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-139",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator building a sustainability plan for a community asthma education program identifies that the program currently depends on one grant-funded health educator position, one partner organization's in-kind meeting space, and annual supply funding from the city health department. Which sustainability vulnerability most urgently requires attention in the plan?",
   choices: {
@@ -18952,7 +18952,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-140",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "advanced",
   stem: "A health educator is planning fidelity monitoring for a multi-site implementation of a validated 8-session cardiovascular health program. Which set of fidelity components should be measured to capture whether the program was delivered as intended?",
   choices: {
@@ -18977,7 +18977,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-141",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is designing a fidelity monitoring system for a peer-led HIV prevention program. During planning, a colleague suggests that because the program uses trained peer educators rather than professional staff, fidelity standards should be relaxed to allow more peer autonomy. How should the health educator respond to this suggestion?",
   choices: {
@@ -19002,7 +19002,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-142",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is asked to design a comprehensive sexual health curriculum for a rural school district where several board members have publicly opposed content that goes beyond abstinence. The state health education standards mandate comprehensive sexual health education. Which planning approach best navigates this tension?",
   choices: {
@@ -19027,7 +19027,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "HEP-143",
-  domain: "Health Education Planning",
+  domain: "Health Education Pedagogy",
   difficulty: "challenge",
   stem: "A health educator is designing a substance use prevention program for a high school that has mandated the program following a student overdose incident. Many students and staff are skeptical that a school-administered program will address the real social dynamics driving drug use. Which planning consideration is most critical in a mandated program context?",
   choices: {
@@ -19056,7 +19056,7 @@ const originalQuestions: Question[] = [
 
   {
     id: "AE-101",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health educator is evaluating a 12-week workplace wellness program. Surveys show significant improvements in self-reported physical activity, but post-program focus groups reveal that employees felt coerced to participate and did not actually change their routines. Which mixed-methods integration strategy best addresses this contradiction?",
     choices: {
@@ -19081,7 +19081,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-102",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluator uses a sequential explanatory mixed-methods design to assess a school-based nutrition program. The quantitative phase reveals that students in intervention schools showed no statistically significant improvement in dietary recall scores compared to controls. The qualitative phase consists of teacher interviews. Which purpose does the qualitative phase PRIMARILY serve in this design sequence?",
     choices: {
@@ -19106,7 +19106,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-103",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A funder asks a health educator to demonstrate the economic value of a community diabetes prevention program that cost $180,000 to deliver and averted an estimated 12 cases of type 2 diabetes. The cost of treating one case of type 2 diabetes over a lifetime is estimated at $85,000. Which type of economic analysis is most appropriate, and what does it suggest?",
     choices: {
@@ -19131,7 +19131,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-104",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A state health department is comparing two smoking cessation programs. Program A costs $400 per participant and achieves a 30% quit rate. Program B costs $250 per participant and achieves a 20% quit rate. A cost-effectiveness analysis is conducted. Which conclusion is most defensible?",
     choices: {
@@ -19156,7 +19156,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-105",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education team is preparing a return-on-investment (ROI) report for a corporate wellness program to present to the CFO. The program reduced employee sick days by an average of 1.8 days per year. Which data element is MOST essential to convert this finding into a valid ROI calculation?",
     choices: {
@@ -19181,7 +19181,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-106",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A community health coalition wants to evaluate a neighborhood violence prevention program using community-based participatory research (CBPR) principles. A university-affiliated evaluator is leading the team. Which action MOST reflects authentic CBPR evaluation practice?",
     choices: {
@@ -19206,7 +19206,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-107",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "During a CBPR-based evaluation of a maternal health program in a low-income urban community, community co-evaluators disagree with the academic team's interpretation of interview data. The community members argue that a theme the academics labeled 'provider distrust' actually reflects a rational response to historical medical mistreatment. Which approach best upholds CBPR principles?",
     choices: {
@@ -19231,7 +19231,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-108",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health department is piloting an innovative mobile mental health support program for rural adolescents. Outcomes, target populations, and delivery mechanisms are still being refined. The program director asks for an evaluation approach. Which evaluation framework is MOST appropriate for this stage of program development?",
     choices: {
@@ -19256,7 +19256,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-109",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluator using a developmental evaluation approach is embedded in a team launching a new peer-navigator program for cancer screening in immigrant communities. After six months, the program model has shifted substantially from the original design. Which statement BEST describes the evaluator's appropriate role in this context?",
     choices: {
@@ -19281,7 +19281,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-110",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health educator is evaluating an evidence-based brief motivational interviewing (MI) intervention delivered by trained community health workers (CHWs). To determine whether the intervention produced outcomes, the evaluator must first verify that it was actually implemented as designed. Which evaluation component addresses this need?",
     choices: {
@@ -19306,7 +19306,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-111",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluation team finds that a fidelity assessment of a school-based mental health program shows high adherence to curriculum content but low implementation quality (facilitators rushed through sessions and skipped reflection activities). Outcome data shows no significant improvement in student coping skills. Which conclusion is MOST warranted?",
     choices: {
@@ -19331,7 +19331,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-112",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A 10-session physical activity program for older adults is evaluated for effectiveness. Analysis reveals that participants who attended 8 or more sessions showed significant improvements in balance scores, those who attended 4-7 sessions showed moderate but non-significant improvements, and those who attended fewer than 4 sessions showed no change. Which concept in evaluation science does this pattern MOST directly illustrate?",
     choices: {
@@ -19356,7 +19356,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-113",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluator wants to test whether a dose-response relationship exists between the number of health coaching sessions received and changes in hemoglobin A1c levels among adults with type 2 diabetes. Which analytical approach is MOST appropriate?",
     choices: {
@@ -19381,7 +19381,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-114",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health educator is presenting program evaluation findings to three different audiences in the same week: a state legislative committee, the program's community advisory board, and the federal agency that funds the program. Which principle should guide how the evaluator adapts the presentation for each audience?",
     choices: {
@@ -19406,7 +19406,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-115",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluator is preparing a brief for a city council that must vote on whether to continue funding a youth violence prevention program. The program showed a statistically significant 18% reduction in violent incidents (p = 0.03) but a confidence interval ranging from 2% to 34%. Which framing of this finding is MOST appropriate for a policymaking audience?",
     choices: {
@@ -19431,7 +19431,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-116",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A community advisory board reviews evaluation findings showing that a free mammography outreach program significantly increased screening rates among low-income women but had no effect on screening rates among women with private insurance. The board is frustrated and wants to know what went wrong. Which evaluative response is MOST appropriate?",
     choices: {
@@ -19456,7 +19456,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-117",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluation of a 6-month nutrition counseling program for adults with hypertension finds that sodium intake decreased significantly, but systolic blood pressure did not change significantly. These two findings conflict with the expected causal pathway. Which analytical step should the evaluator take FIRST?",
     choices: {
@@ -19481,7 +19481,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-118",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "An evaluator is reviewing data from a worksite health program and notices that the quantitative survey data shows no change in stress levels, while the qualitative interviews reveal that participants described the program as 'life-changing' and report major personal improvements. Which explanation is MOST likely to account for this pattern?",
     choices: {
@@ -19506,7 +19506,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-119",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A public health team launches a statewide social media campaign to increase HIV testing among young adults aged 18-29. After 3 months, the evaluation measures reach, frequency, and awareness. Reach increases significantly, but HIV testing rates in the target population do not change. Which evaluation concept MOST directly explains why a campaign can achieve high reach without changing behavior?",
     choices: {
@@ -19531,7 +19531,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-120",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A health communication evaluator wants to assess the effectiveness of a radio-based maternal health campaign across three rural counties. The evaluator measures: (1) percentage of the target audience who heard the campaign at least once, (2) average number of times heard per listener, (3) unprompted recall of the key message, and (4) prenatal care visit rates 6 months post-campaign. Which of the following correctly maps these measures to their evaluation categories?",
     choices: {
@@ -19556,7 +19556,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-121",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health educator is adapting a validated survey instrument originally developed with White middle-class adults for use with a low-income, predominantly Spanish-speaking immigrant population. The educator translates the instrument and administers it to both groups. Factor analysis reveals that the scale's items cluster into different dimensions in the two groups. What does this finding indicate?",
     choices: {
@@ -19581,7 +19581,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-122",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A culturally responsive evaluator is designing a process to assess the effectiveness of a tribal healing program that integrates traditional medicine practices with chronic disease management. Which action MOST reflects culturally responsive evaluation principles?",
     choices: {
@@ -19606,7 +19606,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-123",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education evaluator collects data via a smartphone app that passively tracks participants' step counts, sleep duration, and heart rate variability over 8 weeks during a worksite wellness program. Compared to self-report surveys, which of the following is the MOST significant advantage of this approach?",
     choices: {
@@ -19631,7 +19631,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-124",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluation team deploys a digital health app to collect ecological momentary assessment (EMA) data, prompting participants 4 times per day to report momentary stress levels during a 6-week mindfulness intervention. Which is the PRIMARY methodological advantage of EMA over retrospective weekly surveys in this context?",
     choices: {
@@ -19656,7 +19656,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-125",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A longitudinal evaluation of a 12-month diabetes self-management education program finds that 35% of the original 200 participants dropped out before the 12-month follow-up assessment. The evaluator notices that dropouts had higher baseline HbA1c levels than completers. Which type of missing data mechanism MOST likely applies, and what is its primary consequence?",
     choices: {
@@ -19681,7 +19681,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-126",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluator is conducting a 24-month longitudinal study of a pediatric obesity prevention program. At 6 months, 15% of participants are lost to follow-up. The evaluator wants to handle missing data in a way that preserves the intent-to-treat principle. Which approach is MOST defensible?",
     choices: {
@@ -19706,7 +19706,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-127",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health educator is evaluating a multicomponent cancer screening campaign using a mixed-methods design. The evaluator conducts a concurrent triangulation strategy, collecting quantitative screening rate data and qualitative patient interview data simultaneously. What is the PRIMARY purpose of triangulation in this design?",
     choices: {
@@ -19731,7 +19731,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-128",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluator is designing a fidelity monitoring system for a newly disseminated evidence-based HIV prevention program being implemented by 15 community-based organizations across a state. Which combination of fidelity components provides the most comprehensive picture of implementation quality?",
     choices: {
@@ -19756,7 +19756,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-129",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health department evaluator presents 12-month evaluation results for a food security program to a community town hall. The data show a 22% reduction in food insecurity screening scores. A community member asks: 'Does this mean things actually got better for us?' Which response BEST demonstrates culturally responsive communication of evaluation findings?",
     choices: {
@@ -19781,7 +19781,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-130",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A nonprofit organization's board of directors receives an evaluation summary showing that their 3-year opioid recovery support program significantly improved 6-month sobriety rates. The board asks the evaluator whether this means the program should be expanded. Which evaluative consideration is MOST important to raise before recommending expansion?",
     choices: {
@@ -19806,7 +19806,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-131",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluator is preparing a final report for a federal grant agency that funded a 3-year community health worker (CHW) program. The evaluation found significant improvements in blood pressure control and diabetes management, but also found that the program did not reach the originally proposed number of participants (achievement was 68% of target). How should the evaluator handle this in the report?",
     choices: {
@@ -19831,7 +19831,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-132",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A statewide tobacco prevention media campaign spent $2.4 million over 18 months. Post-campaign surveys show that 61% of adults aged 18-44 recalled seeing or hearing the campaign. Among those with confirmed recall, smoking prevalence declined by 8 percentage points compared to a 2-point decline in a matched comparison state with no campaign. Which campaign evaluation metric does the 8-point versus 2-point comparison MOST directly address?",
     choices: {
@@ -19856,7 +19856,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-133",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluator is asked to assess whether a social media campaign targeting adolescents about vaping dangers changed behavior. The evaluator has access to platform analytics showing impressions, clicks, shares, and video completions, as well as a post-campaign survey of 400 adolescents. Which data combination provides the STRONGEST evidence of behavioral impact?",
     choices: {
@@ -19881,7 +19881,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-134",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health educator is designing an evaluation of a diabetes self-management program for a predominantly elderly Somali-American refugee community. Which action is MOST essential during instrument development to ensure cultural validity of the assessment tools?",
     choices: {
@@ -19906,7 +19906,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-135",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluator conducting a culturally responsive evaluation of a Latino community health program reviews a dataset and finds that the Spanish-speaking participants scored significantly lower on a health literacy scale than English-speaking participants. Before concluding that Spanish-speaking participants have lower health literacy, what should the evaluator examine FIRST?",
     choices: {
@@ -19931,7 +19931,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-136",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A public health researcher uses GPS location data from a sample of participants' smartphones to measure exposure to neighborhood fast food environments during a nutrition intervention study. Which ethical consideration is MOST critical when using this passive geolocation data?",
     choices: {
@@ -19956,7 +19956,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-137",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluator is analyzing 6-month app engagement data from a digital mental health program. The data show that 70% of users opened the app on Day 1, 40% on Day 7, 20% on Day 30, and 8% on Day 180. The program team is alarmed by the Day 180 numbers and asks what this pattern means for the evaluation. Which interpretation is MOST accurate?",
     choices: {
@@ -19981,7 +19981,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-138",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "An evaluator conducting a 24-month longitudinal study of a childhood asthma management program finds that 28% of participants were lost to follow-up by month 12, and that children with more severe asthma at baseline were more likely to have dropped out. To minimize the impact of this attrition pattern on outcome estimates, which method is MOST appropriate?",
     choices: {
@@ -20006,7 +20006,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-139",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A mixed-methods evaluation of a post-partum depression support program collects quantitative depression scale scores and qualitative narratives from program completers. The quantitative data shows modest but significant reductions in depression scores. The qualitative narratives describe profound personal transformation, restored relationships, and renewed sense of purpose. Which integration approach MOST accurately describes how these findings should be synthesized?",
     choices: {
@@ -20031,7 +20031,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-140",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A formative mixed-methods evaluation uses concurrent data collection to improve an adolescent substance use prevention program mid-implementation. Quantitative pre-post knowledge tests show improvement, but qualitative observation data reveals that facilitators are reading directly from slides, students appear disengaged, and peer discussion activities are being skipped. Which action should the evaluator recommend?",
     choices: {
@@ -20056,7 +20056,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-141",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education evaluator is assessing a multisite breast cancer awareness program using a participatory approach. Community co-evaluators at one site report that participants described feeling stigmatized by the program's messaging about risk factors. The academic evaluator did not observe this theme in the site survey data. Which action MOST reflects best practice in participatory evaluation?",
     choices: {
@@ -20081,7 +20081,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-142",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluation team is designing an outcomes measurement system for a 5-year, federally funded initiative to reduce health disparities in rural Appalachian communities. The initiative involves 12 community partners implementing locally adapted versions of a shared framework. Which evaluation design consideration is MOST important for measuring both shared outcomes and local adaptation?",
     choices: {
@@ -20106,7 +20106,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AE-143",
-    domain: "Assessment and Evaluation",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An evaluator reviewing data from a 12-month chronic disease self-management program finds the following: intervention participants show statistically significant improvement on a knowledge test (d = 0.85) but only a small, non-significant improvement in self-efficacy (d = 0.18), and no change in clinical outcomes (HbA1c, blood pressure). The program theory hypothesized that knowledge gains would lead to improved self-efficacy, which would then lead to better clinical control. Which conclusion is MOST defensible?",
     choices: {
@@ -20131,7 +20131,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-101",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator is monitoring a state legislature's calendar and notices that a high-profile child obesity report will be released the same week the nutrition committee is scheduled to hold public hearings. The educator wants to use this moment to advance a school vending machine policy. This situation best illustrates which advocacy concept?",
     choices: {
@@ -20156,7 +20156,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-102",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health advocacy coalition is deciding whether to publicly criticize a city council member who has blocked a smoke-free parks ordinance or to continue working with the member's staff behind the scenes. The distinction between these two approaches is best described as the difference between which pair of advocacy strategies?",
     choices: {
@@ -20181,7 +20181,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-103",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator wants to build political will among state legislators for a safe needle exchange program. Legislators have expressed concern that constituents will perceive the program as condoning drug use. Which advocacy communication strategy would MOST effectively address this barrier?",
     choices: {
@@ -20206,7 +20206,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-104",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "An advocacy organization has allies inside a health department who share information about upcoming budget decisions before they are public. These allies have limited ability to speak out publicly due to their positions. In advocacy theory, these individuals are best described as which type of actor?",
     choices: {
@@ -20231,7 +20231,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-105",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator is preparing testimony for a state budget hearing to advocate for increased funding for school-based mental health services. The hearing is scheduled for 15 minutes total, with three other advocates also testifying. Which approach reflects best practice for this type of advocacy communication?",
     choices: {
@@ -20256,7 +20256,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-106",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health educator advising a coalition that wants to advance a sugar-sweetened beverage tax faces well-funded industry opposition. The coalition has strong public health evidence and a two-year horizon. Which of the following actions would MOST effectively build durable political will?",
     choices: {
@@ -20283,7 +20283,7 @@ const originalQuestions: Question[] = [
   // === COUNTER-MESSAGING AND MISINFORMATION (AC-107 to AC-110) ===
 {
     id: "AC-107",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator is developing a public communication strategy to address the widespread myth that the flu vaccine causes the flu. Research on misinformation correction suggests that repeating the false claim in the correction can increase its familiarity and thus its perceived credibility. This phenomenon is known as which of the following?",
     choices: {
@@ -20308,7 +20308,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-108",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health educator is creating a social media post to counter the misinformation claim that COVID-19 vaccines contain microchips. Which message structure is MOST consistent with evidence-based misinformation correction principles?",
     choices: {
@@ -20333,7 +20333,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-109",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A county health department is responding to rapidly spreading social media misinformation claiming the local water supply is contaminated. Laboratory testing shows the water is safe. Which principle should MOST guide the initial public statement?",
     choices: {
@@ -20358,7 +20358,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-110",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health educator reviewing literature on misinformation correction encounters the concept of inoculation theory. Which intervention design most directly applies this theory to a vaccine hesitancy communication campaign?",
     choices: {
@@ -20385,7 +20385,7 @@ const originalQuestions: Question[] = [
   // === HEALTH JOURNALISM AND MEDIA RELATIONS (AC-111 to AC-114) ===
 {
     id: "AC-111",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator reads a local news article that misrepresents a recent study by stating that a supplement 'cures' diabetes, when the study only found a modest association in a small observational sample. What is the MOST appropriate first step the educator should take?",
     choices: {
@@ -20410,7 +20410,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-112",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A reporter calls a health educator for comment on a new study linking cell phone use to brain tumors. The educator knows the study is preliminary and that the overall body of evidence does not support this conclusion. Which response strategy best reflects health communication best practice?",
     choices: {
@@ -20435,7 +20435,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-113",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health educator is preparing a health department spokesperson to be interviewed on live television about an ongoing norovirus outbreak at a local school. Which preparation technique is MOST important for ensuring message accuracy and clarity under pressure?",
     choices: {
@@ -20460,7 +20460,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-114",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator wants to proactively build relationships with local health reporters before a crisis occurs. Which approach is MOST consistent with long-term effective media relations strategy?",
     choices: {
@@ -20487,7 +20487,7 @@ const originalQuestions: Question[] = [
   // === COMMUNICATION CAMPAIGN EVALUATION (AC-115 to AC-119) ===
 {
     id: "AC-115",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator has just completed a six-month social media campaign promoting HIV testing among men who have sex with men. To evaluate whether the campaign achieved its communication objectives, the educator should assess outcomes at which level of the hierarchy of communication effects?",
     choices: {
@@ -20512,7 +20512,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-116",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "An evaluation team is measuring the impact of a statewide healthy eating campaign. They want to determine whether the campaign, and not other factors, caused the observed increase in fruit and vegetable consumption. Which evaluation design would provide the strongest evidence of campaign causality?",
     choices: {
@@ -20537,7 +20537,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-117",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health communication campaign evaluator wants to measure attitude change toward organ donation following a six-week multimedia campaign. Which data collection method is MOST appropriate for this outcome?",
     choices: {
@@ -20562,7 +20562,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-118",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "In evaluating a health communication campaign, a health educator distinguishes between outputs, outcomes, and impact. Which of the following correctly categorizes each level?",
     choices: {
@@ -20587,7 +20587,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-119",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health educator is reviewing a campaign evaluation report that shows high message reach (85% of target audience exposed) but minimal change in knowledge or behavior. Which explanation for this pattern is MOST consistent with communication theory?",
     choices: {
@@ -20614,7 +20614,7 @@ const originalQuestions: Question[] = [
   // === NARRATIVE AND STORYTELLING IN HEALTH COMMUNICATION (AC-120 to AC-122) ===
 {
     id: "AC-120",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator is designing a campaign to increase colorectal cancer screening among adults over 50 who have low awareness of personal risk. Research suggests that narrative messages may be more effective than statistical messages for this audience. Which mechanism MOST explains why narratives can outperform statistics in changing health behavior intentions?",
     choices: {
@@ -20639,7 +20639,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-121",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health educator is deciding whether to use a statistical message or a personal story to advocate for increased mental health funding at a city council meeting. The city council members are experienced policy makers who are likely to scrutinize arguments carefully. Which communication approach is MOST appropriate for this audience and setting?",
     choices: {
@@ -20664,7 +20664,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-122",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator is working with a community member who has agreed to share her personal story of surviving cervical cancer to encourage other women to get Pap tests. Before the community member delivers her story publicly, which ethical obligation is MOST important for the health educator to address?",
     choices: {
@@ -20691,7 +20691,7 @@ const originalQuestions: Question[] = [
   // === MOTIVATIONAL INTERVIEWING IN PRACTICE (AC-123 to AC-126) ===
 {
     id: "AC-123",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health educator is using motivational interviewing with a client who is ambivalent about quitting smoking. The client says, 'I know I should quit, but smoking is the only thing that helps me relax after work.' Which MI-consistent response BEST demonstrates reflection and explores the client's ambivalence?",
     choices: {
@@ -20716,7 +20716,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-124",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "During a motivational interviewing session about increasing physical activity, a client says, 'Everyone keeps telling me to exercise, but my knees hurt and I really don't see the point.' The health educator responds, 'You are absolutely right that knee pain makes exercise harder.' The educator has MOST likely made which MI error?",
     choices: {
@@ -20741,7 +20741,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-125",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator using motivational interviewing asks a client to rate on a scale of 0 to 10 how important it is to them to reduce their alcohol consumption. The client says '6.' The educator then asks, 'What would need to happen for it to be a 7 or 8?' This technique is BEST described as which MI strategy?",
     choices: {
@@ -20766,7 +20766,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-126",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health educator encounters a client who repeatedly uses language that indicates commitment to change: 'I am going to start walking every morning,' 'I plan to cut out fast food this week,' and 'I will make an appointment with my doctor.' In MI terminology, these statements are examples of which type of client language?",
     choices: {
@@ -20793,7 +20793,7 @@ const originalQuestions: Question[] = [
   // === CRISIS COMMUNICATION (AC-127 to AC-130) ===
 {
     id: "AC-127",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "During the first 24 hours of a foodborne illness outbreak affecting a community event, the local health department has limited confirmed information. The communications director asks the health educator what message should be issued immediately. Which principle from crisis and emergency risk communication (CERC) should guide this decision?",
     choices: {
@@ -20818,7 +20818,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-128",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "During an ongoing influenza outbreak, conflicting statements have been made by the mayor's office and the health department about the severity of the situation. Public trust in both agencies has declined. Which crisis communication principle was most clearly violated, and what is the recommended corrective action?",
     choices: {
@@ -20843,7 +20843,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-129",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A rumor spreads on social media claiming that a local hospital is 'turning away' uninsured patients during a disease outbreak, which is factually false. The hospital's communications team asks the health educator how to respond. Which rumor control strategy is MOST appropriate?",
     choices: {
@@ -20868,7 +20868,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-130",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health department is responding to a chemical spill near a residential neighborhood. The incident commander wants to use a single designated spokesperson for all public communications. A hospital administrator and an environmental scientist both insist on speaking to the press independently. Which argument BEST justifies the single-spokesperson approach?",
     choices: {
@@ -20895,7 +20895,7 @@ const originalQuestions: Question[] = [
   // === INTERSECTIONALITY IN COMMUNICATION (AC-131 to AC-132) ===
 {
     id: "AC-131",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health educator is designing a communication campaign to increase diabetes self-management support among low-income, undocumented immigrant women with limited English proficiency. An intersectional approach to this campaign would MOST directly require which of the following?",
     choices: {
@@ -20920,7 +20920,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-132",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator is reviewing a tobacco cessation campaign that was developed for 'African American adults' as a target audience. A colleague argues that the campaign is not sufficiently intersectional. Which critique MOST accurately reflects an intersectional communication perspective?",
     choices: {
@@ -20947,7 +20947,7 @@ const originalQuestions: Question[] = [
   // === POLICY COMMUNICATION (AC-133 to AC-135) ===
 {
     id: "AC-133",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator is translating a research study on the association between food deserts and childhood obesity into a two-page policy brief for state legislators. Which characteristic is MOST important for an effective policy brief in this context?",
     choices: {
@@ -20972,7 +20972,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-134",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health educator is explaining the same childhood vaccination data to two different audiences on the same day: a state legislator and a group of parents at a community health fair. Which adaptation of the communication approach is MOST important?",
     choices: {
@@ -20997,7 +20997,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-135",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator wants to communicate the findings of a community health needs assessment to both a local health board and the community members whose data were collected. Which of the following BEST describes the communication approach appropriate for each audience?",
     choices: {
@@ -21024,7 +21024,7 @@ const originalQuestions: Question[] = [
   // === COMMUNICATION ETHICS (AC-136 to AC-138) ===
 {
     id: "AC-136",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health educator is developing a social media campaign to increase flu vaccination rates. A colleague suggests using highly alarming statistics about flu mortality to 'scare people into getting vaccinated.' The colleague argues that the statistics are technically accurate. Which ethical concern is MOST relevant to this approach?",
     choices: {
@@ -21049,7 +21049,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-137",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A pharmaceutical company offers to fund a health educator's community diabetes prevention program in exchange for permission to distribute branded materials and collect participant contact information for marketing purposes. Which ethical principle MOST clearly applies to this situation?",
     choices: {
@@ -21074,7 +21074,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-138",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator is asked to develop messaging that emphasizes personal responsibility for preventing type 2 diabetes by promoting diet and exercise. A colleague argues that this framing ignores the social determinants of health and may unfairly blame individuals for structural conditions beyond their control. Which ethical principle in health communication does the colleague's concern MOST directly invoke?",
     choices: {
@@ -21101,7 +21101,7 @@ const originalQuestions: Question[] = [
   // === DIGITAL HEALTH COMMUNICATION (AC-139 to AC-141) ===
 {
     id: "AC-139",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator is evaluating a patient portal's communication features at a primary care clinic. Many patients over 65 report that they never check their portal messages, even when their provider sends important lab results. Which factor MOST likely explains this communication failure?",
     choices: {
@@ -21126,7 +21126,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-140",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health educator is advising a clinic that wants to implement telehealth visits for chronic disease management in a rural underserved community. The clinic asks which communication considerations are MOST critical for ensuring effective telehealth communication with this population.",
     choices: {
@@ -21151,7 +21151,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-141",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator is reviewing evidence on using mobile health applications to support behavior change. Which feature of a health app is MOST associated with sustained engagement and behavior change over time, according to behavior change theory?",
     choices: {
@@ -21178,7 +21178,7 @@ const originalQuestions: Question[] = [
   // === ORGANIZATIONAL COMMUNICATION (AC-142 to AC-143) ===
 {
     id: "AC-142",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "challenge",
     stem: "A health educator working within a large hospital system wants to advocate internally for a policy requiring all food sold in the hospital cafeteria to meet nutritional standards. The chief executive officer has not prioritized this issue. Which internal advocacy strategy is MOST likely to be effective?",
     choices: {
@@ -21203,7 +21203,7 @@ const originalQuestions: Question[] = [
   },
 {
     id: "AC-143",
-    domain: "Advocacy and Communication",
+    domain: "Community Health and Advocacy",
     difficulty: "advanced",
     stem: "A health educator at a local health department wants to change the agency's written communication materials to better serve clients with low health literacy. The educator faces resistance from supervisors who believe current materials are adequate. Which communication strategy would MOST effectively build internal support for this change?",
     choices: {
@@ -21228,7 +21228,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-101",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A county health department receives notification in October that its federal Title V grant will be cut by 22% for the remainder of the fiscal year. The health educator managing the program must present a revised budget to the funding agency within two weeks. Which action should be taken first?",
     choices: {
@@ -21253,7 +21253,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-102",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A school district receives a federal grant to expand health education programming. The district proposes to use grant funds to pay for health education teacher salaries that were previously covered by the general fund, redirecting the freed-up general fund money to a new athletic facility. A grant monitor flags this arrangement. Which principle does this practice violate?",
     choices: {
@@ -21278,7 +21278,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-103",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "During a mid-year budget review, a program director finds that the travel line item is 40% underspent because a statewide conference was cancelled, while the training and professional development line is 30% overspent due to an unplanned staff certification requirement. The grant budget allows reallocation between line items with written funder approval above 10% of the total award. The variance in each line is 8% of the total award. Which is the most appropriate next step?",
     choices: {
@@ -21303,7 +21303,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-104",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health educator supervises a community outreach specialist who has missed three consecutive quarterly reporting deadlines, submitted incomplete client documentation twice, and arrived late to four scheduled community events in the past six months. The supervisor has had two informal check-in conversations about performance. Which is the most appropriate next step in addressing this employee's performance?",
     choices: {
@@ -21328,7 +21328,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-105",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A health educator places a program coordinator on a formal Performance Improvement Plan (PIP) after documented coaching and a written warning. Thirty days into the 60-day PIP, the coordinator's supervisor leaves the organization and a new supervisor is hired. Which action is most important for the health educator to take regarding the PIP?",
     choices: {
@@ -21353,7 +21353,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-106",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health educator is hired to lead a new adolescent sexual health program at a school district. The principal of the highest-need school in the district publicly opposes the program, has declined to publicize it to parents, and has refused to provide a room for curriculum delivery. Which strategy is most likely to build the necessary internal support to move the program forward?",
     choices: {
@@ -21378,7 +21378,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-107",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A nonprofit health educator director is preparing the annual budget request but knows the executive director is skeptical of the health education department's impact. Which approach is most effective for building internal organizational support for the department's resource request?",
     choices: {
@@ -21403,7 +21403,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-108",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education program hires an independent contractor to develop a six-module curriculum. The contract specifies deliverables, a timeline, and a fixed fee. Four months into the project, the contractor has delivered only two modules and requests a 30-day extension and a 15% fee increase. Which element of the original contract is most relevant to evaluating this request?",
     choices: {
@@ -21428,7 +21428,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-109",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A program director is monitoring a consultant's deliverables under a technical assistance contract and notices that the monthly progress reports submitted by the consultant consistently overstate the number of training sessions completed. The director has access to attendance rosters that contradict the reported numbers. Which action should the director take?",
     choices: {
@@ -21453,7 +21453,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-110",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A health education organization is preparing to scale a successful pilot diabetes prevention program from two community sites to twelve sites over 18 months. The pilot was delivered by two highly experienced health educators who adapted materials extensively to local context. Which capacity challenge is MOST critical to address before beginning the scale-up?",
     choices: {
@@ -21478,7 +21478,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-111",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "During a scale-up from pilot to full implementation, program leadership decides to add three new sites simultaneously in the first expansion cohort. A health educator advising on the rollout recommends a staged cohort approach instead. Which rationale best supports the staged cohort recommendation?",
     choices: {
@@ -21503,7 +21503,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-112",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A health educator is introducing a new electronic health records system to replace paper-based client tracking. Several senior staff members are openly critical of the change, arguing that the new system is unnecessary and will slow down services. Using Kotter's change management model, which action should the health educator take first?",
     choices: {
@@ -21528,7 +21528,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-113",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health educator is managing a change initiative to move all client communication to a new text-based appointment reminder system. Three months after rollout, adoption rates remain low among front-line staff who report the system is 'too complicated.' Which response reflects the most effective change management practice at this stage?",
     choices: {
@@ -21553,7 +21553,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-114",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A state health department program manager is required to submit quarterly performance reports to a federal funder using a standardized reporting template. The program manager discovers that the template requires several data fields that are not currently collected in the program's client intake process. With a report due in 45 days, which action is most appropriate?",
     choices: {
@@ -21578,7 +21578,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-115",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A health education organization stores client records in a cloud-based case management system. A staff member reports that they shared a client's name, diagnosis, and appointment history via personal email to coordinate with a community partner organization. No business associate agreement (BAA) exists with that community partner. Under HIPAA, which statement most accurately describes the organization's obligation?",
     choices: {
@@ -21603,7 +21603,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-116",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education department director is reviewing data privacy practices and learns that staff routinely include participant names and health screening results in email subject lines when communicating with partner agencies. Which corrective action is most appropriate?",
     choices: {
@@ -21628,7 +21628,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-117",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A program director receives the funder's required mid-year data report template and discovers that one required metric -- the number of participants who completed all six program sessions -- cannot be calculated because the attendance tracking system was not designed to link individual sessions to individual clients. With four months remaining in the grant year, which action is most strategically sound?",
     choices: {
@@ -21653,7 +21653,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-118",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A school district implementing a federally funded health education program is asked by a local university researcher to share the program's student participation roster and pre-post survey data for a dissertation study. The district's IRB approval covers the program's own internal evaluation. Which federal law most directly governs the district's decision about sharing this student data with the researcher?",
     choices: {
@@ -21678,7 +21678,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-119",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A community health organization is conducting competitive bidding for a three-year evaluation services contract worth $180,000. Two proposals are received. Proposal A is technically stronger but 25% higher in cost. Proposal B meets minimum technical requirements and is lower cost. Which factor should be most determinative in the selection decision?",
     choices: {
@@ -21703,7 +21703,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-120",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A health education program manager needs to procure specialized training services that can only be provided by a single credentialed organization nationwide. Rather than conducting a competitive bid, the manager proposes sole-source procurement. Which documentation is most essential to justify the sole-source determination?",
     choices: {
@@ -21728,7 +21728,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-121",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health educator is developing a scope of work for a consultant who will provide six months of capacity-building support. Which element of the scope of work is most critical for enabling meaningful performance monitoring throughout the contract period?",
     choices: {
@@ -21753,7 +21753,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-122",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A health education department head is reviewing the qualifications of candidates for a vacant health educator position. One finalist holds a Master of Public Health degree and five years of experience but is not a Certified Health Education Specialist (CHES). Another finalist holds a Bachelor of Science in Health Education, two years of experience, and is CHES-certified. Which consideration should most directly guide the hiring decision?",
     choices: {
@@ -21778,7 +21778,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-123",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education program director is drafting a position description for a new Master Certified Health Education Specialist (MCHES) coordinator role. Which aspect of the MCHES credential is most accurately reflected in the job duties that should be listed?",
     choices: {
@@ -21803,7 +21803,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-124",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A county health department director serves on the board of directors of a local nonprofit that is applying for a county-administered health education grant. The director has influence over the grant review committee's recommendations. Which action is most consistent with conflict-of-interest management best practice?",
     choices: {
@@ -21828,7 +21828,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-125",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education program coordinator recommends a specific vendor for a program supply contract and discloses that the coordinator's spouse is an employee of that vendor. The organization's conflict-of-interest policy requires disclosure but does not explicitly address spousal employment. Which action should the program director take?",
     choices: {
@@ -21853,7 +21853,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-126",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education organization wants to build a pipeline of future health educators by establishing a formal field placement program with a local university. Which organizational capacity should be developed first to ensure the program is sustainable and beneficial to both students and the organization?",
     choices: {
@@ -21878,7 +21878,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-127",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A university-affiliated health education student is completing a field placement at a community health organization. The student's site supervisor notices the student is struggling with professional communication and boundaries with clients, despite strong academic performance. According to field placement supervision best practice, which action is most appropriate?",
     choices: {
@@ -21903,7 +21903,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-128",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education manager transitions a team of six program staff to a hybrid work model, with staff working two days per week remotely. One month into the arrangement, two staff members report feeling disconnected from the team, while others express satisfaction with the flexibility. Which management action is most directly responsive to the connection concern?",
     choices: {
@@ -21928,7 +21928,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-129",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A health education program manager supervises a fully remote team delivering virtual health education to a rural population. During a program review, it becomes clear that client engagement metrics are declining despite staff reporting that sessions are running as planned. Which management action should the program manager prioritize?",
     choices: {
@@ -21953,7 +21953,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-130",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education program receives a new contract from a state agency that requires the organization to collect and report client-level data using the state's proprietary web-based data system. The program director is concerned about storing client personal information in an external state-managed database. Which action is most appropriate before the program begins collecting data in the state system?",
     choices: {
@@ -21978,7 +21978,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-131",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A nonprofit health education organization is exploring accreditation of its flagship community health worker training program through a recognized national body. The executive director is uncertain whether the investment is justified. Which argument most accurately reflects the organizational management value of accreditation?",
     choices: {
@@ -22003,7 +22003,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-132",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education program is transitioning from a two-year pilot to a permanently institutionalized program within a hospital system. The program director is asked to develop a sustainability plan. Which element most distinguishes institutionalization from simple continuation of grant funding?",
     choices: {
@@ -22028,7 +22028,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-133",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health educator is asked to serve as a paid consultant to a community organization while simultaneously managing a grant that makes subcontracts to organizations in the same service area. The community organization has not yet applied for a subcontract. Which is the most important ethical obligation for the health educator to fulfill at this point?",
     choices: {
@@ -22053,7 +22053,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-134",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "An organizational policy requires all employees to submit a conflict-of-interest disclosure form annually. A health educator who manages vendor relationships has not submitted the form for two years despite annual reminders. The supervisor has not enforced the requirement. Which management failure does this scenario most clearly illustrate?",
     choices: {
@@ -22078,7 +22078,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-135",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education organization is managing a contract with a community partner organization under which the partner provides outreach services in exchange for a monthly payment. The organization has not received deliverable reports from the partner in three months, yet payments have continued. Which corrective action is most immediately necessary?",
     choices: {
@@ -22103,7 +22103,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-136",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education department is experiencing high turnover among early-career health educators, most of whom leave within 18 months for positions with higher salaries in clinical settings. The department director wants to build a more stable workforce pipeline. Which long-term workforce development strategy is most likely to improve retention?",
     choices: {
@@ -22128,7 +22128,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-137",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A state health department is developing a workforce plan to address a projected shortage of health educators in rural counties over the next decade. Which strategy most effectively addresses both the pipeline and the retention dimensions of a long-term workforce shortage?",
     choices: {
@@ -22153,7 +22153,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-138",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education manager responsible for a hybrid team is preparing to implement a new outcome reporting system that requires all staff to learn a different data entry workflow. Two staff members work fully remotely and were not included in the in-person training session where the workflow was demonstrated. Which action should the manager take to ensure equitable access to the change process?",
     choices: {
@@ -22178,7 +22178,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-139",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A health education organization submits a grant application that includes a logic model projecting a 40% reduction in emergency department utilization among program participants within two years. After the grant is awarded, the program director realizes the organization does not have access to ED utilization data for the target population. Which management action is most appropriate?",
     choices: {
@@ -22203,7 +22203,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-140",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education program manager is informed by HR that one of her program coordinators has filed a formal internal grievance alleging that their recent performance improvement plan was issued in retaliation for raising a workplace safety concern three months earlier. Which action is most appropriate for the manager to take immediately?",
     choices: {
@@ -22228,7 +22228,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-141",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A health educator managing a community-based diabetes program wants to ensure that program data is used effectively for continuous quality improvement while also protecting participant privacy. A board member suggests that the evaluation reports shared with the full board should include individual participant case examples with names removed but with unique characteristics (age, zip code, diagnosis year) that could allow re-identification. Which response is most appropriate?",
     choices: {
@@ -22253,7 +22253,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-142",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "advanced",
     stem: "A health education organization is transitioning its program delivery from in-person to a hybrid model that includes virtual group sessions. The technology platform selected requires participants to create accounts with email addresses. A community health educator raises concern that the email requirement will create a participation barrier for older adults and low-income participants who lack email access. Which management action best reflects health equity principles in program administration?",
     choices: {
@@ -22278,7 +22278,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "AM-143",
-    domain: "Administration and Management",
+    domain: "Health Education Pedagogy",
     difficulty: "challenge",
     stem: "A health education program director is preparing an internal administrative review of the past grant cycle and wants to assess whether the program's management systems performed as intended. Which combination of indicators would most comprehensively reflect the strength of the administrative and management infrastructure?",
     choices: {
@@ -22306,7 +22306,7 @@ const originalQuestions: Question[] = [
 // VirtualVillageMom Learning Systems Praxis 5551 Mastery Lab Version 2
 {
   id: "CPH-101",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A county health department is partnering with the transportation planning authority to evaluate a proposed highway expansion project. The health department's primary rationale for participating in this review is best described by which public health framework?",
   choices: {
@@ -22331,7 +22331,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-102",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A state legislature is debating a bill that would raise the minimum wage. A health educator working with a coalition advocating for health equity wants to present evidence for why this bill should be considered a public health issue. Which argument most directly reflects a Health in All Policies rationale?",
   choices: {
@@ -22356,7 +22356,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-103",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator in a mid-size U.S. city learns that tuberculosis (TB) rates in their community have risen sharply among recent immigrants from a country experiencing a TB outbreak. Which principle best explains why this local health educator should be knowledgeable about global TB epidemiology?",
   choices: {
@@ -22381,7 +22381,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-104",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "The United Nations Sustainable Development Goals (SDGs) differ from the Millennium Development Goals (MDGs) in a way that is particularly relevant to health educators practicing in high-income countries. Which statement best captures that distinction?",
   choices: {
@@ -22406,7 +22406,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-105",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A county in a rural farming community experiences an outbreak of a novel zoonotic disease traced to livestock on local farms. The public health response requires coordination among human medicine clinicians, veterinarians, and environmental scientists. This response is most consistent with which framework?",
   choices: {
@@ -22431,7 +22431,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-106",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "Over the past two decades, the geographic range of Aedes aegypti mosquitoes has expanded northward in the continental United States. A health educator explaining the public health significance of this expansion should emphasize which One Health concept?",
   choices: {
@@ -22456,7 +22456,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-107",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "Research consistently shows that residents of neighborhoods with high poverty concentration, limited green space, and poor air quality have worse health outcomes than residents of more affluent neighborhoods in the same city, even after controlling for individual-level risk factors. This body of evidence is most directly described by which concept?",
   choices: {
@@ -22481,7 +22481,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-108",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator notes that in their metropolitan area, life expectancy varies by as much as 20 years across neighborhoods separated by only a few miles. The educator wants to illustrate the specific mechanisms by which neighborhood of residence produces this disparity. Which set of pathways most comprehensively explains this finding?",
   choices: {
@@ -22506,7 +22506,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-109",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "Following a major hurricane, a coastal community rebuilds neighborhood social networks, establishes mutual aid organizations, and creates community emergency response teams. A public health professional evaluating this process would identify it as building which capacity?",
   choices: {
@@ -22531,7 +22531,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-110",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is designing a community resilience program for a low-income neighborhood that has experienced repeated flooding events. Which intervention strategy would most directly strengthen the community's capacity for collective action and reduce vulnerability to future flood-related health impacts?",
   choices: {
@@ -22556,7 +22556,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-111",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "Residential segregation, redlining, and underfunding of schools in predominantly Black neighborhoods are examples of policies and practices that have shaped current health outcomes. A health educator describing these as causes of health inequity is applying which theoretical framework?",
   choices: {
@@ -22581,7 +22581,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-112",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is presenting data showing that Black mothers in the United States experience preterm birth at more than double the rate of white mothers, a disparity that persists even after controlling for income, education, and access to prenatal care. Which mechanism most strongly supported by current evidence best explains this residual disparity?",
   choices: {
@@ -22606,7 +22606,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-113",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A community in a low-income urban neighborhood has limited access to fresh produce due to a high density of fast food restaurants and convenience stores and a lack of full-service grocery stores. This phenomenon is most accurately described as which condition?",
   choices: {
@@ -22631,7 +22631,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-114",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A tribal nation in the Southwest is working to restore traditional agricultural practices and seed-saving traditions as part of a community health initiative. The health educator supporting this effort frames it within which concept that most accurately describes the community's goals?",
   choices: {
@@ -22656,7 +22656,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-115",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A public health department is designing an intervention to address heat-related illness in a city that has experienced increasingly frequent extreme heat events. Which population should be identified as highest priority for targeted outreach, based on evidence of greatest vulnerability?",
   choices: {
@@ -22681,7 +22681,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-116",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "Climate change is predicted to expand the geographic range of Lyme disease-carrying ticks in North America. A health educator developing educational materials about this trend should communicate which primary public health implication to residents of newly affected regions?",
   choices: {
@@ -22706,7 +22706,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-117",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "Mental health researchers have documented increased rates of depression, anxiety, grief, and post-traumatic stress in communities that have experienced wildfires, floods, and other climate-related disasters. A health educator presenting this evidence is illustrating which pathway connecting climate change to health?",
   choices: {
@@ -22731,7 +22731,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-118",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A state health department wants to shift its opioid crisis response from a purely criminal justice model to a public health model. Which intervention most clearly represents a public health approach to substance use disorders?",
   choices: {
@@ -22756,7 +22756,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-119",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A community health coalition is debating whether to support a proposed syringe services program (SSP) in their city. A health educator presents evidence on SSPs to inform the discussion. Which statement is most accurately supported by the public health evidence base on SSPs?",
   choices: {
@@ -22781,7 +22781,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-120",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A public health agency is implementing a naloxone distribution program in a community with high rates of opioid overdose deaths. Distributing naloxone to people who use opioids and their family members is best classified as which level of prevention?",
   choices: {
@@ -22806,7 +22806,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-121",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is developing a suicide prevention program for a high school. When designing messaging about suicide for student audiences, which evidence-based guideline should most directly shape the communication strategy?",
   choices: {
@@ -22831,7 +22831,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-122",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A city health department wants to apply primary prevention to reduce intimate partner violence (IPV). Which intervention strategy best reflects a primary prevention approach to IPV?",
   choices: {
@@ -22856,7 +22856,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-123",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "The CDC's public health approach to violence prevention is modeled on the same framework used for other public health problems such as infectious disease and injury. Which sequence most accurately describes the steps of this public health approach to violence?",
   choices: {
@@ -22881,7 +22881,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-124",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "The Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) is a federal program that provides food assistance, breastfeeding support, and health referrals to low-income pregnant and postpartum women, infants, and children up to age 5. Which public health rationale most strongly justifies WIC as a health equity intervention?",
   choices: {
@@ -22906,7 +22906,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-125",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "Infant mortality rate in the United States remains higher than in most other high-income countries, and a persistent racial disparity shows that Black infants die at more than twice the rate of white infants. A health educator synthesizing this evidence should identify which combination of factors as the most comprehensive explanation?",
   choices: {
@@ -22931,7 +22931,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-126",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "The Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) benefit is a mandatory component of Medicaid for individuals under age 21. Which statement most accurately describes its public health significance?",
   choices: {
@@ -22956,7 +22956,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-127",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator reviewing national data notes that the United States has higher rates of preterm birth compared to other high-income countries and that this disparity has widened over recent decades. When explaining this trend to a community audience, which systemic factor most strongly predicts preterm birth rates at the population level?",
   choices: {
@@ -22981,7 +22981,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-128",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "Public health researchers studying aging populations have identified social isolation as an independent risk factor for adverse health outcomes. Which statement most accurately characterizes the relationship between social isolation and health in older adults?",
   choices: {
@@ -23006,7 +23006,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-129",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A community coalition in a mid-size city wants to make the city more supportive of healthy aging. They plan to apply the WHO Age-Friendly Cities and Communities framework. Which intervention most directly reflects an age-friendly cities approach?",
   choices: {
@@ -23031,7 +23031,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-130",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "Falls are the leading cause of injury-related death and a major cause of disability in adults aged 65 and older in the United States. A public health agency implementing a falls prevention program should prioritize which evidence-based intervention strategy?",
   choices: {
@@ -23056,7 +23056,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-131",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator employed by a state health department is tasked with addressing the disparity in diabetes-related amputations, which are significantly higher in rural and low-income communities. The educator identifies that a major contributing factor is that many patients in these communities receive a diabetes diagnosis only after presenting with a serious complication. The most appropriate public health response to this specific gap in the care continuum is best described as which type of intervention?",
   choices: {
@@ -23081,7 +23081,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-132",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is reviewing a proposed local zoning ordinance that would restrict fast food restaurant density within half a mile of schools. The primary public health rationale for this type of policy is rooted in which concept?",
   choices: {
@@ -23106,7 +23106,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-133",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A health educator is developing a community-level intervention to address the structural racism embedded in historical redlining policies that continue to produce health inequities in formerly redlined neighborhoods. Which type of intervention most directly addresses structural racism as a root cause?",
   choices: {
@@ -23131,7 +23131,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-134",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A local health department is developing a community health improvement plan to address rising rates of type 2 diabetes in a neighborhood characterized by low walkability, limited parks, and few full-service grocery stores. This plan most appropriately applies which framework to guide intervention selection?",
   choices: {
@@ -23156,7 +23156,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-135",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is presenting evidence on fetal alcohol spectrum disorders (FASDs) to a maternal and child health coalition. Which statement most accurately reflects the current evidence-based public health position on alcohol use during pregnancy?",
   choices: {
@@ -23181,7 +23181,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-136",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A metropolitan health department is designing an intervention to reduce opioid overdose deaths in their jurisdiction. In addition to expanding naloxone access, the department wants to address upstream structural factors. Which additional strategy most directly targets a structural driver of the opioid crisis?",
   choices: {
@@ -23206,7 +23206,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-137",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A community in the rural Midwest has experienced a significant increase in methamphetamine use over the past five years. A public health coordinator is applying a harm reduction framework to the local response. Which statement best characterizes the harm reduction philosophy underlying this approach?",
   choices: {
@@ -23231,7 +23231,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-138",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A community health organization is applying for a grant to develop a program aimed at reducing adverse childhood experiences (ACEs) in a low-income neighborhood. The program coordinator wants to ensure the proposal addresses the evidence on ACEs most accurately. Which statement is best supported by the current evidence on ACEs?",
   choices: {
@@ -23256,7 +23256,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-139",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health educator is reviewing the evidence on breastfeeding as a public health intervention. Which statement most accurately describes the public health case for breastfeeding promotion and support?",
   choices: {
@@ -23281,7 +23281,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-140",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A county health department is evaluating its community health needs assessment and notes that the county has a rapidly growing population of adults aged 65 and older, with high rates of functional limitations but also high rates of social participation and volunteerism. Which public health framework best guides the design of programs to support this population?",
   choices: {
@@ -23306,7 +23306,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-141",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "advanced",
   stem: "A health department is reviewing data showing that a particular zip code has a significantly higher rate of low birth weight infants compared to the rest of the county. The zip code is characterized by older housing stock with high rates of lead paint, environmental pollution from a nearby industrial facility, and limited green space. This pattern best illustrates which concept?",
   choices: {
@@ -23331,7 +23331,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-142",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A state has experienced a significant decline in childhood immunization rates over the past five years, primarily driven by vaccine hesitancy. A health educator is developing a communication strategy to address this trend. Which approach is most strongly supported by the behavioral science and health communication evidence?",
   choices: {
@@ -23356,7 +23356,7 @@ const originalQuestions: Question[] = [
 },
 {
   id: "CPH-143",
-  domain: "Community and Public Health",
+  domain: "Community Health and Advocacy",
   difficulty: "challenge",
   stem: "A public health agency is evaluating a new community health worker (CHW) program designed to reduce preventable emergency department visits among uninsured adults with uncontrolled hypertension in a low-income urban neighborhood. After one year, ED visits in the target population decreased by 22%. A policymaker asks the health educator to assess whether the CHW program caused this reduction. Which methodological concern is most important to address before attributing the reduction to the program?",
   choices: {
@@ -23387,7 +23387,7 @@ const originalQuestions: Question[] = [
   // ── FOCUS AREA 1: Complex Multi-Party Ethical Dilemmas (PE-101 to PE-107) ──
   {
     id: "PE-101",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator employed by a county health department is asked by her supervisor to present data from a recent community needs assessment at a city council meeting. The supervisor instructs her to omit findings about inadequate mental health services because 'that issue is outside our department's mission and will derail the conversation.' The health educator believes the omitted data reflects a serious unmet need that the council should know about. Which action best reflects her professional and ethical obligations?",
     choices: {
@@ -23412,7 +23412,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-102",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator working for a federally qualified health center (FQHC) is designing a diabetes prevention program. A pharmaceutical company offers to fund the program in exchange for having their glucose monitor prominently featured in all program materials as the 'recommended device.' The FQHC leadership is enthusiastic about the funding. The health educator knows the device is clinically adequate but is not the most cost-effective option for the low-income population served. What is the most ethically defensible course of action?",
     choices: {
@@ -23437,7 +23437,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-103",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A school-based health educator discovers that a 16-year-old student has been sharing detailed accounts of severe depressive episodes during a voluntary wellness journal activity. The student has not consented to sharing the journal with anyone. The health educator is not a licensed mental health provider. The student's parents have previously expressed hostility toward mental health services. What is the most ethically and professionally sound next step?",
     choices: {
@@ -23462,7 +23462,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-104",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A community health educator is hired by a nonprofit to facilitate a series of community dialogues about gun violence prevention. Midway through the project, the funding organization requests that the health educator steer discussions toward a specific policy solution the funder supports, rather than allowing the community to identify its own priorities. The health educator believes the requested policy is evidence-based and potentially beneficial. What is the most ethically sound response?",
     choices: {
@@ -23487,7 +23487,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-105",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator at a university student health center learns that a student she has been working with individually has been publicly posting about mental health struggles on a widely visible social media account, using details that the health educator also knows from their private sessions. Another student contacts the health educator to express concern about the posts. What is the most appropriate response?",
     choices: {
@@ -23512,7 +23512,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-106",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator is the principal investigator on a community-based participatory research project. Near the end of data collection, a community advisory board member shares with the health educator, in confidence, that another board member has been misrepresenting community viewpoints to other board members. The health educator has not directly observed this behavior. The research timeline is tight, and surfacing this conflict could delay publication. What is the most ethically defensible course of action?",
     choices: {
@@ -23537,7 +23537,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-107",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator works for a nonprofit that receives funding from both a tobacco company foundation (unrestricted grant) and a state health department (for cessation programming). The tobacco company funder asks to be acknowledged in all publications. Leadership supports accepting both funding streams. The health educator is preparing a peer-reviewed manuscript about the cessation program's outcomes. What is the most ethically sound action regarding the tobacco funding acknowledgment?",
     choices: {
@@ -23564,7 +23564,7 @@ const originalQuestions: Question[] = [
   // ── FOCUS AREA 2: Ethics in Digital Health (PE-108 to PE-111) ──
   {
     id: "PE-108",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator maintains a professional social media presence and has been posting general wellness content for several years. A former client, who the health educator worked with 18 months ago, sends a direct message asking for personalized advice about managing a chronic condition the health educator knows the former client has. The therapeutic relationship officially ended when the client relocated. What is the most professionally appropriate response?",
     choices: {
@@ -23589,7 +23589,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-109",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator at a community center uses a free consumer wellness app to track session attendance and send participants automated health reminders. Participants were informed that session data would be collected but were not specifically told their data would be stored by a third-party app vendor. The health educator later reads the app's terms of service and learns the vendor may share de-identified user data with commercial partners. What is the most appropriate course of action?",
     choices: {
@@ -23614,7 +23614,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-110",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator is active on a professional LinkedIn profile. A current program participant sends a connection request. The health educator's organization has no formal social media policy. The health educator knows the participant and believes the connection would be harmless. What is the most professionally appropriate action?",
     choices: {
@@ -23639,7 +23639,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-111",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator discovers that a colleague has been using a publicly accessible AI chatbot to draft individualized follow-up messages to program participants. The messages contain personalized health information the colleague had entered into the chatbot. The colleague believes this is efficient and harmless. What is the most appropriate professional response?",
     choices: {
@@ -23666,7 +23666,7 @@ const originalQuestions: Question[] = [
   // ── FOCUS AREA 3: Ethics of Program Adaptation (PE-112 to PE-114) ──
   {
     id: "PE-112",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator is adapting an evidence-based teen pregnancy prevention curriculum for use with a rural, primarily faith-based community. To gain community acceptance, she has removed all content on contraception, replacing it with abstinence-focused messaging only. The community advisory board supports this change. At what point does this level of adaptation most clearly create an ethical concern?",
     choices: {
@@ -23691,7 +23691,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-113",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator is implementing an evidence-based diabetes self-management program in a community with low English literacy. To improve accessibility, she simplifies written materials significantly and adds visual aids not included in the original program. The program developer has licensed the curriculum and requires all implementing sites to use only original materials. The health educator believes the original materials are inaccessible to her participants. What is the most ethically defensible course of action?",
     choices: {
@@ -23716,7 +23716,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-114",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator is hired to evaluate a program that her organization developed. Preliminary data suggest the program is not achieving its stated outcomes. Organizational leadership asks her to reframe the evaluation report to emphasize process successes and contextualize outcome data as 'preliminary.' The health educator knows a peer-reviewed publication is planned using this evaluation data. What is the most ethically appropriate response?",
     choices: {
@@ -23743,7 +23743,7 @@ const originalQuestions: Question[] = [
   // ── FOCUS AREA 4: Ethical Leadership (PE-115) ──
   {
     id: "PE-115",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A senior health educator has been appointed to lead a department where staff routinely document services that were not provided, at the instruction of the previous director, to meet funder-required service quotas. The new leader is told by HR that correcting the documentation practices retroactively will trigger a funder audit that could jeopardize the entire organization's funding. What is the most ethically defensible course of action?",
     choices: {
@@ -23770,7 +23770,7 @@ const originalQuestions: Question[] = [
 // ── FOCUS AREA 4 (continued): Ethical Leadership (PE-116 to PE-118) ──
   {
     id: "PE-116",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator who serves as a program director observes that her organization's strategic plan contains language committing to 'health equity' and 'anti-oppressive practice,' but internal budget allocations consistently deprioritize services for the highest-need populations in favor of programs with stronger reimbursement rates. She has raised this gap informally with the executive director, who has acknowledged it but taken no action over 18 months. What is the most ethically appropriate next step?",
     choices: {
@@ -23795,7 +23795,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-117",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A new health education department manager discovers that two experienced staff members routinely tell participants that certain services 'aren't worth trying' based on personal opinions, undermining participant interest in evidence-based options. The staff are well-liked and long-tenured. When the manager raises the concern in individual meetings, both staff members respond defensively and deny the behavior. What is the most appropriate next step?",
     choices: {
@@ -23820,7 +23820,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-118",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator leading a community program receives a request from her organization's communications team to feature a program participant's recovery story in a fundraising campaign. The participant had previously shared the story in a group session. The organization wants to use the account verbatim as told in the session. The participant is enthusiastic. What ethical concern must be addressed before proceeding?",
     choices: {
@@ -23847,7 +23847,7 @@ const originalQuestions: Question[] = [
   // ── FOCUS AREA 5: Ethics in Research Dissemination (PE-119 to PE-121) ──
   {
     id: "PE-119",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator co-investigator on a federally funded study receives notice from the primary funder that the agency is not renewing the grant and requests that no findings from the study be published 'until further review.' The data have already been collected and analyzed. The findings show a federally administered health program is largely ineffective. What is the most ethically defensible course of action?",
     choices: {
@@ -23872,7 +23872,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-120",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "After publishing a health education intervention study, a health educator receives a request from a pharmaceutical company to use the published findings in direct-to-consumer marketing materials. The findings were accurate as published. The proposed marketing language would selectively quote the most favorable results without noting the study's limitations or null findings on secondary outcomes. What is the most appropriate response?",
     choices: {
@@ -23897,7 +23897,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-121",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator is the lead author on a study showing that a popular, widely-disseminated community intervention has no statistically significant effect on the primary outcome. Several co-authors, including a prominent researcher whose reputation is tied to the intervention, advocate strongly for reframing the conclusions to emphasize 'promising trends' and 'implementation lessons' rather than reporting the null finding as the primary conclusion. The statistical analysis is solid. What is the most ethically defensible position for the lead author to take?",
     choices: {
@@ -23924,7 +23924,7 @@ const originalQuestions: Question[] = [
   // ── FOCUS AREA 6: Community Consent vs. Individual Consent (PE-122 to PE-123) ──
   {
     id: "PE-122",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health department plans to implement a fluoride supplementation program through a municipal water system serving 45,000 residents. Community surveys show 68% support and 22% opposition. Individual residents cannot opt out of receiving fluoridated water. A health educator on the planning team is asked to advise on the ethical dimensions of the consent process. Which statement best captures the most nuanced ethical position?",
     choices: {
@@ -23949,7 +23949,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-123",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A tribal nation's governing council has formally consented to a health educator's community health assessment that will involve surveys of tribal members. An individual tribal elder declines to participate and expresses that she did not have input in the tribal council's decision to approve the study. The health educator respects her decision not to participate. A research team member argues that community consent by the tribal council satisfies ethical requirements and that the health educator should encourage the elder to reconsider. What is the most appropriate response to the team member?",
     choices: {
@@ -23976,7 +23976,7 @@ const originalQuestions: Question[] = [
   // ── FOCUS AREA 7: Ethics of Persuasion in Health Education (PE-124 to PE-125) ──
   {
     id: "PE-124",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator is developing a community campaign to increase colorectal cancer screening rates in a population with historically low uptake. Data show that fear-based messaging significantly increases screening intention in experimental studies. The health educator is concerned that fear appeals may exploit anxiety rather than build informed health agency. Which approach is most consistent with ethical health education practice?",
     choices: {
@@ -24001,7 +24001,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-125",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator is facilitating a session on HPV vaccination for parents of adolescents. Several parents express strong vaccine hesitancy based on misinformation. A colleague suggests using motivational interviewing (MI) techniques specifically to 'guide parents toward the right decision.' The health educator is skilled in MI. What is the most important ethical consideration in applying MI in this context?",
     choices: {
@@ -24028,7 +24028,7 @@ const originalQuestions: Question[] = [
   // ── FOCUS AREA 8: Professional Self-Care and Ethics (PE-126 to PE-129) ──
   {
     id: "PE-126",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator working with survivors of intimate partner violence begins noticing that she feels emotionally numb during client interactions, has frequent intrusive thoughts about client stories, and has lost motivation for work she previously found meaningful. She has been managing a high caseload for 14 months. She has not disclosed these symptoms to her supervisor. Which response most accurately describes her professional and ethical obligations?",
     choices: {
@@ -24053,7 +24053,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-127",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator is supervising a graduate intern who discloses during weekly supervision that he is experiencing significant personal distress related to a recent family crisis. The intern asks the supervisor not to tell anyone and reassures her that it is not affecting his work. The supervisor has not observed any performance problems. What is the most appropriate response?",
     choices: {
@@ -24078,7 +24078,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-128",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator in a community clinic has been consistently working 55 to 60 hours per week for eight months, driven by genuine commitment to an underserved population and unwillingness to leave clients without services. She has declined all of her organization's wellness resources. She recently made a documentation error that she caught and self-corrected. Her supervisor has not addressed the workload. Which of the following most accurately reflects the ethical dimension of this situation?",
     choices: {
@@ -24103,7 +24103,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-129",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "At a professional conference, a health educator overhears a colleague describe to a group of peers how she handles frustration with 'difficult clients' in ways that involve dismissive body language and delayed responses to requests. The colleague is not aware she is describing behavior that others might consider ethically problematic. The health educator does not supervise this colleague. What is the most professionally appropriate response?",
     choices: {
@@ -24130,7 +24130,7 @@ const originalQuestions: Question[] = [
 // ── FOCUS AREA 9: Ethical Dimensions of Technology Use (PE-130 to PE-132) ──
   {
     id: "PE-130",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health department is considering adopting an AI-based screening tool to identify residents at high risk for diabetes. The tool's vendor reports 87% accuracy overall. An independent review reveals the tool performs at 91% accuracy for white residents and 74% accuracy for Black residents, reflecting patterns in the training data. The health department's leadership is enthusiastic about the tool's overall efficiency gains. What is the most ethically grounded recommendation a health educator advisor should make?",
     choices: {
@@ -24155,7 +24155,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-131",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator is designing an online health education program for a rural county. She plans to require participants to complete pre- and post-assessments through an online portal and to attend virtual synchronous sessions via video conferencing. A needs assessment reveals that 31% of adults in the county lack reliable broadband internet access. Which ethical principle is most directly at stake in the program design, and what is the most appropriate response?",
     choices: {
@@ -24180,7 +24180,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-132",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator at a large employer wellness program is asked by HR leadership to use a commercially available wearable activity tracking device as part of the program. Participation is framed as 'voluntary,' but employees who participate receive a 15% health insurance premium reduction. Non-participants pay the standard premium. The health educator is concerned about genuine voluntariness. Which ethical principle most directly applies to this concern, and what is the most appropriate action?",
     choices: {
@@ -24207,7 +24207,7 @@ const originalQuestions: Question[] = [
   // ── FOCUS AREA 10: Supervising Students and Interns (PE-133 to PE-135) ──
   {
     id: "PE-133",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health education supervisor discovers that an intern she is supervising has been documenting client contact hours she did not actually complete, in order to meet the program's required practicum hours. When confronted, the intern acknowledges the falsification and says she was overwhelmed and afraid of failing the practicum. The supervisor genuinely cares about the intern's professional development. What is the most ethically appropriate course of action?",
     choices: {
@@ -24232,7 +24232,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-134",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health education field supervisor notices that her intern consistently provides participants with accurate information but does so in a manner that is culturally insensitive -- using dismissive language about traditional healing practices and showing visible impatience with participants who ask repeated questions. The intern receives very positive self-evaluations and believes he is performing well. What is the most appropriate supervisory response?",
     choices: {
@@ -24257,7 +24257,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-135",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health education supervisor is asked by her organization's director to write a strong letter of recommendation for an intern who performed adequately but not exceptionally during his practicum. The intern has applied for a competitive fellowship that requires supervisory endorsement. The director notes that placing a former intern in a prestigious fellowship reflects well on the organization. What is the most ethically appropriate response?",
     choices: {
@@ -24284,7 +24284,7 @@ const originalQuestions: Question[] = [
   // ── FOCUS AREA 11: Ethics in Competitive Grant Environments (PE-136 to PE-137) ──
   {
     id: "PE-136",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator is writing a grant proposal for a community-based intervention. She is confident in the program model but knows her organization currently lacks the data infrastructure and staff capacity to implement the proposed evaluation plan. The program officer has indicated that strong evaluation plans are heavily weighted in scoring. To be competitive, she is considering describing an evaluation plan that exceeds her organization's current capacity. What is the most ethically defensible approach?",
     choices: {
@@ -24309,7 +24309,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-137",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "After receiving a federal grant, a health educator realizes that the fidelity requirements of the funded program conflict with adaptations she promised community partners during the planning phase. She did not disclose the full extent of the fidelity requirements to community partners when building their support for the application. Now both the funder and the community partners have expectations she cannot simultaneously fulfill. What is the most ethically appropriate course of action?",
     choices: {
@@ -24336,7 +24336,7 @@ const originalQuestions: Question[] = [
   // ── FOCUS AREA 12: Handling Ethical Violations by Colleagues (PE-138 to PE-143) ──
   {
     id: "PE-138",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator becomes aware that a respected colleague has been billing Medicaid for health education services delivered by unqualified volunteers, in violation of billing regulations. The colleague is well-known in the professional community and has done genuinely important work for underserved populations. The health educator has direct knowledge of the billing pattern through shared documentation access. What is the most ethically defensible course of action?",
     choices: {
@@ -24361,7 +24361,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-139",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator reports a colleague's documented ethical violation to their shared supervisor. Three weeks later, she is reassigned to a less desirable work schedule and excluded from a committee she previously served on. The supervisor denies any connection to the report. The health educator suspects retaliation but has no direct evidence linking the changes to her report. Which is the most professionally appropriate response?",
     choices: {
@@ -24386,7 +24386,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-140",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "advanced",
     stem: "A health educator discovers that a colleague is in a romantic relationship with a current program participant. The colleague has not disclosed the relationship to supervisors. The health educator is a peer, not a supervisor. When confronted, the colleague insists the relationship began after the participant completed the program, though the health educator has seen communications suggesting otherwise. What is the most appropriate action?",
     choices: {
@@ -24411,7 +24411,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-141",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator overhears a supervisor instructing a newer staff member to record client satisfaction surveys as 'completed' even if participants did not finish them, in order to meet a funder-required completion rate. The health educator is not the newer staff member's supervisor. This is the first time the health educator has observed this instruction. What is the most ethically appropriate immediate response?",
     choices: {
@@ -24436,7 +24436,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-142",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator serves on an organization's ethics committee. A complaint is filed against a colleague the health educator has worked closely with for six years and considers a personal friend. The health educator believes the complaint is likely motivated by interpersonal conflict rather than a genuine ethics violation. The committee chair has not asked the health educator to recuse herself. What is the most professionally appropriate action?",
     choices: {
@@ -24461,7 +24461,7 @@ const originalQuestions: Question[] = [
   },
   {
     id: "PE-143",
-    domain: "Professionalism and Ethics",
+    domain: "Health Education as a Discipline",
     difficulty: "challenge",
     stem: "A health educator working at a community health organization believes that a colleague is providing participants with health information that is factually outdated and potentially misleading, based on sources the colleague has not updated in several years. When the health educator raises this concern privately, the colleague responds defensively and says 'I've been doing this for 20 years and my participants trust me.' The supervisor is aware of the tension between the two staff members. What best characterizes the health educator's continuing professional obligation?",
     choices: {
@@ -24515,13 +24515,9 @@ export const getRandomQuestions = (count: number): Question[] =>
 export const TOTAL_QUESTIONS = questions.length;
 
 export const domains = [
-  "Health Behavior Theory",
-  "Health Education Planning",
-  "Assessment and Evaluation",
-  "Advocacy and Communication",
-  "Administration and Management",
-  "Community and Public Health",
-  "Professionalism and Ethics",
+  "Health Education as a Discipline",
   "Health Promotion and Disease Prevention",
   "Healthy Relationships and Mental and Emotional Health",
+  "Community Health and Advocacy",
+  "Health Education Pedagogy",
 ] as const;

@@ -36,65 +36,45 @@ interface DashboardPanelProps {
 }
 
 const DOMAIN_COLORS: Record<string, string> = {
-  "Health Behavior Theory":      "bg-violet-500",
-  "Health Education Planning":   "bg-blue-500",
-  "Assessment and Evaluation":   "bg-cyan-500",
-  "Advocacy and Communication":  "bg-emerald-500",
-  "Administration and Management": "bg-amber-500",
-  "Community and Public Health": "bg-orange-500",
-  "Professionalism and Ethics":  "bg-rose-500",
+  "Health Education as a Discipline": "bg-violet-500",
   "Health Promotion and Disease Prevention": "bg-teal-500",
   "Healthy Relationships and Mental and Emotional Health": "bg-pink-500",
+  "Community Health and Advocacy": "bg-emerald-500",
+  "Health Education Pedagogy": "bg-blue-500",
 };
 
 const DOMAIN_LIGHT: Record<string, string> = {
-  "Health Behavior Theory":      "bg-violet-100 text-violet-800",
-  "Health Education Planning":   "bg-blue-100 text-blue-800",
-  "Assessment and Evaluation":   "bg-cyan-100 text-cyan-800",
-  "Advocacy and Communication":  "bg-emerald-100 text-emerald-800",
-  "Administration and Management": "bg-amber-100 text-amber-800",
-  "Community and Public Health": "bg-orange-100 text-orange-800",
-  "Professionalism and Ethics":  "bg-rose-100 text-rose-800",
+  "Health Education as a Discipline": "bg-violet-100 text-violet-800",
   "Health Promotion and Disease Prevention": "bg-teal-100 text-teal-800",
   "Healthy Relationships and Mental and Emotional Health": "bg-pink-100 text-pink-800",
+  "Community Health and Advocacy": "bg-emerald-100 text-emerald-800",
+  "Health Education Pedagogy": "bg-blue-100 text-blue-800",
 };
 
 const SESSION_SIZES = [5, 10, 15, 25, 50];
 
 const ALL_DOMAINS: ContentDomain[] = [
-  "Health Behavior Theory",
-  "Health Education Planning",
-  "Assessment and Evaluation",
-  "Advocacy and Communication",
-  "Administration and Management",
-  "Community and Public Health",
-  "Professionalism and Ethics",
+  "Health Education as a Discipline",
   "Health Promotion and Disease Prevention",
   "Healthy Relationships and Mental and Emotional Health",
+  "Community Health and Advocacy",
+  "Health Education Pedagogy",
 ];
 
 const DOMAIN_QUESTION_COUNTS: Record<ContentDomain, number> = {
-  "Health Behavior Theory":        143,
-  "Health Education Planning":     143,
-  "Assessment and Evaluation":     143,
-  "Advocacy and Communication":    143,
-  "Administration and Management": 143,
-  "Community and Public Health":   143,
-  "Professionalism and Ethics":    143,
+  "Health Education as a Discipline": 286,
   "Health Promotion and Disease Prevention": 300,
   "Healthy Relationships and Mental and Emotional Health": 300,
+  "Community Health and Advocacy": 286,
+  "Health Education Pedagogy": 429,
 };
 
 const DOMAIN_DESCRIPTIONS: Record<ContentDomain, string> = {
-  "Health Behavior Theory":        "Health Belief Model, Social Cognitive Theory, Transtheoretical Model, Theory of Planned Behavior, Social Ecological Model, and behavior change constructs.",
-  "Health Education Planning":     "Needs assessment, program planning models (PRECEDE-PROCEED, MAP-IT), goal and objective writing, logic models, and program design.",
-  "Assessment and Evaluation":     "Process vs. outcome evaluation, formative and summative methods, evaluation designs, data collection instruments, and reporting.",
-  "Advocacy and Communication":    "Health literacy, communication strategies, media advocacy, coalition building, and tailoring messages to diverse audiences.",
-  "Administration and Management": "Program administration, budget management, staff supervision, grant writing, organizational structure, and resource allocation.",
-  "Community and Public Health":   "Epidemiology, community assessment, population-level interventions, health disparities, and public health systems.",
-  "Professionalism and Ethics":    "CHES competencies, Code of Ethics, professional boundaries, reporting obligations, and professional development.",
+  "Health Education as a Discipline": "Health Belief Model, Social Cognitive Theory, Transtheoretical Model, Theory of Planned Behavior, Social Ecological Model, behavior change constructs, CHES competencies, Code of Ethics, professional boundaries, reporting obligations, and professional development.",
   "Health Promotion and Disease Prevention": "Nutrition, physical fitness and the FITT principle, communicable and chronic disease prevention, substance use and abuse effects, first aid/CPR/AED, stress management, anatomy and body systems, and personal hygiene.",
   "Healthy Relationships and Mental and Emotional Health": "Interpersonal communication, refusal skills, conflict resolution, human sexuality, abuse and violence prevention, mental and emotional health, and psychosocial development.",
+  "Community Health and Advocacy": "Health literacy, communication strategies, media advocacy, coalition building, tailoring messages to diverse audiences, epidemiology, community assessment, population-level interventions, health disparities, and public health systems.",
+  "Health Education Pedagogy": "Needs assessment, program planning models (PRECEDE-PROCEED, MAP-IT), goal and objective writing, logic models, program design, process vs. outcome evaluation, formative and summative methods, evaluation designs, data collection instruments, program administration, budget management, staff supervision, grant writing, and resource allocation.",
 };
 
 const COMPETENCY_SIZES = [10, 20, 30, 50, "All"] as const;

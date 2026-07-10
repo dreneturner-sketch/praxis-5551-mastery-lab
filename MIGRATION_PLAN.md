@@ -120,10 +120,22 @@ Once Phase 1 content exists, mechanically remap:
 - [x] Phase 0: 11 question replacements (PR #1)
 - [x] Phase 1: 600 new Category II & III questions (300 + 300) — written, typechecked, build passes
 - [x] Phase 1 glue: 2 new domains added to ContentDomain type + all UI Records/arrays across 7 files
-- [ ] Phase 2: remap taxonomy (7 → 5) — collapse the 7 process domains onto the 3 Praxis categories they map to
-- [ ] Phase 3: rebalance to blueprint proportions + cull grad-level AE/AM questions (~80)
+- [x] Phase 2: remap taxonomy (7 + 2 → 5 official Praxis categories) — tsc + build pass
+- [ ] Phase 3: cull ~80 grad-level AE/AM questions + rebalance to blueprint proportions
 
-### Phase 1 deliverable details
+### Phase 2 deliverable details
+
+Collapsed the 7 process domains + 2 content categories to the 5 official Praxis 5551 categories. Final bank distribution (1,601 questions):
+
+| Category | Count | Blueprint |
+|---|---|---|
+| Health Education as a Discipline | 286 | 16% |
+| Health Promotion and Disease Prevention | 300 | 30% |
+| Healthy Relationships & Mental/Emotional Health | 300 | 30% |
+| Community Health and Advocacy | 286 | 12% |
+| Health Education Pedagogy | 429 | 12% |
+
+Mapping applied: HBT+PE → Discipline; AC+CPH → Community; HEP+AE+AM → Pedagogy. All question `domain` fields, the `ContentDomain` type, `domains` export, `DOMAINS` arrays, readiness weights (0.16/0.30/0.30/0.12/0.12), exam `domainDistribution` (summed counts), achievement badges (consolidated to one per merged category), and all UI color/count/icon/phrase Records updated. `tsc --noEmit` and `next build` both pass.
 
 Bank grew from 1,001 → 1,601 questions. New categories populated at full blueprint proportion:
 

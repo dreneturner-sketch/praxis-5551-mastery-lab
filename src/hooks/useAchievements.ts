@@ -22,45 +22,21 @@ const BADGE_DEFINITIONS: Omit<Badge, "earnedAt">[] = [
   // Domain specialist badges
   {
     id: "theory-specialist",
-    label: "Theory Specialist",
-    description: "Answered 30+ Health Behavior Theory questions correctly",
-    domain: "Health Behavior Theory",
+    label: "Discipline Specialist",
+    description: "Answered 30+ Health Education as a Discipline questions correctly",
+    domain: "Health Education as a Discipline",
   },
   {
     id: "planning-professional",
-    label: "Planning Professional",
-    description: "Answered 30+ Health Education Planning questions correctly",
-    domain: "Health Education Planning",
-  },
-  {
-    id: "data-detective",
-    label: "Data Detective",
-    description: "Answered 30+ Assessment and Evaluation questions correctly",
-    domain: "Assessment and Evaluation",
-  },
-  {
-    id: "advocacy-voice",
-    label: "Advocacy Voice",
-    description: "Answered 30+ Advocacy and Communication questions correctly",
-    domain: "Advocacy and Communication",
-  },
-  {
-    id: "program-director",
-    label: "Program Director",
-    description: "Answered 30+ Administration and Management questions correctly",
-    domain: "Administration and Management",
+    label: "Pedagogy Professional",
+    description: "Answered 30+ Health Education Pedagogy questions correctly",
+    domain: "Health Education Pedagogy",
   },
   {
     id: "community-champion",
     label: "Community Champion",
-    description: "Answered 30+ Community and Public Health questions correctly",
-    domain: "Community and Public Health",
-  },
-  {
-    id: "ethics-exemplar",
-    label: "Ethics Exemplar",
-    description: "Answered 30+ Professionalism and Ethics questions correctly",
-    domain: "Professionalism and Ethics",
+    description: "Answered 30+ Community Health and Advocacy questions correctly",
+    domain: "Community Health and Advocacy",
   },
   // General milestone badges
   {
@@ -111,17 +87,17 @@ const BADGE_DEFINITIONS: Omit<Badge, "earnedAt">[] = [
   {
     id: "intervention-strategist",
     label: "Intervention Strategist",
-    description: "Achieved 80%+ in both Health Behavior Theory and Health Education Planning",
+    description: "Achieved 80%+ in both Health Education as a Discipline and Health Education Pedagogy",
   },
   {
     id: "school-health-leader",
     label: "School Health Leader",
-    description: "Achieved 80%+ in Administration and Management",
+    description: "Achieved 80%+ in Health Education Pedagogy",
   },
   {
     id: "evaluation-expert",
     label: "Evaluation Expert",
-    description: "Achieved 80%+ in Assessment and Evaluation",
+    description: "Achieved 80%+ in Health Education Pedagogy",
   },
 ];
 
@@ -170,13 +146,9 @@ function evaluateBadges(
 
   // Domain specialist (30+ correct per domain)
   const domainBadgeMap: Record<string, ContentDomain> = {
-    "theory-specialist": "Health Behavior Theory",
-    "planning-professional": "Health Education Planning",
-    "data-detective": "Assessment and Evaluation",
-    "advocacy-voice": "Advocacy and Communication",
-    "program-director": "Administration and Management",
-    "community-champion": "Community and Public Health",
-    "ethics-exemplar": "Professionalism and Ethics",
+    "theory-specialist": "Health Education as a Discipline",
+    "planning-professional": "Health Education Pedagogy",
+    "community-champion": "Community Health and Advocacy",
   };
   for (const [badgeId, domain] of Object.entries(domainBadgeMap)) {
     if ((domainCorrect[domain] ?? 0) >= 30) earn(badgeId);
@@ -196,10 +168,10 @@ function evaluateBadges(
   }
 
   // Multi-domain achievement badges
-  const hbt = domainPct["Health Behavior Theory"] ?? 0;
-  const hep = domainPct["Health Education Planning"] ?? 0;
-  const ae  = domainPct["Assessment and Evaluation"] ?? 0;
-  const am  = domainPct["Administration and Management"] ?? 0;
+  const hbt = domainPct["Health Education as a Discipline"] ?? 0;
+  const hep = domainPct["Health Education Pedagogy"] ?? 0;
+  const ae  = domainPct["Health Education Pedagogy"] ?? 0;
+  const am  = domainPct["Health Education Pedagogy"] ?? 0;
 
   if (hbt >= 80 && hep >= 80) earn("intervention-strategist");
   if (am >= 80) earn("school-health-leader");

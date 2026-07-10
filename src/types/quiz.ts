@@ -5,16 +5,11 @@
 export type Difficulty = "foundational" | "intermediate" | "advanced" | "challenge";
 
 export type ContentDomain =
-  | "Health Behavior Theory"
-  | "Health Education Planning"
-  | "Assessment and Evaluation"
-  | "Advocacy and Communication"
-  | "Administration and Management"
-  | "Community and Public Health"
-  | "Professionalism and Ethics"
-  // Praxis 5551 official content categories (Phase 1 expansion; full remap in Phase 2)
+  | "Health Education as a Discipline"
   | "Health Promotion and Disease Prevention"
-  | "Healthy Relationships and Mental and Emotional Health";
+  | "Healthy Relationships and Mental and Emotional Health"
+  | "Community Health and Advocacy"
+  | "Health Education Pedagogy";
 
 export type ExamMode = "standard" | "challenge" | "confidence";
 

@@ -17,13 +17,11 @@ interface Props {
 }
 
 const DOMAIN_COLORS: Record<string, string> = {
-  "Health Behavior Theory":        "bg-violet-100 text-violet-800 border-violet-200",
-  "Health Education Planning":     "bg-blue-100 text-blue-800 border-blue-200",
-  "Assessment and Evaluation":     "bg-emerald-100 text-emerald-800 border-emerald-200",
-  "Advocacy and Communication":    "bg-amber-100 text-amber-800 border-amber-200",
-  "Administration and Management": "bg-rose-100 text-rose-800 border-rose-200",
-  "Community and Public Health":   "bg-teal-100 text-teal-800 border-teal-200",
-  "Professionalism and Ethics":    "bg-indigo-100 text-indigo-800 border-indigo-200",
+  "Health Education as a Discipline": "bg-violet-100 text-violet-800 border-violet-200",
+  "Health Promotion and Disease Prevention": "bg-teal-100 text-teal-800 border-teal-200",
+  "Healthy Relationships and Mental and Emotional Health": "bg-pink-100 text-pink-800 border-pink-200",
+  "Community Health and Advocacy": "bg-emerald-100 text-emerald-800 border-emerald-200",
+  "Health Education Pedagogy": "bg-blue-100 text-blue-800 border-blue-200",
 };
 
 const DIFFICULTY_LABELS: Record<string, string> = {

@@ -17,27 +17,19 @@ interface MasteryDashboardProps {
 }
 
 const DOMAIN_COLORS = {
-  "Health Behavior Theory": "bg-violet-500",
-  "Health Education Planning": "bg-blue-500",
-  "Assessment and Evaluation": "bg-cyan-500",
-  "Advocacy and Communication": "bg-emerald-500",
-  "Administration and Management": "bg-amber-500",
-  "Community and Public Health": "bg-orange-500",
-  "Professionalism and Ethics": "bg-rose-500",
+  "Health Education as a Discipline": "bg-violet-500",
   "Health Promotion and Disease Prevention": "bg-teal-500",
   "Healthy Relationships and Mental and Emotional Health": "bg-pink-500",
+  "Community Health and Advocacy": "bg-emerald-500",
+  "Health Education Pedagogy": "bg-blue-500",
 };
 
 const DOMAIN_BADGE = {
-  "Health Behavior Theory": "bg-violet-100 text-violet-800 border-violet-200",
-  "Health Education Planning": "bg-blue-100 text-blue-800 border-blue-200",
-  "Assessment and Evaluation": "bg-cyan-100 text-cyan-800 border-cyan-200",
-  "Advocacy and Communication": "bg-emerald-100 text-emerald-800 border-emerald-200",
-  "Administration and Management": "bg-amber-100 text-amber-800 border-amber-200",
-  "Community and Public Health": "bg-orange-100 text-orange-800 border-orange-200",
-  "Professionalism and Ethics": "bg-rose-100 text-rose-800 border-rose-200",
+  "Health Education as a Discipline": "bg-violet-100 text-violet-800 border-violet-200",
   "Health Promotion and Disease Prevention": "bg-teal-100 text-teal-800 border-teal-200",
   "Healthy Relationships and Mental and Emotional Health": "bg-pink-100 text-pink-800 border-pink-200",
+  "Community Health and Advocacy": "bg-emerald-100 text-emerald-800 border-emerald-200",
+  "Health Education Pedagogy": "bg-blue-100 text-blue-800 border-blue-200",
 };
 
 function TrendBadge({ trend }: { trend: IntelligentLearningState["overallTrend"] }) {
