@@ -121,7 +121,22 @@ Once Phase 1 content exists, mechanically remap:
 - [x] Phase 1: 600 new Category II & III questions (300 + 300) — written, typechecked, build passes
 - [x] Phase 1 glue: 2 new domains added to ContentDomain type + all UI Records/arrays across 7 files
 - [x] Phase 2: remap taxonomy (7 + 2 → 5 official Praxis categories) — tsc + build pass
-- [ ] Phase 3: cull ~80 grad-level AE/AM questions + rebalance to blueprint proportions
+- [x] Phase 3: cull grad-level + admin surplus (141 repurposed), fill instruction-methods/standards/classroom/assessment gaps — tsc + build pass
+
+### Phase 3 deliverable details
+
+Repurposed 141 off-spec questions in-place (keeping IDs so exam sets/distributions stay intact) with fresh on-spec Category V pedagogy content, filling the sub-topic gaps:
+
+| Sub-topic filled | Questions replaced | Sample IDs |
+|---|---|---|
+| Instruction methods | 55 | AE-005…AM-051 (direct/cooperative instruction, role play, jigsaw, think-pair-share, guided discovery, questioning, scaffolding, reflective teaching) |
+| Standards / WSCC / CSHP | 45 | AM-052…AM-103 (NHES performance indicators, SHAPE America, WSCC 10 components, CSHP 8 components, SHACs, scope & sequence, curriculum mapping) |
+| Classroom management | 25 | AM-104…AM-130 (routines, PBIS, restorative practices, ground rules, trauma-informed, transitions, engagement) |
+| Assessment & objectives | 16 | AM-131…HEP-096 (measurable objectives, Bloom, formative/summative, rubrics, criterion- vs norm-referenced, portfolios) |
+
+Removed content: 24 grad-level (qualitative methods, psychometrics, inferential stats, CBPR, IRB/Belmont, MI specifics) + 119 nonprofit/worksite/community-health administration (RFPs, indirect cost rates, FTE/fringe, volunteer coordination, performance reviews, coalition governance, PDSA/CQI, sustainability plans).
+
+Final bank: 1,601 questions unchanged in count; the Pedagogy category retains 429 but is now topically complete rather than admin-heavy. tsc + next build both pass.
 
 ### Phase 2 deliverable details
 
