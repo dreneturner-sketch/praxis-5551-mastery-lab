@@ -4,17 +4,17 @@
 "use client";
 
 interface Props {
-  current: number;
+  current: number;   // 1-based question number currently being viewed
   total: number;
   correct: number;
+  answered: number; // questions actually submitted so far (attempts.length)
 }
 
-export function ProgressBar({ current, total, correct }: Props) {
-  const answered = Math.min(current + 1, total);
-
+export function ProgressBar({ current, total, correct, answered }: Props) {
+  // Bar fill reflects position in the test (how far along you are)
   const progressPercent =
-    total > 0 ? Math.round((answered / total) * 100) : 0;
-
+    total > 0 ? Math.round((Math.min(current, total) / total) * 100) : 0;
+  // Accuracy reflects only questions actually answered — never the current unsubmitted one
   const accuracy =
     answered > 0 ? Math.round((correct / answered) * 100) : 0;
 

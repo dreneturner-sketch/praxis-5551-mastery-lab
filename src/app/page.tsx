@@ -92,7 +92,6 @@ export default function Home() {
     clearProgress,
   } = useQuizSession();
 
-
   const learning = useIntelligentLearning(masteryProfile, questions);
   const readiness = useReadiness(masteryProfile);
   const { badges, streaks, earnedCertificates } = useAchievements(masteryProfile, readiness.overallReadiness);
@@ -307,10 +306,11 @@ export default function Home() {
         {/* Active / Reviewing session */}
         {isInSession && currentQuestion && (
           <div className="max-w-3xl mx-auto px-4 py-6 space-y-4">
-            <ProgressBar
+                        <ProgressBar
               current={currentIndex + 1}
               total={sessionLength}
               correct={attempts.filter((a) => a.isCorrect).length}
+              answered={attempts.length}
             />
             <QuestionCard
               question={currentQuestion}
@@ -424,3 +424,5 @@ export default function Home() {
     </div>
   );
 }
+
+
