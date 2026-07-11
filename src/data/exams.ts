@@ -12,8 +12,8 @@ export const exams: Exam[] = [
   {
     id: "sim-exam-1",
     number: 1,
-    name: "Simulated Exam 1: Foundation Assessment",
-    description: "A full-length 120-item simulation covering all five Praxis 5551 content categories at Praxis-realistic difficulty. Ideal as your first timed practice exam.",
+    name: "Simulated Exam 1: Full-Length Baseline",
+    description: "A full-length 120-item timed simulation mirroring the official Praxis 5551 blueprint (20 Discipline / 36 Health Promotion / 36 Healthy Relationships / 14 Community / 14 Pedagogy). A distinct question set — ideal as your first timed benchmark.",
     timeLimitMinutes: 120,
     mode: "standard",
     domainDistribution: {
@@ -49,8 +49,8 @@ export const exams: Exam[] = [
   {
     id: "sim-exam-2",
     number: 2,
-    name: "Simulated Exam 2: Applied Practice",
-    description: "120 items weighted toward scenario-based application and professional judgment. Tests your ability to select appropriate strategies across all domains.",
+    name: "Simulated Exam 2: Full-Length Practice",
+    description: "A second full-length 120-item timed simulation with a fresh question set, matching the official Praxis 5551 blueprint. Same difficulty profile as Exam 1 — practice under realistic timing.",
     timeLimitMinutes: 120,
     mode: "standard",
     domainDistribution: {
@@ -86,8 +86,8 @@ export const exams: Exam[] = [
   {
     id: "sim-exam-3",
     number: 3,
-    name: "Simulated Exam 3: Professional Judgment",
-    description: "120 items with a higher proportion of analysis and judgment questions. Mirrors the cognitive demand of a mid-preparation benchmark exam.",
+    name: "Simulated Exam 3: Full-Length Benchmark",
+    description: "A third full-length 120-item timed simulation with a fresh question set, matching the official Praxis 5551 blueprint. Useful as a mid-preparation checkpoint.",
     timeLimitMinutes: 120,
     mode: "standard",
     domainDistribution: {
@@ -123,8 +123,8 @@ export const exams: Exam[] = [
   {
     id: "sim-exam-4",
     number: 4,
-    name: "Simulated Exam 4: Integrated Competency",
-    description: "120 items drawn from cross-cutting topics that bridge multiple domains. Tests your ability to integrate knowledge across competency areas.",
+    name: "Simulated Exam 4: Full-Length Review",
+    description: "A fourth full-length 120-item timed simulation with a fresh question set, matching the official Praxis 5551 blueprint. Reinforces coverage across all five categories.",
     timeLimitMinutes: 120,
     mode: "standard",
     domainDistribution: {
@@ -160,8 +160,8 @@ export const exams: Exam[] = [
   {
     id: "sim-exam-5",
     number: 5,
-    name: "Simulated Exam 5: Pre-Certification Readiness",
-    description: "120 items including a higher proportion of challenge-level questions. Designed as your final readiness check before the actual Praxis 5551.",
+    name: "Simulated Exam 5: Full-Length Readiness Check",
+    description: "A fifth full-length 120-item timed simulation with a fresh question set, matching the official Praxis 5551 blueprint. Useful as a final timed check before test day.",
     timeLimitMinutes: 120,
     mode: "standard",
     domainDistribution: {
