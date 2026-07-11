@@ -6,26 +6,31 @@
 
 import React, { useMemo } from "react";
 import { SessionProgress, MasteryProfile, ContentDomain, Question } from "@/types/quiz";
+import { getStateCutScore } from "@/data/stateCutScores";
 
 // ---------------------------------------------------------------------------
-// ETS Praxis 5551 blueprint — domain weight per 120-item exam
+// ETS Praxis 5551 blueprint — questions per 120-item exam (official)
+//   I.   Health Education as a Discipline                       20  (16%)
+//   II.  Health Promotion and Prevention of Injury and Disease  36  (30%)
+//   III. Healthy Relationships and Mental/Emotional Health      36  (30%)
+//   IV.  Community Health and Advocacy                          14  (12%)
+//   V.   Health Education Pedagogy                             14  (12%)
 // ---------------------------------------------------------------------------
 const ETS_BLUEPRINT = {
-  "Health Education as a Discipline": 32,
-  "Health Promotion and Disease Prevention": 17,
-  "Healthy Relationships and Mental and Emotional Health": 16,
-  "Community Health and Advocacy": 35,
-  "Health Education Pedagogy": 53,
+  "Health Education as a Discipline": 20,
+  "Health Promotion and Disease Prevention": 36,
+  "Healthy Relationships and Mental and Emotional Health": 36,
+  "Community Health and Advocacy": 14,
+  "Health Education Pedagogy": 14,
 };
-
-// Passing threshold: ETS scaled score 163/200 = approximately 68% raw correct
-const PASSING_RAW_PERCENT = 68;
 
 // ---------------------------------------------------------------------------
 // Scaled score estimation
-// Raw percent is mapped linearly to the ETS 100-200 scale.
-// ETS reports scaled scores from 100 to 200; passing is 163.
-// This is an approximation for practice purposes only.
+// ETS reports Praxis 5551 scaled scores from 100 to 200. We map raw %
+// linearly (0% -> 100, 100% -> 200) as a practice-only approximation; the
+// real exam uses equated scaling, so treat this as an estimate.
+// Passing is determined by the learner's STATE cut (qualifying) score, not
+// a single national number — e.g. Indiana = 155, Connecticut = 164.
 // ---------------------------------------------------------------------------
 function estimateScaledScore(rawPercent: number): number {
   const clamped = Math.max(0, Math.min(100, rawPercent));
@@ -89,7 +94,9 @@ export default function ExamScoreCard({
   const rawTotal = session.totalQuestions;
   const rawPercent = rawTotal > 0 ? Math.round((rawCorrect / rawTotal) * 100) : 0;
   const scaledScore = estimateScaledScore(rawPercent);
-  const passed = rawPercent >= PASSING_RAW_PERCENT;
+  // Pass/fail is judged against the learner's state cut (qualifying) score.
+  const stateCutScore = getStateCutScore(masteryProfile.state);
+  const passed = scaledScore >= stateCutScore;
 
   // Time taken
   const timeTakenSeconds =
@@ -158,7 +165,12 @@ export default function ExamScoreCard({
           </span>
           <span className="text-xl text-gray-400 font-medium mb-3">/ 200</span>
         </div>
-        <p className="text-sm text-gray-600 mb-4">Estimated Scaled Score</p>
+        <p className="text-sm text-gray-600 mb-1">Estimated Scaled Score</p>
+        <p className="text-xs text-gray-400 mb-4">
+          {masteryProfile.state
+            ? `${masteryProfile.state} passing score: ${stateCutScore}`
+            : `Passing score: ${stateCutScore}`} (scaled, Praxis 5551)
+        </p>
 
         <div
           className={`inline-flex items-center gap-2 px-4 py-2 rounded-full font-bold text-sm ${

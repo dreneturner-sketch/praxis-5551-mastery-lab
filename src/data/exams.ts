@@ -1,7 +1,7 @@
 // src/data/exams.ts
 // Praxis 5551 Mastery Lab: Simulated Full-Length Exams
 // A VirtualVillageMom Learning Systems product
-// Five 120-item exams drawn from the 1,001-question mastery bank
+// Five 120-item exams drawn from the 1,601-question mastery bank
 // Each exam mirrors the ETS Praxis 5551 domain distribution
 
 import { Exam } from "@/types/quiz";
@@ -11,7 +11,7 @@ export const exams: Exam[] = [
     id: "sim-exam-1",
     number: 1,
     name: "Simulated Exam 1: Foundation Assessment",
-    description: "A full-length 120-item simulation covering all seven Praxis 5551 competency domains at Praxis-realistic difficulty. Ideal as your first timed practice exam.",
+    description: "A full-length 120-item simulation covering all five Praxis 5551 content categories at Praxis-realistic difficulty. Ideal as your first timed practice exam.",
     timeLimitMinutes: 120,
     mode: "standard",
     domainDistribution: {

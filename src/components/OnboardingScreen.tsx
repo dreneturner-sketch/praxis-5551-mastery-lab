@@ -5,6 +5,7 @@
 "use client";
 
 import React, { useState } from "react";
+import { getStateCutScore } from "@/data/stateCutScores";
 
 interface OnboardingScreenProps {
   onComplete: (data: {
@@ -28,60 +29,7 @@ const US_STATES = [
   "District of Columbia",
 ];
 
-// Indiana cut score is 155 scaled. Other states shown for context.
-const STATE_CUT_SCORES: Record<string, string> = {
-  Indiana: "155",
-  Alabama: "157",
-  Alaska: "155",
-  Arizona: "155",
-  Arkansas: "157",
-  California: "155",
-  Colorado: "155",
-  Connecticut: "155",
-  Delaware: "155",
-  Florida: "157",
-  Georgia: "157",
-  Hawaii: "155",
-  Idaho: "155",
-  Illinois: "155",
-  Iowa: "155",
-  Kansas: "155",
-  Kentucky: "157",
-  Louisiana: "157",
-  Maine: "155",
-  Maryland: "155",
-  Massachusetts: "155",
-  Michigan: "155",
-  Minnesota: "155",
-  Mississippi: "157",
-  Missouri: "155",
-  Montana: "155",
-  Nebraska: "155",
-  Nevada: "155",
-  "New Hampshire": "155",
-  "New Jersey": "155",
-  "New Mexico": "155",
-  "New York": "155",
-  "North Carolina": "157",
-  "North Dakota": "155",
-  Ohio: "155",
-  Oklahoma: "157",
-  Oregon: "155",
-  Pennsylvania: "155",
-  "Rhode Island": "155",
-  "South Carolina": "157",
-  "South Dakota": "155",
-  Tennessee: "157",
-  Texas: "157",
-  Utah: "155",
-  Vermont: "155",
-  Virginia: "157",
-  Washington: "155",
-  "West Virginia": "157",
-  Wisconsin: "155",
-  Wyoming: "155",
-  "District of Columbia": "155",
-};
+// State passing (cut) scores live in src/data/stateCutScores.ts (single source of truth).
 
 export default function OnboardingScreen({ onComplete }: OnboardingScreenProps) {
   const [learnerName, setLearnerName] = useState("");
@@ -89,7 +37,7 @@ export default function OnboardingScreen({ onComplete }: OnboardingScreenProps) 
   const [selectedState, setSelectedState] = useState("");
   const [nameError, setNameError] = useState(false);
 
-  const cutScore = selectedState ? STATE_CUT_SCORES[selectedState] : null;
+  const cutScore = selectedState ? getStateCutScore(selectedState) : null;
 
   // Compute today's date string for min attribute
   const today = new Date().toISOString().split("T")[0];

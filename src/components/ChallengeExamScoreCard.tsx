@@ -6,21 +6,25 @@
 
 import React, { useMemo } from "react";
 import { SessionProgress, MasteryProfile, ContentDomain, Question } from "@/types/quiz";
+import { getStateCutScore } from "@/data/stateCutScores";
 
+// ETS Praxis 5551 blueprint — questions per 120-item exam (official)
 const ETS_BLUEPRINT = {
-  "Health Education as a Discipline": 32,
-  "Health Promotion and Disease Prevention": 17,
-  "Healthy Relationships and Mental and Emotional Health": 16,
-  "Community Health and Advocacy": 35,
-  "Health Education Pedagogy": 53,
+  "Health Education as a Discipline": 20,
+  "Health Promotion and Disease Prevention": 36,
+  "Healthy Relationships and Mental and Emotional Health": 36,
+  "Community Health and Advocacy": 14,
+  "Health Education Pedagogy": 14,
 } as const;
 
-// Challenge exam passing bar is set higher than ETS (75% correct vs approx 63-69% correct depending on state)
-// This forces overlearning: if you pass here, the real exam feels easier.
+// Challenge exam passing bar is set at 75% correct — higher than the ETS raw
+// requirement for most states. This forces overlearning: if you pass here,
+// the real exam feels easier.
 const CHALLENGE_PASSING_PERCENT = 75;
-// Approximate % correct needed to hit a scaled score of 155 (Indiana cut score)
-// Raw-to-scaled conversion is nonlinear; ~63-69% correct typically yields 150-160
-const ETS_PASSING_PERCENT = 65;
+// ETS (state) pass is judged against the learner's state cut (qualifying)
+// scaled score via estimateScaledScore. E.g. Indiana = 155 -> ~55% raw under
+// our linear estimate; Connecticut = 164 -> ~64% raw. Real Praxis scaling is
+// equated/nonlinear, so treat as a practice estimate.
 
 function estimateScaledScore(rawPercent: number): number {
   return Math.round(100 + Math.max(0, Math.min(100, rawPercent)));
@@ -61,6 +65,7 @@ interface ChallengeExamScoreCardProps {
 
 export default function ChallengeExamScoreCard({
   session,
+  masteryProfile,
   allQuestions,
   onRetake,
   onStudyWeakDomains,
@@ -76,7 +81,10 @@ export default function ChallengeExamScoreCard({
   const rawPercent = rawTotal > 0 ? Math.round((rawCorrect / rawTotal) * 100) : 0;
   const scaledScore = estimateScaledScore(rawPercent);
   const passedChallenge = rawPercent >= CHALLENGE_PASSING_PERCENT;
-  const passedETS = rawPercent >= ETS_PASSING_PERCENT;
+  // ETS (state) pass judged against the learner's state cut (qualifying) score.
+  const stateCutScore = getStateCutScore(masteryProfile.state);
+  const etsPassingPercent = stateCutScore - 100; // raw % under linear estimate
+  const passedETS = scaledScore >= stateCutScore;
 
   const timeTakenSeconds =
     session.completedAt && session.startedAt
@@ -145,7 +153,12 @@ export default function ChallengeExamScoreCard({
           <span className="text-7xl font-extrabold text-amber-700">{scaledScore}</span>
           <span className="text-xl text-gray-400 font-medium mb-3">/ 200</span>
         </div>
-        <p className="text-sm text-gray-500 mb-4">Estimated Scaled Score (Challenge Benchmark)</p>
+        <p className="text-sm text-gray-500 mb-1">Estimated Scaled Score (Challenge Benchmark)</p>
+        <p className="text-xs text-gray-400 mb-4">
+          {masteryProfile.state
+            ? `${masteryProfile.state} passing score: ${stateCutScore} · Challenge bar: ${CHALLENGE_PASSING_PERCENT}%`
+            : `Passing score: ${stateCutScore} · Challenge bar: ${CHALLENGE_PASSING_PERCENT}%`} (Praxis 5551)
+        </p>
 
         <div className={`inline-flex items-center gap-2 px-4 py-2 rounded-full font-bold text-sm text-white ${verdict.bg}`}>
           {verdict.label}
@@ -159,8 +172,8 @@ export default function ChallengeExamScoreCard({
             <p className="text-xs text-gray-400 mt-0.5">Challenge Pass Bar</p>
           </div>
           <div className="bg-white rounded-xl p-3 border border-gray-200">
-            <p className="text-sm font-bold text-gray-700">{ETS_PASSING_PERCENT}%</p>
-            <p className="text-xs text-gray-400 mt-0.5">Approx. state pass bar*</p>
+            <p className="text-sm font-bold text-gray-700">{etsPassingPercent}%</p>
+            <p className="text-xs text-gray-400 mt-0.5">{masteryProfile.state ? `${masteryProfile.state} pass bar*` : "Approx. state pass bar*"}</p>
           </div>
         </div>
         <p className="text-xs text-gray-400 mt-2 text-center">* State passing scores vary. Indiana: 155 scaled. Range: 142-164. Verify your state requirement at ets.org/praxis.</p>
@@ -206,11 +219,11 @@ export default function ChallengeExamScoreCard({
               </div>
               {/* Two-bar display: challenge threshold and user score */}
               <div className="relative w-full bg-gray-100 rounded-full h-2.5">
-                {/* ETS passing line at 68% */}
+                {/* ETS (state) passing line */}
                 <div
                   className="absolute top-0 bottom-0 w-0.5 bg-gray-400 z-10"
-                  style={{ left: `${ETS_PASSING_PERCENT}%` }}
-                  title="ETS passing line"
+                  style={{ left: `${etsPassingPercent}%` }}
+                  title={`${masteryProfile.state || "State"} passing line (${stateCutScore} scaled)`}
                 />
                 {/* Challenge passing line at 75% */}
                 <div

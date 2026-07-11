@@ -6,6 +6,7 @@
 
 import React, { useState } from "react";
 import { MasteryProfile, ContentDomain } from "@/types/quiz";
+import { getStateCutScore } from "@/data/stateCutScores";
 
 const US_STATES = [
   "Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado",
@@ -20,22 +21,7 @@ const US_STATES = [
   "West Virginia", "Wisconsin", "Wyoming",
 ];
 
-// Indiana cut score is 155; general range for context
-const STATE_CUT_SCORES: Record<string, number> = {
-  "Alabama": 157, "Alaska": 155, "Arizona": 155, "Arkansas": 155,
-  "California": 155, "Colorado": 155, "Connecticut": 155, "Delaware": 155,
-  "Florida": 155, "Georgia": 155, "Hawaii": 155, "Idaho": 155,
-  "Illinois": 155, "Indiana": 155, "Iowa": 155, "Kansas": 155,
-  "Kentucky": 155, "Louisiana": 155, "Maine": 157, "Maryland": 155,
-  "Massachusetts": 157, "Michigan": 155, "Minnesota": 155, "Mississippi": 155,
-  "Missouri": 155, "Montana": 155, "Nebraska": 155, "Nevada": 155,
-  "New Hampshire": 157, "New Jersey": 157, "New Mexico": 155, "New York": 157,
-  "North Carolina": 157, "North Dakota": 155, "Ohio": 155, "Oklahoma": 155,
-  "Oregon": 155, "Pennsylvania": 157, "Rhode Island": 157, "South Carolina": 155,
-  "South Dakota": 155, "Tennessee": 155, "Texas": 155, "Utah": 155,
-  "Vermont": 157, "Virginia": 157, "Washington": 155, "West Virginia": 155,
-  "Wisconsin": 155, "Wyoming": 155,
-};
+// State passing (cut) scores live in src/data/stateCutScores.ts (single source of truth).
 
 interface SettingsPanelProps {
   masteryProfile: MasteryProfile;
@@ -61,7 +47,7 @@ export default function SettingsPanel({
   const [showClearConfirm, setShowClearConfirm] = useState(false);
   const [nameError, setNameError] = useState("");
 
-  const cutScore = state ? STATE_CUT_SCORES[state] ?? 155 : null;
+  const cutScore = state ? getStateCutScore(state) : null;
 
   function handleSave() {
     if (!learnerName.trim()) {
