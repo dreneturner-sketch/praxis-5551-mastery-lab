@@ -181,7 +181,7 @@ export default function OnboardingScreen({ onComplete }: OnboardingScreenProps) 
               <span className="text-indigo-500 font-bold mt-px">&#9679;</span>
               <span>
                 <strong className="text-gray-700">Up next:</strong> a one-time 50-question diagnostic to set your baseline.
-                It takes about 60 minutes and uses some of the toughest ETS-style questions — you will see your projected
+                It takes about 60 minutes. You will see your projected
                 readiness before reaching the dashboard.
               </span>
             </div>
