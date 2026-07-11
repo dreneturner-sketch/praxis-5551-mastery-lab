@@ -1,0 +1,62 @@
+// src/data/diagnosticExam.ts
+// Praxis 5551 Mastery Lab — Diagnostic Baseline Exam
+// 50 of the toughest ETS-style questions (advanced/challenge tier),
+// blueprint-weighted across all five Praxis 5551 categories.
+// A VirtualVillageMom Learning Systems product
+
+export const DIAGNOSTIC_QUESTION_COUNT = 50;
+export const DIAGNOSTIC_TIME_LIMIT_MINUTES = 60;
+
+// Fixed, curated question IDs so every learner gets the same baseline assessment.
+export const diagnosticQuestionIds: string[] = [
+  "PE-102",
+  "PE-110",
+  "PE-091",
+  "PE-024",
+  "HBT-050",
+  "PE-132",
+  "HBT-068",
+  "HBT-016",
+  "HP-102",
+  "HP-019",
+  "HP-113",
+  "HP-085",
+  "HP-263",
+  "HP-252",
+  "HP-238",
+  "HP-269",
+  "HP-294",
+  "HP-145",
+  "HP-197",
+  "HP-229",
+  "HP-089",
+  "HP-093",
+  "HP-242",
+  "HR-282",
+  "HR-171",
+  "HR-299",
+  "HR-107",
+  "HR-229",
+  "HR-242",
+  "HR-191",
+  "HR-286",
+  "HR-009",
+  "HR-052",
+  "HR-045",
+  "HR-292",
+  "HR-005",
+  "HR-213",
+  "HR-091",
+  "AC-100",
+  "CPH-143",
+  "CPH-050",
+  "CPH-142",
+  "AC-113",
+  "CPH-106",
+  "AE-113",
+  "AE-122",
+  "AE-142",
+  "AE-080",
+  "AE-029",
+  "HEP-106",
+];

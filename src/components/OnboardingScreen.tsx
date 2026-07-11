@@ -126,7 +126,7 @@ export default function OnboardingScreen({ onComplete }: OnboardingScreenProps) 
             Praxis 5551 Mastery Lab
           </h1>
           <p className="text-indigo-200 text-sm sm:text-base max-w-sm mx-auto leading-relaxed">
-            1,001 questions written to ETS quality standards. Real explanations. Real preparation.
+            1,601 questions written to ETS quality standards. Real explanations. Real preparation.
           </p>
         </div>
 
@@ -211,7 +211,7 @@ export default function OnboardingScreen({ onComplete }: OnboardingScreenProps) 
                   (new Date(examDate + "T12:00:00").getTime() - Date.now()) / (1000 * 60 * 60 * 24)
                 );
                 if (days <= 0) return null;
-                const daily = Math.max(10, Math.ceil(1001 / days));
+                const daily = Math.max(10, Math.ceil(1601 / days));
                 return (
                   <p className="text-xs text-indigo-700 bg-indigo-50 border border-indigo-100 rounded-lg px-3 py-2 mt-2">
                     {days} days until your exam. To cover the full question bank, aim for about{" "}

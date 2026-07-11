@@ -4,11 +4,13 @@
 
 "use client";
 
-import { ReadinessSnapshot, MasteryLevel } from "@/types/quiz";
+import { ReadinessSnapshot, MasteryLevel, DiagnosticResult, ContentDomain } from "@/types/quiz";
 
 interface Props {
   readiness: ReadinessSnapshot;
   learnerName?: string;
+  diagnosticResult?: DiagnosticResult;
+  domainReadiness?: { domain: ContentDomain; percentage: number }[];
 }
 
 const MASTERY_LEVEL_ORDER: MasteryLevel[] = [
@@ -48,7 +50,7 @@ function domainBarColor(pct: number): string {
   return "bg-rose-400";
 }
 
-export default function ReadinessDashboard({ readiness, learnerName }: Props) {
+export default function ReadinessDashboard({ readiness, learnerName, diagnosticResult, domainReadiness }: Props) {
   const greeting = learnerName ? `${learnerName}'s ` : "";
   const levelIndex = MASTERY_LEVEL_ORDER.indexOf(readiness.masteryLevel);
 
@@ -99,6 +101,74 @@ export default function ReadinessDashboard({ readiness, learnerName }: Props) {
           </p>
         </div>
       </div>
+
+      {/* Baseline vs. now comparison */}
+      {diagnosticResult && (
+        <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
+          <div className="flex items-center justify-between mb-4">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-wider text-indigo-500">
+                Baseline vs. Now
+              </p>
+              <p className="text-sm text-gray-500 mt-0.5">
+                Since your diagnostic on{" "}
+                {new Date(diagnosticResult.dateTaken).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" })}
+              </p>
+            </div>
+          </div>
+
+          {/* Overall comparison bar */}
+          <div className="space-y-3 mb-5">
+            <div className="flex justify-between text-xs text-gray-600 font-medium">
+              <span>Overall readiness</span>
+              <span>
+                <span className="text-indigo-600">{diagnosticResult.projectedReadiness}%</span>
+                <span className="text-gray-400 mx-1">→</span>
+                <span className="text-emerald-600 font-bold">{readiness.overallReadiness}%</span>
+                <span className={`ml-2 font-bold ${readiness.overallReadiness >= diagnosticResult.projectedReadiness ? "text-emerald-600" : "text-rose-500"}`}>
+                  ({readiness.overallReadiness >= diagnosticResult.projectedReadiness ? "+" : ""}{readiness.overallReadiness - diagnosticResult.projectedReadiness} pts)
+                </span>
+              </span>
+            </div>
+            <div className="relative h-3 bg-gray-100 rounded-full overflow-hidden">
+              <div className="absolute inset-y-0 left-0 bg-indigo-300 rounded-full" style={{ width: `${Math.min(diagnosticResult.projectedReadiness, 100)}%` }} />
+              <div className="absolute inset-y-0 left-0 bg-emerald-500 rounded-full" style={{ width: `${Math.min(readiness.overallReadiness, 100)}%` }} />
+            </div>
+          </div>
+
+          {/* Per-domain comparison */}
+          {domainReadiness && domainReadiness.length > 0 && (
+            <div className="space-y-2.5 pt-4 border-t border-slate-100">
+              <p className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-1">By category</p>
+              {diagnosticResult.domainBreakdown.map((d) => {
+                const current = domainReadiness.find((x) => x.domain === d.domain);
+                const currPct = current ? current.percentage : 0;
+                const delta = currPct - d.percentage;
+                return (
+                  <div key={d.domain} className="space-y-1">
+                    <div className="flex justify-between items-center text-xs text-gray-600">
+                      <span className="font-medium pr-2">{d.domain}</span>
+                      <span className="whitespace-nowrap">
+                        <span className="text-indigo-500">{d.percentage}%</span>
+                        <span className="text-gray-400 mx-1">→</span>
+                        <span className="text-gray-800 font-semibold">{currPct}%</span>
+                        {delta !== 0 && (
+                          <span className={`ml-2 font-bold ${delta > 0 ? "text-emerald-600" : "text-rose-500"}`}>
+                            {delta > 0 ? "+" : ""}{delta}
+                          </span>
+                        )}
+                      </span>
+                    </div>
+                    <div className="w-full bg-gray-100 rounded-full h-1.5 overflow-hidden">
+                      <div className="h-full rounded-full bg-emerald-500" style={{ width: `${Math.min(currPct, 100)}%` }} />
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          )}
+        </div>
+      )}
 
       {/* Pass probability + mastery level badges */}
       <div className="grid grid-cols-2 gap-3">

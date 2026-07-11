@@ -15,16 +15,78 @@ import {
   DomainTrend,
   SpacedRepEntry,
   ExamMode,
+  DiagnosticResult,
+  DiagnosticDomainBreakdown,
 } from "@/types/quiz";
 import { questions } from "@/data/questions";
 import { exams } from "@/data/exams";
 import { challengeExams } from "@/data/challengeExams";
 import { confidenceBuilderExams } from "@/data/confidenceBuilderExams";
+import { diagnosticQuestionIds } from "@/data/diagnosticExam";
 import { updateSpacedRep, computeDomainTrends } from "@/hooks/useIntelligentLearning";
 
 export type QuizPhase = "idle" | "active" | "reviewing" | "complete";
 
 const STORAGE_KEY = "praxis5551_mastery_profile";
+
+// Blueprint weights for the diagnostic projected-readiness calculation
+const DIAGNOSTIC_WEIGHTS: Record<ContentDomain, number> = {
+  "Health Education as a Discipline": 0.16,
+  "Health Promotion and Disease Prevention": 0.30,
+  "Healthy Relationships and Mental and Emotional Health": 0.30,
+  "Community Health and Advocacy": 0.12,
+  "Health Education Pedagogy": 0.12,
+};
+
+function getDiagnosticReadinessLabel(score: number): string {
+  if (score >= 88) return "Projected Ready to Test";
+  if (score >= 78) return "Projected Almost Ready";
+  if (score >= 65) return "Projected Making Progress";
+  if (score >= 50) return "Projected Building Foundation";
+  return "Projected Early Stage";
+}
+
+function buildDiagnosticResult(
+  attempts: QuestionAttempt[],
+  questionIds: string[],
+  dateTaken: number
+): DiagnosticResult {
+  const qMap = new Map<string, Question>(questions.map((q) => [q.id, q]));
+  const breakdown = DOMAINS.map((domain) => {
+    const domainQs = new Set(questions.filter((q) => q.domain === domain).map((q) => q.id));
+    const domainAttempts = attempts.filter((a) => domainQs.has(a.questionId));
+    const correct = domainAttempts.filter((a) => a.isCorrect).length;
+    const attempted = domainAttempts.length;
+    return {
+      domain,
+      attempted,
+      correct,
+      percentage: attempted > 0 ? Math.round((correct / attempted) * 100) : 0,
+    } as DiagnosticDomainBreakdown;
+  });
+  const correct = attempts.filter((a) => a.isCorrect).length;
+  const percentage = attempts.length > 0 ? Math.round((correct / attempts.length) * 100) : 0;
+  // Projected readiness = blueprint-weighted domain performance (only domains attempted)
+  let weighted = 0;
+  let weightSum = 0;
+  for (const b of breakdown) {
+    if (b.attempted > 0) {
+      weighted += b.percentage * DIAGNOSTIC_WEIGHTS[b.domain];
+      weightSum += DIAGNOSTIC_WEIGHTS[b.domain];
+    }
+  }
+  const projectedReadiness = weightSum > 0 ? Math.round(weighted / weightSum) : percentage;
+  return {
+    dateTaken,
+    totalQuestions: attempts.length,
+    correct,
+    percentage,
+    projectedReadiness,
+    readinessLabel: getDiagnosticReadinessLabel(projectedReadiness),
+    domainBreakdown: breakdown,
+    questionIds,
+  };
+}
 
 const DOMAINS: ContentDomain[] = [
   "Health Education as a Discipline",
@@ -163,6 +225,7 @@ export function useQuizSession() {
   const [currentExamName, setCurrentExamName] = useState<string | null>(null);
   const [currentExamMode, setCurrentExamMode] = useState<ExamMode | null>(null);
   const [currentSessionDomain, setCurrentSessionDomain] = useState<ContentDomain | null>(null);
+  const [isDiagnosticSession, setIsDiagnosticSession] = useState(false);
 
   useEffect(() => {
     setMasteryProfile(loadProfile());
@@ -182,6 +245,7 @@ export function useQuizSession() {
     setCurrentExamName(null);
     setCurrentExamMode(null);
     setCurrentSessionDomain(null);
+    setIsDiagnosticSession(false);
     setSessionStartTime(Date.now());
     setPhase("active");
   }, []);
@@ -241,6 +305,7 @@ export function useQuizSession() {
     setCurrentExamId(exam.id);
     setCurrentExamName(exam.name);
     setCurrentExamMode("standard");
+    setIsDiagnosticSession(false);
     setSessionStartTime(Date.now());
     setPhase("active");
   }, []);
@@ -267,6 +332,7 @@ export function useQuizSession() {
     setCurrentExamId(exam.id);
     setCurrentExamName(exam.name);
     setCurrentExamMode("confidence");
+    setIsDiagnosticSession(false);
     setSessionStartTime(Date.now());
     setPhase("active");
   }, []);
@@ -293,6 +359,30 @@ export function useQuizSession() {
     setCurrentExamId(exam.id);
     setCurrentExamName(exam.name);
     setCurrentExamMode("challenge");
+    setIsDiagnosticSession(false);
+    setSessionStartTime(Date.now());
+    setPhase("active");
+  }, []);
+
+  // ---- Diagnostic baseline session ----------------------------------
+  // 50 of the toughest questions, taken exactly once. Results are stored
+  // separately as a pure baseline (they do NOT feed into sessions/stats).
+
+  const startDiagnostic = useCallback(() => {
+    const qMap = new Map<string, Question>(questions.map((q) => [q.id, q]));
+    const resolved = diagnosticQuestionIds
+      .map((id) => qMap.get(id))
+      .filter((q): q is Question => q !== undefined);
+    setSessionQuestions(shuffleArray(resolved));
+    setCurrentIndex(0);
+    setSelectedAnswer(null);
+    setAttempts([]);
+    setLastSession(null);
+    setCurrentExamId("diagnostic");
+    setCurrentExamName("Diagnostic Baseline");
+    setCurrentExamMode("diagnostic");
+    setCurrentSessionDomain(null);
+    setIsDiagnosticSession(true);
     setSessionStartTime(Date.now());
     setPhase("active");
   }, []);
@@ -325,6 +415,36 @@ export function useQuizSession() {
     if (nextIndex >= sessionQuestions.length) {
       const completedAttempts = [...attempts];
       const score = completedAttempts.filter((a) => a.isCorrect).length;
+
+      // ---- Diagnostic branch: save as a pure baseline, NOT into sessions/stats ----
+      if (isDiagnosticSession) {
+        const diagnostic = buildDiagnosticResult(
+          completedAttempts,
+          sessionQuestions.map((q) => q.id),
+          Date.now()
+        );
+        const profileWithDiagnostic: MasteryProfile = {
+          ...masteryProfile,
+          diagnosticResult: diagnostic,
+          lastStudied: Date.now(),
+        };
+        saveProfile(profileWithDiagnostic);
+        setMasteryProfile(profileWithDiagnostic);
+        const diagSession: SessionProgress = {
+          sessionId: `diagnostic-${Date.now()}`,
+          startedAt: sessionStartTime,
+          completedAt: Date.now(),
+          attempts: completedAttempts,
+          score,
+          totalQuestions: sessionQuestions.length,
+          examId: "diagnostic",
+          examName: "Diagnostic Baseline",
+          examMode: "diagnostic",
+        };
+        setLastSession(diagSession);
+        setPhase("complete");
+        return;
+      }
 
       const session: SessionProgress = {
         sessionId: `session-${Date.now()}`,
@@ -364,7 +484,7 @@ export function useQuizSession() {
       setSelectedAnswer(null);
       setPhase("active");
     }
-  }, [currentIndex, sessionQuestions, attempts, sessionStartTime, currentExamId, currentExamName, currentExamMode, masteryProfile]);
+  }, [currentIndex, sessionQuestions, attempts, sessionStartTime, currentExamId, currentExamName, currentExamMode, masteryProfile, isDiagnosticSession]);
 
   // ---- Reset -----------------------------------------------------------
 
@@ -379,6 +499,7 @@ export function useQuizSession() {
     setCurrentExamName(null);
     setCurrentExamMode(null);
     setCurrentSessionDomain(null);
+    setIsDiagnosticSession(false);
   }, []);
 
   const clearProgress = useCallback(() => {
@@ -404,6 +525,7 @@ export function useQuizSession() {
     isExamSession: currentExamId !== null,
     isChallengeExam: currentExamMode === "challenge",
     isConfidenceSession: currentExamMode === "confidence",
+    isDiagnosticSession,
     isCompetencySession: currentSessionDomain !== null,
     currentSessionDomain,
     startSession,
@@ -413,6 +535,7 @@ export function useQuizSession() {
     startChallengeExam,
     startConfidenceExam,
     startCompetencySession,
+    startDiagnostic,
     submitAnswer,
     advanceQuestion,
     resetSession,

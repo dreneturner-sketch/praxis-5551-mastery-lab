@@ -118,7 +118,7 @@ function buildTodaysOpportunity(profile: MasteryProfile): string {
     .sort((a, b) => a.percentage - b.percentage);
 
   if (meaningful.length === 0) {
-    return "Practice across all seven domains to identify your growth opportunities.";
+    return "Practice across all five categories to identify your growth opportunities.";
   }
 
   const weakest = meaningful[0];

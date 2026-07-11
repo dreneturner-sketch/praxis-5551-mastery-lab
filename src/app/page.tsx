@@ -11,6 +11,8 @@ import { useReadiness } from "@/hooks/useReadiness";
 import { useAchievements } from "@/hooks/useAchievements";
 import DashboardPanel from "@/components/DashboardPanel";
 import OnboardingScreen from "@/components/OnboardingScreen";
+import DiagnosticIntroScreen from "@/components/DiagnosticIntroScreen";
+import DiagnosticResultsScreen from "@/components/DiagnosticResultsScreen";
 import { QuestionCard } from "@/components/QuestionCard";
 import { ProgressBar } from "@/components/ProgressBar";
 import { ScoreCard } from "@/components/ScoreCard";
@@ -28,6 +30,7 @@ export default function Home() {
   // ---- Onboarding state ----------------------------------------
   // showOnboarding starts as false (SSR-safe), then checks localStorage on mount
   const [showOnboarding, setShowOnboarding] = useState(false);
+  const [showDiagnosticIntro, setShowDiagnosticIntro] = useState(false);
   const [showSettings, setShowSettings] = useState(false);
   const [graduationDismissed, setGraduationDismissed] = useState(false);
 
@@ -36,6 +39,13 @@ export default function Home() {
       const done = localStorage.getItem(ONBOARDING_KEY);
       if (!done) {
         setShowOnboarding(true);
+        return;
+      }
+      // Onboarding complete — check whether the one-time diagnostic has been taken
+      const raw = localStorage.getItem(STORAGE_KEY);
+      const profile = raw ? JSON.parse(raw) : {};
+      if (!profile.diagnosticResult) {
+        setShowDiagnosticIntro(true);
       }
     } catch {
       // localStorage unavailable — skip onboarding
@@ -58,7 +68,8 @@ export default function Home() {
         // Storage unavailable — continue without persisting
       }
       setShowOnboarding(false);
-      // Reload so useQuizSession picks up the freshly saved profile
+      // Reload so useQuizSession picks up the freshly saved profile (name/date/state)
+      // and the mount effect surfaces the diagnostic intro.
       window.location.reload();
     },
     []
@@ -84,6 +95,8 @@ export default function Home() {
     startConfidenceExam,
     startCompetencySession,
     isCompetencySession,
+    isDiagnosticSession,
+    startDiagnostic,
     startAdaptiveSession,
     startSpacedRepSession,
     submitAnswer,
@@ -104,11 +117,26 @@ export default function Home() {
     phase === "idle" &&
     masteryProfile.totalAttempted > 0 &&
     (
-      masteryProfile.totalAttempted >= 1001 ||
+      masteryProfile.totalAttempted >= 1601 ||
       ((readiness.masteryLevel === "Mastery" || readiness.masteryLevel === "Praxis Ready") && examsDone >= 1)
     );
 
   const isInSession = phase === "active" || phase === "reviewing";
+
+  // Re-prompt the diagnostic intro if the learner exits mid-diagnostic without completing
+  useEffect(() => {
+    if (showOnboarding || showDiagnosticIntro || isInSession || phase !== "idle") return;
+    try {
+      const done = localStorage.getItem(ONBOARDING_KEY);
+      const raw = localStorage.getItem(STORAGE_KEY);
+      const profile = raw ? JSON.parse(raw) : {};
+      if (done && !profile.diagnosticResult) {
+        setShowDiagnosticIntro(true);
+      }
+    } catch {
+      // ignore
+    }
+  }, [phase, showOnboarding, showDiagnosticIntro, isInSession]);
 
   // Show Professional Growth Summary after exams (not quick practice)
   const showGrowthSummary = phase === "complete" && lastSession && isExamSession;
@@ -184,6 +212,25 @@ export default function Home() {
         <OnboardingScreen onComplete={handleOnboardingComplete} />
       )}
 
+      {/* Diagnostic intro — shown after onboarding (and re-prompted if exited early) */}
+      {showDiagnosticIntro && !isInSession && phase !== "complete" && (
+        <DiagnosticIntroScreen
+          learnerName={masteryProfile.learnerName}
+          onStart={() => {
+            setShowDiagnosticIntro(false);
+            startDiagnostic();
+          }}
+        />
+      )}
+
+      {/* Diagnostic results — one-time, no retake */}
+      {phase === "complete" && isDiagnosticSession && masteryProfile.diagnosticResult && (
+        <DiagnosticResultsScreen
+          result={masteryProfile.diagnosticResult}
+          onContinue={resetSession}
+        />
+      )}
+
       {/* Top navigation bar */}
       <header className="bg-white border-b border-gray-200 sticky top-0 z-10">
         <div className="max-w-4xl mx-auto px-4 py-3 flex justify-between items-center">
@@ -206,6 +253,11 @@ export default function Home() {
             {isCompetencySession && (
               <span className="text-xs font-semibold bg-violet-100 text-violet-700 px-2 py-0.5 rounded-full">
                 Competency Practice
+              </span>
+            )}
+            {isDiagnosticSession && (
+              <span className="text-xs font-semibold bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded-full">
+                Diagnostic
               </span>
             )}
           </div>
@@ -353,7 +405,7 @@ export default function Home() {
         )}
 
         {/* Results: Simulated Exam */}
-        {phase === "complete" && lastSession && isExamSession && !isChallengeExam && !isConfidenceSession && (
+        {phase === "complete" && lastSession && isExamSession && !isChallengeExam && !isConfidenceSession && !isDiagnosticSession && (
           <div className="max-w-3xl mx-auto px-4 py-6 space-y-6">
             <ExamScoreCard
               session={lastSession}

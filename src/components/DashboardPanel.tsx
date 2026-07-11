@@ -227,7 +227,7 @@ function CompetencyTab({ masteryProfile, onStartCompetency }: CompetencyTabProps
 // Milestone prompt
 // ---------------------------------------------------------------------------
 
-const MILESTONE_THRESHOLDS = [100, 250, 500, 750, 1001] as const;
+const MILESTONE_THRESHOLDS = [100, 250, 500, 750, 1601] as const;
 type MilestoneThreshold = typeof MILESTONE_THRESHOLDS[number];
 const MILESTONE_KEY = "praxis5551_milestone_seen";
 
@@ -252,7 +252,7 @@ const MILESTONE_MESSAGES: Record<MilestoneThreshold, { headline: string; body: s
     body: "Three-quarters of the full bank completed. If you have not yet taken a simulated exam, now is the time. Your pass probability is based on real performance data.",
     cta: "View Readiness Dashboard",
   },
-  1001: {
+  1601: {
     headline: "Full Bank Completed",
     body: "You have answered every question in the Mastery Lab. Review your weakest domains and focus your remaining time on targeted Competency sessions before your exam.",
     cta: "Review My Progress",
@@ -387,7 +387,7 @@ export default function DashboardPanel({
     const now = Date.now();
     const days = Math.ceil((examMs - now) / (1000 * 60 * 60 * 24));
     if (days <= 0) return null;
-    const remaining = Math.max(0, 1001 - masteryProfile.totalAttempted);
+    const remaining = Math.max(0, 1601 - masteryProfile.totalAttempted);
     const dailyTarget = Math.max(10, Math.ceil(remaining / days));
     return { days, dailyTarget, examDate };
   })();
@@ -634,6 +634,49 @@ export default function DashboardPanel({
       {activeTab === "home" && (
         <div className="space-y-6">
 
+          {/* Your Starting Point — diagnostic baseline */}
+          {masteryProfile.diagnosticResult && (
+            <section className="bg-gradient-to-br from-indigo-50 to-violet-50 border border-indigo-100 rounded-xl p-5">
+              <div className="flex items-start justify-between gap-3">
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-wider text-indigo-500">
+                    Your Starting Point
+                  </p>
+                  <p className="text-sm text-gray-500 mt-0.5">
+                    Diagnostic baseline · {new Date(masteryProfile.diagnosticResult.dateTaken).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" })}
+                  </p>
+                </div>
+                <button
+                  onClick={() => setProgressSubTab("readiness")}
+                  className="text-xs font-semibold text-indigo-600 hover:text-indigo-800 whitespace-nowrap"
+                >
+                  See comparison →
+                </button>
+              </div>
+              <div className="flex items-end gap-6 mt-4">
+                <div>
+                  <p className="text-3xl font-extrabold tabular-nums text-indigo-700">
+                    {masteryProfile.diagnosticResult.projectedReadiness}%
+                  </p>
+                  <p className="text-xs text-gray-500">Baseline readiness</p>
+                </div>
+                <div className="pb-1">
+                  <p className="text-3xl font-extrabold tabular-nums text-emerald-600">
+                    {readiness.overallReadiness}%
+                  </p>
+                  <p className="text-xs text-gray-500">Current readiness</p>
+                </div>
+                <div className="pb-1 ml-auto">
+                  <p className={`text-lg font-bold tabular-nums ${readiness.overallReadiness >= masteryProfile.diagnosticResult.projectedReadiness ? "text-emerald-600" : "text-rose-500"}`}>
+                    {readiness.overallReadiness >= masteryProfile.diagnosticResult.projectedReadiness ? "+" : ""}
+                    {readiness.overallReadiness - masteryProfile.diagnosticResult.projectedReadiness} pts
+                  </p>
+                  <p className="text-xs text-gray-500">Growth since baseline</p>
+                </div>
+              </div>
+            </section>
+          )}
+
           {/* Today's Practice mode selector */}
           <section>
             <h2 className="text-base font-semibold text-gray-800 mb-1">Today's Practice</h2>
@@ -649,7 +692,7 @@ export default function DashboardPanel({
                     Confidence Builder
                   </span>
                 </div>
-                <p className="text-xs text-emerald-600">20 questions, 30 min. Foundation and intermediate level.</p>
+                <p className="text-xs text-emerald-600">32 questions, 45 min. Foundation and intermediate level.</p>
               </button>
               <button
                 onClick={() => onStart(25)}
@@ -694,7 +737,7 @@ export default function DashboardPanel({
           <section>
             <h2 className="text-base font-semibold text-gray-800 mb-1">Quick Practice</h2>
             <p className="text-sm text-gray-500 mb-4">
-              Shuffled questions from the full 1,001-item bank. No time limit. Immediate feedback after each item.
+              Shuffled questions from the full 1,601-item bank. No time limit. Immediate feedback after each item.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
               {SESSION_SIZES.map((size) => (
@@ -909,6 +952,8 @@ export default function DashboardPanel({
             <ReadinessDashboard
               readiness={readiness}
               learnerName={masteryProfile.learnerName}
+              diagnosticResult={masteryProfile.diagnosticResult}
+              domainReadiness={readiness.domainReadiness}
             />
           )}
 

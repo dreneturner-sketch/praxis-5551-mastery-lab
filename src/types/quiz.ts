@@ -11,7 +11,7 @@ export type ContentDomain =
   | "Community Health and Advocacy"
   | "Health Education Pedagogy";
 
-export type ExamMode = "standard" | "challenge" | "confidence";
+export type ExamMode = "standard" | "challenge" | "confidence" | "diagnostic";
 
 // ---------------------------------------------------------------------------
 // Mastery Levels
@@ -69,6 +69,28 @@ export interface EarnedCertificate {
   certificateId: string;
   learnerName?: string;
   domainMasteries: { domain: ContentDomain; percentage: number }[];
+}
+
+// ---------------------------------------------------------------------------
+// Diagnostic Baseline
+// ---------------------------------------------------------------------------
+
+export interface DiagnosticDomainBreakdown {
+  domain: ContentDomain;
+  attempted: number;
+  correct: number;
+  percentage: number;
+}
+
+export interface DiagnosticResult {
+  dateTaken: number;            // timestamp when the diagnostic was completed
+  totalQuestions: number;
+  correct: number;
+  percentage: number;           // 0-100
+  projectedReadiness: number;  // 0-100, blueprint-weighted projected Praxis readiness
+  readinessLabel: string;      // e.g. "Early Stage", "Building Foundation"
+  domainBreakdown: DiagnosticDomainBreakdown[];
+  questionIds: string[];        // the exact questions presented
 }
 
 // ---------------------------------------------------------------------------
@@ -203,4 +225,5 @@ export interface MasteryProfile {
   examDate?: string;
   state?: string;
   lastStudied?: number;
+  diagnosticResult?: DiagnosticResult; // one-time baseline; does NOT feed into sessions/stats
 }
