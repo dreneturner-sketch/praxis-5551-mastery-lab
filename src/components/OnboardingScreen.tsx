@@ -177,6 +177,15 @@ export default function OnboardingScreen({ onComplete }: OnboardingScreenProps) 
               {learnerName.trim() ? `Start studying, ${learnerName.trim().split(" ")[0]}.` : "Start Studying"}
             </button>
 
+            <div className="flex items-start gap-2 text-xs text-gray-500 bg-gray-50 border border-gray-100 rounded-lg px-3 py-2.5">
+              <span className="text-indigo-500 font-bold mt-px">&#9679;</span>
+              <span>
+                <strong className="text-gray-700">Up next:</strong> a one-time 50-question diagnostic to set your baseline.
+                It takes about 60 minutes and uses some of the toughest ETS-style questions — you will see your projected
+                readiness before reaching the dashboard.
+              </span>
+            </div>
+
           </form>
 
           <p className="text-xs text-center text-gray-400">
